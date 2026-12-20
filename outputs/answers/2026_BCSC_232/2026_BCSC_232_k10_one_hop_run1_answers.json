@@ -1,0 +1,900 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_232",
+    "condition": "one_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_232.txt",
+    "document_sha256": "0c1735867f344d4b4f8b9869251847f47b21834f414aa4d11e9b718a6de25788",
+    "questions_file": "outputs/questions/2026_BCSC_232_2026-12-09_1525_questions.json",
+    "questions_sha256": "b783ae2f2ac300e7de4ff98c51976129c4b8bc9731677b560ab565934f692164",
+    "subgraph_file": "outputs/subgraphs/2026_BCSC_232/2026_BCSC_232_k10_subgraph.json",
+    "subgraph_sha256": "c8b8e9c71bcf916d6abb2deec5308b538fb96fb3811a13e5f213445bb81d681f",
+    "triple_list": "one_hop",
+    "started": "2026-12-15T11:24:22-05:00",
+    "updated": "2026-12-15T11:25:11-05:00",
+    "totals": {
+      "prompt_tokens": 127323,
+      "completion_tokens": 2166,
+      "cached_tokens": null,
+      "estimated_cost": 0.013057
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What is the citation for the case Eyles v. Eyles?",
+      "answer": "2026 BCSC 232",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4706,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047225
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL7",
+        "REL8",
+        "REL2",
+        "REL9",
+        "REL6",
+        "REL5",
+        "REL3",
+        "REL4",
+        "REL1",
+        "REL64"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(11): removal of a litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Lodge v. Lodge, 2003 BCSC 1205. Addresses the requirement of indifference in circumstances involving substantial conflict between a proposed litigation guardian and a party.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(4): a litigation guardian must act through a lawyer unless the guardian is the Public Guardian and Trustee.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Kenneth Wayne Eyles is the claimant, Kathleen Marie Eyles is the respondent, and Brennan Arthur Stuart Eyles is the respondent by way of counterclaim.\")\n\nQuestion: What is the citation for the case Eyles v. Eyles?",
+      "answered_at": "2026-12-15T11:24:22-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "Who are the parties involved in the Eyles v. Eyles case?",
+      "answer": "The parties involved in the Eyles v. Eyles case are:\n*   **Claimant:** Kenneth Wayne Eyles\n*   **Respondent:** Kathleen Marie Eyles\n*   **Respondent by Way of Counterclaim:** Brennan Arthur Stuart Eyles",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4707,
+        "completion_tokens": 54,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004788
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL7",
+        "REL8",
+        "REL2",
+        "REL64",
+        "REL9",
+        "REL6",
+        "REL5",
+        "REL3",
+        "REL4",
+        "REL1"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(11): removal of a litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Lodge v. Lodge, 2003 BCSC 1205. Addresses the requirement of indifference in circumstances involving substantial conflict between a proposed litigation guardian and a party.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Kenneth Wayne Eyles is the claimant, Kathleen Marie Eyles is the respondent, and Brennan Arthur Stuart Eyles is the respondent by way of counterclaim.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(4): a litigation guardian must act through a lawyer unless the guardian is the Public Guardian and Trustee.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n\nQuestion: Who are the parties involved in the Eyles v. Eyles case?",
+      "answered_at": "2026-12-15T11:24:24-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What was the date of the judgment in the Eyles v. Eyles case?",
+      "answer": "January 29, 2026",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4709,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004725500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL8",
+        "REL7",
+        "REL2",
+        "REL5",
+        "REL9",
+        "REL3",
+        "REL6",
+        "REL1",
+        "REL4",
+        "REL64"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(11): removal of a litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Lodge v. Lodge, 2003 BCSC 1205. Addresses the requirement of indifference in circumstances involving substantial conflict between a proposed litigation guardian and a party.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(4): a litigation guardian must act through a lawyer unless the guardian is the Public Guardian and Trustee.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"CITES\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Kenneth Wayne Eyles is the claimant, Kathleen Marie Eyles is the respondent, and Brennan Arthur Stuart Eyles is the respondent by way of counterclaim.\")\n\nQuestion: What was the date of the judgment in the Eyles v. Eyles case?",
+      "answered_at": "2026-12-15T11:24:25-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What is the basis for the claimant's application for a litigation guardian?",
+      "answer": "The claimant's application for a litigation guardian is based on the fact that the claimant is cognitively impaired, as confirmed by Dr. McShane and the claimant's former counsel, and is therefore unable to independently conduct the family law proceeding.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4223,
+        "completion_tokens": 52,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043010000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL98",
+        "REL46",
+        "REL99",
+        "REL65",
+        "REL100",
+        "REL47",
+        "REL51",
+        "REL48",
+        "REL178",
+        "REL9"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Eyles v. Eyles, 2026 BCSC 232, Supreme Court of British Columbia, Associate Judge Nielsen, January 29, 2026, Docket E72361, New Westminster Registry. Competing applications for the appointment of a litigation guardian for a cognitively impaired claimant.\", \"REFERENCES\", \"Supreme Court Family Rules, Rule 20-3(4): a litigation guardian must act through a lawyer unless the guardian is the Public Guardian and Trustee.\")\n\nQuestion: What is the basis for the claimant's application for a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:26-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "Who does the claimant propose as his litigation guardian?",
+      "answer": "Mr. Colin Millar",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4167,
+        "completion_tokens": 6,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041760000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL51",
+        "REL46",
+        "REL48",
+        "REL47",
+        "REL98",
+        "REL99",
+        "REL64",
+        "REL100",
+        "REL65",
+        "REL66"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Kenneth Wayne Eyles is the claimant, Kathleen Marie Eyles is the respondent, and Brennan Arthur Stuart Eyles is the respondent by way of counterclaim.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n\nQuestion: Who does the claimant propose as his litigation guardian?",
+      "answered_at": "2026-12-15T11:24:26-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "Why does the respondent oppose the appointment of Mr. Millar?",
+      "answer": "The respondent opposes the appointment of Mr. Millar because she believes he was party to the claimant being removed from the family home in Prince George and being transported to New Westminster.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4201,
+        "completion_tokens": 37,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004256500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL26",
+        "REL23",
+        "REL24",
+        "REL25",
+        "REL17",
+        "REL20",
+        "REL18",
+        "REL27",
+        "REL129",
+        "REL16"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that he has no financial interest in the outcome of the proceedings and no interest adverse to the claimant.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar asserted that his professional experience enables him to evaluate the claimant's legal circumstances impartially and provide appropriate guidance.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar has appeared before courts at all levels, including the Supreme Court of Canada in 2005.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar expressly indicated his willingness to serve as litigation guardian on a pro bono basis.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Colin Allan Millar is a retired British Columbia family lawyer with 44 years of professional experience.\")\n\nQuestion: Why does the respondent oppose the appointment of Mr. Millar?",
+      "answered_at": "2026-12-15T11:24:27-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What alternative does the respondent suggest for the litigation guardian?",
+      "answer": "The respondent suggests that the matter could be stood down and the Public Guardian and Trustee further consulted with respect to their participation, in the event that the court concluded that neither of the parties put forward by the respective litigants was an appropriate litigation guardian. Additionally, the respondent alternatively proposed the appointment of Ms. Darlene McIntosh.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4211,
+        "completion_tokens": 68,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004313
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL100",
+        "REL51",
+        "REL48",
+        "REL36",
+        "REL178",
+        "REL47",
+        "REL99",
+        "REL98",
+        "REL66",
+        "REL37"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Whether a respondent whose interests are adverse to the claimant may apply to appoint a litigation guardian for the claimant rather than merely objecting to or seeking removal of a guardian.\", \"ARISES_FROM\", \"The respondent, whose interests are adverse to the claimant in the family law proceeding, brought an application seeking appointment of a litigation guardian for the claimant.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"Whether a respondent whose interests are adverse to the claimant may apply to appoint a litigation guardian for the claimant rather than merely objecting to or seeking removal of a guardian.\", \"ARISES_FROM\", \"The claimant submitted that an adverse respondent could object to a proposed litigation guardian or seek removal under Rule 20-3(11), but could not apply to appoint the claimant's litigation guardian.\")\n\nQuestion: What alternative does the respondent suggest for the litigation guardian?",
+      "answered_at": "2026-12-15T11:24:29-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What stipulation does the Public Guardian and Trustee have regarding acting as litigation guardian?",
+      "answer": "The Public Guardian and Trustee is not willing to act as litigation guardian and takes the position that they cannot be ordered to do so without their consent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4170,
+        "completion_tokens": 31,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042165000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL193",
+        "REL191",
+        "REL86",
+        "REL190",
+        "REL192",
+        "REL150",
+        "REL215",
+        "REL151",
+        "REL40",
+        "REL38"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"ADDRESSES\", \"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"LEADS_TO\", \"The Public Guardian and Trustee cannot be appointed against its expressed refusal to consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee submitted that the court lacked authority to compel its appointment without consent.\")\n(\"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\", \"ARISES_FROM\", \"The Public Guardian and Trustee submitted that the court lacked authority to compel its appointment without consent.\")\n(\"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n\nQuestion: What stipulation does the Public Guardian and Trustee have regarding acting as litigation guardian?",
+      "answered_at": "2026-12-15T11:24:30-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What criteria must be met for the appointment of a litigation guardian?",
+      "answer": "Based on the case document and knowledge graph, the appointment of a litigation guardian must meet the following criteria established in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38:\n\n1.  **Incapacity:** The evidence must establish that the incompetent person is unable to act for themselves.\n2.  **Verified Mental Condition:** Evidence must be verified under oath regarding the incompetent person's mental condition and their inability to act as a plaintiff.\n3.  **Qualification, Preparation, and Indifference:** The litigation guardian must be qualified and prepared to act, and must be indifferent to the outcome of the proceeding. This includes:\n    *   Having no conflict of interest vis-à-vis the interest of the disabled person.\n    *   Being capable of providing a neutral, unbiased assessment of the legal situation.\n    *   Being in a position to offer an unclouded opinion on the appropriate course of action.\n    *   Having no interest in the outcome of the proceedings.\n4.  **Support for Claims:** The applicant must provide evidence to support the claims being made.\n5.  **Consents:** The applicant should obtain the consents of next of kin or explain their absence.\n6.  **Challenge to Representative Status:** The court must consider whether a personal representative or power of attorney is having their status challenged in the proceeding.\n\nAdditionally, the litigation guardian must act by a lawyer unless they are the Public Guardian and Trustee.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4197,
+        "completion_tokens": 315,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046695
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL186",
+        "REL178",
+        "REL65",
+        "REL196",
+        "REL92",
+        "REL98",
+        "REL100",
+        "REL90",
+        "REL66",
+        "REL91"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A litigation guardian must be capable of impartially assessing the dependent adult's legal circumstances and determining an appropriate course of action.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\")\n\nQuestion: What criteria must be met for the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:35-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What is the significance of the Gronnerud case in relation to litigation guardians?",
+      "answer": "The Gronnerud case is significant because it established six criteria to be considered when appointing a litigation guardian. These criteria include: (1) evidence must establish that the person under disability cannot independently act in the litigation; (2) sworn evidence should establish the person's mental condition and inability to conduct the litigation; (3) a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding; (4) the applicant should provide evidence to support the claims being made; (5) the applicant should obtain the consents of next of kin or explain their absence; and (6) the court should consider whether the proceeding challenges the status of a personal representative or holder of a power of attorney.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4253,
+        "completion_tokens": 148,
+        "cached_tokens": null,
+        "estimated_cost": 0.00044750000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL225",
+        "REL101",
+        "REL109",
+        "REL180",
+        "REL116",
+        "REL117",
+        "REL184",
+        "REL198",
+        "REL67",
+        "REL115"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"LEADS_TO\", \"The court identifies the third Gronnerud criterion as decisive and approves Colin Allan Millar's appointment as litigation guardian for Kenneth Wayne Eyles.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Gronnerud criterion two: sworn evidence should establish the person's mental condition and inability to conduct the litigation.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Gronnerud criterion six: the court should consider whether the proceeding challenges the status of a personal representative or holder of a power of attorney.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"LEADS_TO\", \"The claimant is incapable of independently conducting the litigation and requires a litigation guardian. The first Gronnerud criterion is satisfied.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n\nQuestion: What is the significance of the Gronnerud case in relation to litigation guardians?",
+      "answered_at": "2026-12-15T11:24:38-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What did Brennan attest regarding the claimant's situation before moving to the Lower Mainland?",
+      "answer": "Brennan attested that when he initially brought the claimant to the Lower Mainland, the claimant was dressed in rags and was in a very sorry physical condition.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4214,
+        "completion_tokens": 37,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042695000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL61",
+        "REL174",
+        "REL60",
+        "REL58",
+        "REL59",
+        "REL173",
+        "REL175",
+        "REL172",
+        "REL62",
+        "REL63"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The claimant relocated from Prince George to the Lower Mainland and resides with his youngest son, Brennan, in New Westminster.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan attested that he, his brother Jason, and Jason's partner Angie arranged the claimant's relocation at the claimant's request.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"Brennan attested that he, his brother Jason, and Jason's partner Angie arranged the claimant's relocation at the claimant's request.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The claimant relocated from Prince George to the Lower Mainland and resides with his youngest son, Brennan, in New Westminster.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The RCMP and Public Guardian and Trustee were informed of and involved in the circumstances surrounding the family dispute, but neither intervened in the dispute.\")\n\nQuestion: What did Brennan attest regarding the claimant's situation before moving to the Lower Mainland?",
+      "answered_at": "2026-12-15T11:24:39-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What evidence did the claimant provide to support his application for Mr. Millar as litigation guardian?",
+      "answer": "The claimant provided evidence that Mr. Millar is a retired family law lawyer with 44 years of experience who has appeared at all levels of court, including the Supreme Court of Canada in 2005. The claimant also submitted that Mr. Millar has known the claimant as a friend for over 45 years and has had extensive contact with the claimant since February 2025. Additionally, the claimant presented Mr. Millar's affidavit in which he attested that he was not involved in removing the claimant from Prince George, that his personal relationship would not prevent him from keeping the claimant's best interests at the forefront, and that he is prepared to act on a pro bono basis. The claimant further submitted that Mr. Millar has no financial interest in the outcome of the proceedings and possesses the skills and knowledge to provide a neutral, unbiased assessment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4184,
+        "completion_tokens": 186,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004463
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL15",
+        "REL99",
+        "REL47",
+        "REL135",
+        "REL17",
+        "REL210",
+        "REL18",
+        "REL49",
+        "REL19",
+        "REL110"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"A litigation guardian must be capable of impartially assessing the dependent adult's legal circumstances and determining an appropriate course of action.\", \"APPLIED_TO\", \"Millar has appeared before courts at all levels, including the Supreme Court of Canada in 2005.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar has appeared before courts at all levels, including the Supreme Court of Canada in 2005.\")\n(\"A litigation guardian must be capable of impartially assessing the dependent adult's legal circumstances and determining an appropriate course of action.\", \"LEADS_TO\", \"Millar satisfies the requirement of indifference. The evidence concerning his personal and family relationships and alleged participation in the relocation does not disqualify him.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar expressly indicated his willingness to serve as litigation guardian on a pro bono basis.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Colin Allan Millar is a retired British Columbia family lawyer with 44 years of professional experience.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar asserted that his professional experience enables him to evaluate the claimant's legal circumstances impartially and provide appropriate guidance.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"Millar had limited contact with the family during the preceding five years but maintained regular and extensive contact with the claimant following his relocation in February 2025.\")\n\nQuestion: What evidence did the claimant provide to support his application for Mr. Millar as litigation guardian?",
+      "answered_at": "2026-12-15T11:24:43-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "How does the court view the qualifications of Ms. McIntosh compared to Mr. Millar?",
+      "answer": "The court views Ms. McIntosh's qualifications as comparatively limited and objectively inferior to Mr. Millar's professional skills and experience.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4177,
+        "completion_tokens": 27,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042175000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL218",
+        "REL31",
+        "REL32",
+        "REL33",
+        "REL34",
+        "REL30",
+        "REL202",
+        "REL17",
+        "REL29",
+        "REL163"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"LEADS_TO\", \"McIntosh's demonstrated qualifications are comparatively limited and objectively inferior to Millar's professional skills and experience. She is not selected for appointment.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"McIntosh's affidavit provided limited evidence of qualifications relevant to performing the duties of a litigation guardian.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"Hearsay information suggested that McIntosh was a First Nations elder, university chancellor, and respected community figure, but those credentials were not established in the affidavit evidence.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The claimant opposed McIntosh's appointment, alleging insufficient independence, limited familiarity with the claimant, and potential alignment with the respondent.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The court identified no evidence establishing that McIntosh would align herself with the respondent's interests.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"Darlene Rose McIntosh is retired and has known both the claimant and respondent for approximately 40 years through their shared interest in lacrosse.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"LEADS_TO\", \"McIntosh's demonstrated qualifications are comparatively limited and objectively inferior to Millar's professional skills and experience. She is not selected for appointment.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar has appeared before courts at all levels, including the Supreme Court of Canada in 2005.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"APPLIED_TO\", \"The court identified no evidence establishing that McIntosh would align herself with the respondent's interests.\")\n\nQuestion: How does the court view the qualifications of Ms. McIntosh compared to Mr. Millar?",
+      "answered_at": "2026-12-15T11:24:43-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What did the court decide regarding the appointment of a litigation guardian?",
+      "answer": "The court approved the appointment of Mr. Colin Allan Millar as the litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4185,
+        "completion_tokens": 22,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004218
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL178",
+        "REL100",
+        "REL99",
+        "REL65",
+        "REL98",
+        "REL66",
+        "REL197",
+        "REL186",
+        "REL51",
+        "REL48"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"LEADS_TO\", \"The court identifies the third Gronnerud criterion as decisive and approves Colin Allan Millar's appointment as litigation guardian for Kenneth Wayne Eyles.\")\n(\"A litigation guardian must be capable of impartially assessing the dependent adult's legal circumstances and determining an appropriate course of action.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n\nQuestion: What did the court decide regarding the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:44-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What does the term 'indifference' mean in the context of appointing a litigation guardian?",
+      "answer": "In the context of appointing a litigation guardian, the term \"indifference\" means that the litigation guardian must have no personal stake in the outcome of the proceedings and must not possess any interests that conflict with those of the person under disability. It requires the guardian to be capable of providing a neutral, unbiased assessment of the legal situation and to offer an unclouded opinion as to the appropriate course of action, ensuring that the best interests of the dependent adult remain front and centre.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4219,
+        "completion_tokens": 97,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043645
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL187",
+        "REL140",
+        "REL81",
+        "REL185",
+        "REL82",
+        "REL132",
+        "REL230",
+        "REL131",
+        "REL211",
+        "REL188"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"APPLIED_TO\", \"The claimant opposed McIntosh's appointment, alleging insufficient independence, limited familiarity with the claimant, and potential alignment with the respondent.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"ADDRESSES\", \"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"ADDRESSES\", \"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"The claimant opposed McIntosh's appointment, alleging insufficient independence, limited familiarity with the claimant, and potential alignment with the respondent.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"LEADS_TO\", \"The court identifies the third Gronnerud criterion as decisive and approves Colin Allan Millar's appointment as litigation guardian for Kenneth Wayne Eyles.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"LEADS_TO\", \"Millar satisfies the requirement of indifference. The evidence concerning his personal and family relationships and alleged participation in the relocation does not disqualify him.\")\n(\"The requirement of indifference protects the dependent adult by ensuring that the adult's best interests remain the primary consideration.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n\nQuestion: What does the term 'indifference' mean in the context of appointing a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:51-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What was the claimant's objection to Ms. McIntosh as a potential litigation guardian?",
+      "answer": "The claimant objected to the appointment of Ms. McIntosh on the basis that she is not independent, does not know the claimant well, and will align with the respondent in the family law proceeding. Additionally, the claimant argued that a respondent who is adverse in interest cannot bring an application to appoint a litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4147,
+        "completion_tokens": 70,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004252000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL33",
+        "REL208",
+        "REL34",
+        "REL29",
+        "REL35",
+        "REL31",
+        "REL133",
+        "REL48",
+        "REL32",
+        "REL50"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The claimant opposed McIntosh's appointment, alleging insufficient independence, limited familiarity with the claimant, and potential alignment with the respondent.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"LEADS_TO\", \"There is no evidence establishing that McIntosh would align herself with the respondent's interests.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The court identified no evidence establishing that McIntosh would align herself with the respondent's interests.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"The respondent, whose interests are adverse to the claimant in the family law proceeding, brought an application seeking appointment of a litigation guardian for the claimant.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"McIntosh's affidavit provided limited evidence of qualifications relevant to performing the duties of a litigation guardian.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"The court identified no evidence establishing that McIntosh would align herself with the respondent's interests.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\", \"ARISES_FROM\", \"Hearsay information suggested that McIntosh was a First Nations elder, university chancellor, and respected community figure, but those credentials were not established in the affidavit evidence.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"McIntosh's affidavit provided limited evidence of qualifications relevant to performing the duties of a litigation guardian.\")\n\nQuestion: What was the claimant's objection to Ms. McIntosh as a potential litigation guardian?",
+      "answered_at": "2026-12-15T11:24:52-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What evidence is required to support a claim for the appointment of a litigation guardian?",
+      "answer": "Based on the case document and knowledge graph provided, the evidence required includes:\n\n1.  **Evidence establishing that the incompetent person is unable to act for themselves** (Paragraph 18).\n2.  **Evidence verified under oath regarding the incompetent's mental condition and their inability to act as a plaintiff** (Paragraph 19). In this specific case, this was satisfied by a letter from Dr. McShane dated June 20, 2025, and a Certificate of Fitness filed by former counsel Mr. Russell Tretiak on July 18, 2025.\n3.  **Evidence demonstrating that the proposed litigation guardian is qualified, prepared to act, and indifferent to the outcome of the proceeding** (Paragraph 20). This includes showing they have no conflict of interest and can provide a neutral, unbiased assessment.\n4.  **Evidence to support the claims being made by the applicant** (Paragraph 33).\n5.  **Consents of next of kin, or an explanation for their absence** (Paragraph 34).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4206,
+        "completion_tokens": 225,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045435
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL65",
+        "REL186",
+        "REL98",
+        "REL178",
+        "REL100",
+        "REL196",
+        "REL99",
+        "REL92",
+        "REL66",
+        "REL90"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"A litigation guardian must be capable of impartially assessing the dependent adult's legal circumstances and determining an appropriate course of action.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\")\n\nQuestion: What evidence is required to support a claim for the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:56-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What did the respondent allege regarding the claimant's removal to the Lower Mainland?",
+      "answer": "The respondent alleged that the removal of the claimant constituted elder abuse, curtailed the claimant's autonomy, and interfered with her rights as spouse and caregiver.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4272,
+        "completion_tokens": 34,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043230000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL58",
+        "REL62",
+        "REL61",
+        "REL172",
+        "REL60",
+        "REL59",
+        "REL176",
+        "REL63",
+        "REL195",
+        "REL89"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The claimant relocated from Prince George to the Lower Mainland and resides with his youngest son, Brennan, in New Westminster.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The claimant relocated from Prince George to the Lower Mainland and resides with his youngest son, Brennan, in New Westminster.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan attested that he, his brother Jason, and Jason's partner Angie arranged the claimant's relocation at the claimant's request.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The RCMP and Public Guardian and Trustee were informed of and involved in the circumstances surrounding the family dispute, but neither intervened in the dispute.\")\n(\"Supreme Court Family Rule 20-3(11) provides a mechanism for seeking removal of a litigation guardian. The provision was invoked by the claimant, but its alleged effect on an adverse party's standing to seek appointment was not decided.\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(11): removal of a litigation guardian.\")\n(\"Supreme Court Family Rule 20-3(11) provides a mechanism for seeking removal of a litigation guardian. The provision was invoked by the claimant, but its alleged effect on an adverse party's standing to seek appointment was not decided.\", \"ADDRESSES\", \"Whether a respondent whose interests are adverse to the claimant may apply to appoint a litigation guardian for the claimant rather than merely objecting to or seeking removal of a guardian.\")\n\nQuestion: What did the respondent allege regarding the claimant's removal to the Lower Mainland?",
+      "answered_at": "2026-12-15T11:24:57-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court respond to the respondent's concerns about Mr. Millar?",
+      "answer": "The court responded to the respondent's concerns by approving Mr. Millar's appointment as the litigation guardian. The court found that Mr. Millar met the necessary qualifications, was prepared to act, and satisfied the requirement of indifference. Specifically, the court noted that:\n\n*   Mr. Millar and the respondent's son, Brennan, denied under oath that Millar participated in the claimant's relocation, and the court accepted this denial.\n*   Mr. Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\n*   Mr. Millar asserted that he has no financial interest in the outcome and no interest adverse to the claimant.\n*   Mr. Millar's professional experience as a retired family lawyer with 44 years of practice enables him to evaluate the claimant's legal circumstances impartially.\n*   The court observed that the respondent's objection regarding the deterioration of her relationship with Millar's wife (the claimant's sister) was not adequately explained in the affidavit evidence.\n\nConsequently, the court concluded that Mr. Millar is indifferent to the outcome of the proceedings and approved his appointment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4261,
+        "completion_tokens": 249,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046345
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL26",
+        "REL23",
+        "REL24",
+        "REL25",
+        "REL20",
+        "REL28",
+        "REL27",
+        "REL21",
+        "REL22",
+        "REL17"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that he has no financial interest in the outcome of the proceedings and no interest adverse to the claimant.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar asserted that his professional experience enables him to evaluate the claimant's legal circumstances impartially and provide appropriate guidance.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar had limited contact with the family during the preceding five years but maintained regular and extensive contact with the claimant following his relocation in February 2025.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar's wife assists the claimant with medical appointments, dental care, surgery-related care, and specialist appointments.\")\n(\"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\", \"ARISES_FROM\", \"Millar has appeared before courts at all levels, including the Supreme Court of Canada in 2005.\")\n\nQuestion: How did the court respond to the respondent's concerns about Mr. Millar?",
+      "answered_at": "2026-12-15T11:25:01-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What role does the Public Guardian and Trustee play in litigation guardian appointments?",
+      "answer": "The Public Guardian and Trustee cannot be compelled to act as a litigation guardian without their consent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4186,
+        "completion_tokens": 20,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042160000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL193",
+        "REL192",
+        "REL86",
+        "REL190",
+        "REL191",
+        "REL38",
+        "REL178",
+        "REL51",
+        "REL40",
+        "REL150"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"ADDRESSES\", \"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\", \"ARISES_FROM\", \"The Public Guardian and Trustee submitted that the court lacked authority to compel its appointment without consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n\nQuestion: What role does the Public Guardian and Trustee play in litigation guardian appointments?",
+      "answered_at": "2026-12-15T11:25:02-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court say about the costs of the application?",
+      "answer": "The court stated that costs ordinarily follow the event unless there is a reason they should not, and since the respondent's counsel made no submissions identifying a reason to depart from that approach, the costs of the application will go to the claimant in the cause.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4083,
+        "completion_tokens": 52,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004161000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL171",
+        "REL223",
+        "REL96",
+        "REL57",
+        "REL170",
+        "REL56",
+        "REL224",
+        "REL99",
+        "REL227",
+        "REL150"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Costs ordinarily follow the outcome of the application unless a sufficient reason exists to depart from that approach.\", \"APPLIED_TO\", \"The respondent's counsel made no submissions identifying a reason to depart from the ordinary approach to costs.\")\n(\"Costs ordinarily follow the outcome of the application unless a sufficient reason exists to depart from that approach.\", \"LEADS_TO\", \"The claimant is awarded the costs of the application in the cause.\")\n(\"Costs ordinarily follow the outcome of the application unless a sufficient reason exists to depart from that approach.\", \"ADDRESSES\", \"Which party should receive the costs of the litigation guardian application.\")\n(\"Which party should receive the costs of the litigation guardian application.\", \"ARISES_FROM\", \"The respondent's counsel made no submissions identifying a reason to depart from the ordinary approach to costs.\")\n(\"Costs ordinarily follow the outcome of the application unless a sufficient reason exists to depart from that approach.\", \"APPLIED_TO\", \"The claimant succeeded in obtaining the appointment of his proposed litigation guardian.\")\n(\"Which party should receive the costs of the litigation guardian application.\", \"ARISES_FROM\", \"The claimant succeeded in obtaining the appointment of his proposed litigation guardian.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"LEADS_TO\", \"The court confines its determination to the appointment and suitability of a litigation guardian without resolving the competing allegations concerning the claimant's treatment or relocation.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"Gronnerud criterion four: an applicant should provide evidence supporting the claims advanced in the application.\", \"LEADS_TO\", \"The court identifies the third Gronnerud criterion as decisive and approves Colin Allan Millar's appointment as litigation guardian for Kenneth Wayne Eyles.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n\nQuestion: What did the court say about the costs of the application?",
+      "answered_at": "2026-12-15T11:25:03-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What is the relationship between Mr. Millar and the claimant?",
+      "answer": "Mr. Millar is a friend of the claimant who has known him for approximately 45 years.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4263,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042975
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL20",
+        "REL23",
+        "REL22",
+        "REL24",
+        "REL26",
+        "REL25",
+        "REL27",
+        "REL21",
+        "REL28",
+        "REL139"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that he has no financial interest in the outcome of the proceedings and no interest adverse to the claimant.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar's wife assists the claimant with medical appointments, dental care, surgery-related care, and specialist appointments.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar asserted that his professional experience enables him to evaluate the claimant's legal circumstances impartially and provide appropriate guidance.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar had limited contact with the family during the preceding five years but maintained regular and extensive contact with the claimant following his relocation in February 2025.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Indifference requires the litigation guardian to have no personal stake in the outcome of the proceedings.\", \"APPLIED_TO\", \"Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\")\n\nQuestion: What is the relationship between Mr. Millar and the claimant?",
+      "answered_at": "2026-12-15T11:25:03-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the outcome of the hearing regarding the appointment of a litigation guardian?",
+      "answer": "The court approved the appointment of Mr. Colin Allan Millar as the litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4169,
+        "completion_tokens": 22,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004202
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL100",
+        "REL178",
+        "REL99",
+        "REL65",
+        "REL98",
+        "REL66",
+        "REL48",
+        "REL51",
+        "REL197",
+        "REL47"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"DERIVES_FROM\", \"Supreme Court Family Rules, Rule 20-3(10): appointment of a litigation guardian by the court.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The respondent applied to appoint Darlene Rose McIntosh as litigation guardian, alternatively proposing the Public Guardian and Trustee.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"LEADS_TO\", \"The court identifies the third Gronnerud criterion as decisive and approves Colin Allan Millar's appointment as litigation guardian for Kenneth Wayne Eyles.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"The claimant applied under Supreme Court Family Rule 20-3(10) to appoint Colin Allan Millar as litigation guardian.\")\n\nQuestion: What was the outcome of the hearing regarding the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:25:04-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What did the respondent claim about the nature of her marriage with the claimant?",
+      "answer": "The respondent claimed that the parties' marriage was a happy one and that she was well looked after, and that the parties loved each other.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4240,
+        "completion_tokens": 29,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042835
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL61",
+        "REL28",
+        "REL43",
+        "REL175",
+        "REL60",
+        "REL176",
+        "REL26",
+        "REL27",
+        "REL62",
+        "REL22"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Whether obtaining the consent of next of kin or explaining its absence is necessary in the circumstances.\", \"ARISES_FROM\", \"The claimant and respondent married on January 5, 1971, separated on February 1, 2024, and have three biological adult sons. There are no children of the marriage for purposes of the proceeding.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The respondent opposed Millar's appointment because she believed he participated in removing the claimant from the family home.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar's wife assists the claimant with medical appointments, dental care, surgery-related care, and specialist appointments.\")\n\nQuestion: What did the respondent claim about the nature of her marriage with the claimant?",
+      "answered_at": "2026-12-15T11:25:04-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What is the significance of the claimant's cognitive impairment in this case?",
+      "answer": "The claimant's cognitive impairment is significant because it establishes that he is unable to act for himself or independently conduct the family law proceeding, thereby necessitating the appointment of a litigation guardian pursuant to Supreme Court Family Rule 20‑3(10). This fact was agreed upon by both parties and supported by evidence including a letter from Dr. McShane dated June 20, 2025, and a Certificate of Fitness filed by the claimant's former counsel, Mr. Russell Tretiak, on July 18, 2025.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4189,
+        "completion_tokens": 118,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043660000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL10",
+        "REL11",
+        "REL14",
+        "REL12",
+        "REL46",
+        "REL13",
+        "REL98",
+        "REL101",
+        "REL102",
+        "REL67"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\", \"ARISES_FROM\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\", \"ARISES_FROM\", \"The claimant commenced family law proceedings on February 11, 2025, concerning property division and debt.\")\n(\"Whether sufficient evidence concerning the claimant's mental condition and litigation incapacity has been provided.\", \"ARISES_FROM\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Whether sufficient evidence concerning the claimant's mental condition and litigation incapacity has been provided.\", \"ARISES_FROM\", \"Dr. McShane's letter dated June 20, 2025, included in the affidavit material, confirms the claimant's cognitive impairment.\")\n(\"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\", \"ARISES_FROM\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Whether sufficient evidence concerning the claimant's mental condition and litigation incapacity has been provided.\", \"ARISES_FROM\", \"The claimant's former counsel, Russell Tretiak, filed a Certificate of Fitness on July 18, 2025, supporting the claimant's incapacity.\")\n(\"The court may appoint a litigation guardian pursuant to Supreme Court Family Rule 20-3(10).\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"APPLIED_TO\", \"Both parties agree that the claimant is cognitively impaired, cannot independently conduct the litigation, and requires a litigation guardian.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"APPLIED_TO\", \"Dr. McShane's letter dated June 20, 2025, included in the affidavit material, confirms the claimant's cognitive impairment.\")\n(\"Gronnerud criterion one: evidence must establish that the person under disability cannot independently act in the litigation.\", \"ADDRESSES\", \"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\")\n\nQuestion: What is the significance of the claimant's cognitive impairment in this case?",
+      "answered_at": "2026-12-15T11:25:06-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What did the court mention regarding the involvement of the RCMP and PGT?",
+      "answer": "The court mentioned that both the RCMP and the PGT have been informed and involved in the matter, but neither injected themselves into the dispute.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4195,
+        "completion_tokens": 29,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042385
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL63",
+        "REL177",
+        "REL150",
+        "REL151",
+        "REL192",
+        "REL193",
+        "REL190",
+        "REL191",
+        "REL215",
+        "REL40"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The RCMP and Public Guardian and Trustee were informed of and involved in the circumstances surrounding the family dispute, but neither intervened in the dispute.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The RCMP and Public Guardian and Trustee were informed of and involved in the circumstances surrounding the family dispute, but neither intervened in the dispute.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee filed a response expressly declining to act as the claimant's litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"APPLIED_TO\", \"The Public Guardian and Trustee submitted that the court lacked authority to compel its appointment without consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Blue v. Esquimalt (Township) et al., 2004 BCSC 1241. Authority supporting the requirement of the Public Guardian and Trustee's consent to appointment.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Gill v. Morin, 2010 BCSC 503. Authority supporting the rule that the Public Guardian and Trustee cannot be compelled to serve as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Marits v. Wolber S.A., 1997 CanLII 2483 (BCCA). Authority supporting the requirement of consent before appointing the Public Guardian and Trustee as litigation guardian.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"DERIVES_FROM\", \"Wu v. Lin, 2004 BCSC 1042. Authority supporting the prohibition against compelling the Public Guardian and Trustee to act as litigation guardian without consent.\")\n(\"The court cannot compel the Public Guardian and Trustee to act as litigation guardian without its consent.\", \"LEADS_TO\", \"The Public Guardian and Trustee cannot be appointed against its expressed refusal to consent.\")\n(\"Whether the Public Guardian and Trustee may be appointed as litigation guardian despite expressly withholding consent.\", \"ARISES_FROM\", \"The Public Guardian and Trustee submitted that the court lacked authority to compel its appointment without consent.\")\n\nQuestion: What did the court mention regarding the involvement of the RCMP and PGT?",
+      "answered_at": "2026-12-15T11:25:07-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What did the court say about the suitability of the proposed litigation guardians?",
+      "answer": "The court found that Mr. Colin Millar meets all the qualifications, is prepared to act, and is indifferent to the outcome of the proceedings, and therefore approved his appointment as the litigation guardian. The court noted that Ms. Darlene McIntosh's qualifications were somewhat sparse and, on an objective view, inferior to the skills and background of Mr. Millar.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4182,
+        "completion_tokens": 74,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004293
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL164",
+        "REL220",
+        "REL93",
+        "REL92",
+        "REL90",
+        "REL91",
+        "REL196",
+        "REL156",
+        "REL157",
+        "REL217"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"APPLIED_TO\", \"The respondent alternatively requested that the matter be stood down for further consultation with the Public Guardian and Trustee if neither proposed individual was suitable.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"LEADS_TO\", \"Further consultation with the Public Guardian and Trustee is unnecessary because the court has identified a suitable litigation guardian. The alternative request to stand down the matter is not pursued.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether the matter should be stood down for further consultation with the Public Guardian and Trustee.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Which proposed litigation guardian should be appointed to protect the claimant's best interests in the family law proceeding.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether Colin Allan Millar possesses the qualifications, experience, and willingness necessary to serve as litigation guardian.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"ADDRESSES\", \"Whether Darlene Rose McIntosh possesses sufficient qualifications and independence to serve as the claimant's litigation guardian.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"DERIVES_FROM\", \"Gronnerud (Litigation Guardians of) v. Gronnerud Estate, 2002 SCC 38. Establishes six criteria governing the appointment of litigation guardians and explains the requirement of indifference.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"APPLIED_TO\", \"Millar expressly indicated his willingness to serve as litigation guardian on a pro bono basis.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"APPLIED_TO\", \"Millar attested that he has no financial interest in the outcome of the proceedings and no interest adverse to the claimant.\")\n(\"In assessing competing proposed litigation guardians, the court evaluates their demonstrated qualifications, willingness, and independence against the applicable appointment criteria.\", \"LEADS_TO\", \"Millar possesses sufficient professional qualifications and experience and is prepared to act as litigation guardian without remuneration.\")\n\nQuestion: What did the court say about the suitability of the proposed litigation guardians?",
+      "answered_at": "2026-12-15T11:25:09-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What was the general theme of the disputes between the parties in this case?",
+      "answer": "The general theme of the disputes between the parties in this case was the appointment of a litigation guardian for the cognitively impaired claimant, specifically regarding the qualifications, independence, and indifference of the proposed candidates (Mr. Colin Millar and Ms. Darlene McIntosh) and the underlying allegations concerning the claimant's relocation from Prince George to the Lower Mainland.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3972,
+        "completion_tokens": 74,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040830000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 6,
+      "triple_ids": [
+        "REL126",
+        "REL20",
+        "REL109",
+        "REL41",
+        "REL122",
+        "REL199"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Gronnerud criterion three: a proposed litigation guardian must be qualified, willing to act, and indifferent to the outcome of the proceeding.\", \"APPLIED_TO\", \"Millar has been the claimant's friend for approximately 45 years, is married to the respondent's sister, and is the uncle of the parties' three sons.\")\n(\"Whether the applicants have provided evidence supporting their claims concerning the appointment of a litigation guardian.\", \"ARISES_FROM\", \"The parties submitted affidavit material and other evidence supporting their respective applications and objections.\")\n(\"Gronnerud criterion four: an applicant should provide evidence supporting the claims advanced in the application.\", \"APPLIED_TO\", \"The parties submitted affidavit material and other evidence supporting their respective applications and objections.\")\n(\"Gronnerud criterion two: sworn evidence should establish the person's mental condition and inability to conduct the litigation.\", \"LEADS_TO\", \"The medical letter, Certificate of Fitness, affidavit material, and parties' agreement sufficiently establish the claimant's incapacity. The second Gronnerud criterion is satisfied.\")\n\nQuestion: What was the general theme of the disputes between the parties in this case?",
+      "answered_at": "2026-12-15T11:25:10-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "When did the claimant and respondent separate?",
+      "answer": "February 1, 2024",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4232,
+        "completion_tokens": 10,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004247
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL43",
+        "REL28",
+        "REL44",
+        "REL11",
+        "REL21",
+        "REL175",
+        "REL176",
+        "REL27",
+        "REL61",
+        "REL124"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether obtaining the consent of next of kin or explaining its absence is necessary in the circumstances.\", \"ARISES_FROM\", \"The claimant and respondent married on January 5, 1971, separated on February 1, 2024, and have three biological adult sons. There are no children of the marriage for purposes of the proceeding.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"The relationship between the respondent and her sister, Millar's wife, had deteriorated, but the affidavit evidence did not adequately establish the circumstances or cause of that deterioration.\")\n(\"Whether obtaining the consent of next of kin or explaining its absence is necessary in the circumstances.\", \"ARISES_FROM\", \"The claimant commenced family law proceedings on February 11, 2025, concerning property division and debt.\")\n(\"Whether the claimant's cognitive impairment renders him incapable of independently conducting the family law proceeding and requires appointment of a litigation guardian.\", \"ARISES_FROM\", \"The claimant commenced family law proceedings on February 11, 2025, concerning property division and debt.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Millar had limited contact with the family during the preceding five years but maintained regular and extensive contact with the claimant following his relocation in February 2025.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"Gronnerud criterion five: an applicant should obtain the consent of next of kin or explain why such consent has not been obtained.\", \"APPLIED_TO\", \"The claimant commenced family law proceedings on February 11, 2025, concerning property division and debt.\")\n\nQuestion: When did the claimant and respondent separate?",
+      "answered_at": "2026-12-15T11:25:10-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What did Brennan assert about the claimant's wishes regarding moving?",
+      "answer": "Brennan asserted that the claimant indicated he wanted to spend Christmas in Prince George with his grandchildren, after which he would be ready to leave the Prince George area.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4203,
+        "completion_tokens": 35,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042555
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL61",
+        "REL59",
+        "REL60",
+        "REL174",
+        "REL27",
+        "REL173",
+        "REL58",
+        "REL175",
+        "REL62",
+        "REL130"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan attested that he, his brother Jason, and Jason's partner Angie arranged the claimant's relocation at the claimant's request.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"Brennan alleged that the respondent had emotionally and financially mistreated the claimant, depleted his bank accounts, and increased his personal debt.\")\n(\"Whether Millar satisfies the requirement of indifference notwithstanding his friendship with the claimant, family relationships, and alleged involvement in the claimant's relocation.\", \"ARISES_FROM\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"Brennan attested that he, his brother Jason, and Jason's partner Angie arranged the claimant's relocation at the claimant's request.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The claimant relocated from Prince George to the Lower Mainland and resides with his youngest son, Brennan, in New Westminster.\")\n(\"The scope of the appointment application is the selection and suitability of a litigation guardian rather than adjudication of the underlying family dispute.\", \"APPLIED_TO\", \"The respondent denied Brennan's allegations and maintained that the claimant had been properly cared for during their marriage.\")\n(\"Whether the competing allegations concerning the claimant's treatment and relocation require determination beyond their relevance to the proposed guardians' suitability.\", \"ARISES_FROM\", \"The respondent alleged that the claimant's relocation constituted elder abuse and interfered with the claimant's autonomy and her rights as spouse and caregiver.\")\n(\"The requirement of indifference prohibits a litigation guardian from possessing interests that conflict with those of the person under disability.\", \"APPLIED_TO\", \"Both Millar and Brennan denied under oath that Millar participated in arranging or carrying out the claimant's relocation.\")\n\nQuestion: What did Brennan assert about the claimant's wishes regarding moving?",
+      "answered_at": "2026-12-15T11:25:11-05:00"
+    }
+  ]
+}

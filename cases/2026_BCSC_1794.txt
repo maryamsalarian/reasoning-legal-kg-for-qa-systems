@@ -1,0 +1,92 @@
+
+2026 BCSC 1794 Morton v Union of BC Indian Chiefs
+IN THE SUPREME COURT OF BRITISH COLUMBIA
+Citation:
+Morton v Union of BC Indian Chiefs,
+2026 BCSC 1794
+Date: 20260922
+Docket: 19462
+Registry: Quesnel
+Between:
+Pat Morton
+Plaintiff
+And
+Union of BC Indian Chiefs
+Defendant
+Before: The Honourable Justice Ahmad
+Reasons for Judgment as to costs under Protection of Public Participation Act, SBC 2019, c 3, s 7(1)
+The Plaintiff, appearing in person:
+P. Morton
+Counsel for the Defendant:
+A.L. Doolittle
+N.E. John
+Written Submissions of the Plaintiff Received:
+May 26, 2026
+Response Submissions of the Defendant Received:
+June 15, 2026
+Reply Submissions of the Plaintiff Received:
+June 24, 2026
+Place and Date of Judgment:
+Quesnel, B.C.
+September 22, 2026
+I. INTRODUCTION
+[1] On April 2, 2024, the Union of BC Indian Chiefs ("UBCIC") sent a letter to Quesnel's mayor and council ("Council") protesting Pat Morton's purchase and distribution of a book that the UCBIC denounces as promoting residential school denialism. Ms. Morton is married to the mayor of Quesnel.
+[2] Ms. Morton commenced this action against the UBCIC, alleging that the UBCIC's statement ("Impugned Statement") was defamatory and caused her harm, in the form of reputational harm, emotional distress, and business losses.
+[3] Relying on the Protection of Public Participation Act, SBC 2019, c 3 [PPPA], the UBCIC applied to have the claim against it dismissed. By reasons for judgment dated April 30, 2026, indexed at 2026 BCSC 788 ("Dismissal Reasons"), I granted UBCIC's application and dismissed Ms. Morton's defamation claim.
+[4] Given the dismissal, s 7(1) of the PPPA provides that the UBCIC is entitled to costs on the application and in the proceeding, assessed as costs on a full indemnity basis. However, Ms. Morton was provided with the opportunity to file written submissions if she opposed that presumptive order, with opportunity for response and further reply: Dismissal Reasons at paras 155-156.
+[5] Both parties filed submissions. These are my reasons on costs, which are to be read in conjunction with the Dismissal Reasons. I have adopted the defined terms in the Dismissal Reasons in these reasons.
+II. LEGAL FRAMEWORK
+[6] Under s 7(1) of the PPPA, a successful applicant (defendant) on an application to dismiss a claim is presumptively entitled to costs on the application and in the proceeding, assessed as costs on a fully indemnity basis, "unless the court considered that assessment inappropriate in the circumstances".
+[7] The discretion afforded by s 7(1) requires an individualized assessment, informed by the unique matrix of the case and importantly, the court's legal and factual findings": Mawhinney v Stewart, 2023 BCCA 484 at para 40 [Mawhinney]. Relevant factors include: (a) considerations which guide the exercise of discretion for costs in other civil proceedings, (b) any determinations made under ss 4(2)(a) and (b) of the PPPA, (c) any findings made as to the motivation of the parties, and (d) the manner in which the parties have conducted the proceedings: Mawhinney at paras 44-48, citing Fortress Real Developments Inc. v Rabidoux, 2018 ONCA 686 at para 67; CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231 at paras 240-241.
+[8] While the court may also consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation ("SLAPP"), it is not required: Mawhinney at para 49.
+[9] Ultimately, the exercise of the discretion must be fair and reasonable, "having regard to all relevant factors, including the legislation": Hobbs v Warner, 2021 BCCA 290 at para 103.
+III. DISCUSSION AND ANALYSIS
+[10] Ms. Morton raises several arguments in support of her position that it would be inappropriate to award full indemnity costs against her. Generally speaking, those arguments simply reflect her disagreement with the factual and legal findings in the Dismissal Reasons and her misapprehension of the purpose of the PPPA. Her third argument that the presumptive costs order would create financial hardship is unsupported on the evidence.
+[11] None persuade me that it would be inappropriate to make the presumptive order for costs. I will consider those arguments first.
+A. Assertions of Fact
+[12] As her first position, Ms. Morton reiterates several of the same arguments she made at the dismissal application. Specifically, she asserts that:
+a) "[t]his proceeding involved serious allegations affecting [her] personal and professional reputation";
+b) the UBCIC did not need to identify her, her husband, or her son's business in the Impugned Statement; and
+c) she "raised legitimate and arguable issues regarding defamatory meaning, reputational harm, and false factual allegations."
+[13] All of those assertions were considered and rejected at the dismissal hearing.
+[14] First, no causal link was found between the Impugned Statement and the alleged harm to her reputation. In fact, I found that there was no or little evidence that Ms. Morton suffered any harm in any of the forms alleged, and ultimately concluded that Ms. Morton had incurred "negligible (if any) harm" as a result of the Impugned Statement: Dismissal Reasons at paras 123-143, 152.
+[15] In respect of the second assertion, I concluded that the UBCIC's letter to Council ("UBCIC Letter"), which included the Impugned Statement, was specifically written in response to what the UBCIC perceived as Council's promotion of the book. The fact that Ms. Morton is the mayor's wife tied her to Council. Accordingly, that relationship was "directly relevant to the view that Council promoted the book, that being the very issue that the UBCIC Letter was intended to address": Dismissal Reasons at para 107. Naming both Ms. Morton and her husband, the mayor, was necessary.
+[16] I also concluded that Ms. Morton's son did not suffer any business loss as the result of the Impugned Statement: Dismissal Reasons at paras 124-125. That being the case, the fact that his business was referenced in the Impugned Statement has no impact on this analysis.
+[17] The third assertion regarding the legitimacy of her claims is directly contradicted by the fact that her claim was dismissed. Having said that, I acknowledge that the Dismissal Reasons do not include any findings regarding the potentially defamatory nature of the Impugned Statement. The finding that the UBCIC had valid defences--justification, fair comment, and qualified privilege--made it unnecessary to make that finding. Ms. Morton's claim for defamation was dismissed, regardless of whether the Impugned Statement was defamatory.
+[18] Moreover, as noted, I rejected Ms. Morton's allegations of harm and concluded that Impugned Statement was "substantially true": Dismissal Reasons at paras 63-68.
+[19] Having previously rejected each assertion that Ms. Morton raises on this application, it follows that none is a sufficient basis on which to find that it would be inappropriate to award full indemnity costs against her.
+B. Assertions of Law
+[20] The same can be said for the second basis on which Ms. Morton disputes the presumptive costs order: (a) that she believed the PPPA was aimed at "suppressing debate and participation", and (b) that she did not know it could apply to a claim brought by a "private individual who was not participating in a public debate or campaign and who had no opportunity to respond to the allegations".
+[21] First, for the reasons set out in the Dismissal Reasons at paras 44-49, the PPPA, including the presumptive cost provision, does apply. Ms. Morton's misunderstanding of the effect or the scope of the PPPA is irrelevant to that conclusion.
+[22] In any event, Ms. Morton's assertion that she was "not participating in public debate or campaign" is disingenuous. There has been an ongoing national dialogue regarding the history of residential schools and reconciliation, particularly in the past 11 years since the release of the Truth and Reconciliation Commission of Canada's report in 2015. It was in that context that Ms. Morton made her opinion regarding residential schools public through her Facebook posts, her distribution of the book (including to a local school), and her public comments at the April 2 Meeting.
+[23] Moreover, given the significant volume and nature of the online commentary following the March 19 Meeting and the attendance and charged atmosphere at the April 2 Meeting, it is difficult to accept that Ms. Morton was not aware of the "public debate" surrounding the issue when she filed the defamation claim.
+[24] As I have already concluded, Ms. Morton's misapprehension of the scope or application of the PPPA is irrelevant on this analysis. In any event, I do not accept Ms. Morton's assertion that she was "not participating in public debate or campaign" as credible.
+[25] The basis of her assertion that she had "no opportunity to respond to the allegation" (presumably contained in the Impugned Statement) is unclear. However, the fact that she commenced the defamation action, responded to the dismissal application, and now has been given the opportunity to dispute the presumptive costs award, belies the assertion.
+[26] This second basis on which Ms. Morton says the presumptive costs order should not be made is not persuasive.
+C. Alleged Financial Hardship
+[27] Finally, Ms. Morton claims that a full indemnity costs order will create significant financial hardship for her. However, with only an unsworn statement contained in her reply submissions that "[her] only pensions are from Canada Pension and Old Age Pension", she provides no evidence to support that statement. Rather, a land title search and BC Assessment report indicate that she jointly owns property with her husband free and clear of any mortgages, with a 2026 assessed value of $695,000. To the extent that it is a relevant consideration on this issue of costs (and I make no finding in that regard), Ms. Morton has failed to prove any "financial hardship".
+[28] To summarize, especially in light of the legal and factual findings made in the Dismissal Reasons, I am not persuaded that any of the bases on which Ms. Morton relies are sufficient to overcome the presumption of full indemnity costs.
+[29] Other factors informed by the unique matrix of this case support that conclusion.
+D. Other Factors
+1. Offer to Settle
+[30] Noting that it would be entitled to full indemnity costs if it succeeded on the dismissal application on December 8, 2025, the UBCIC offered to accept $20,000 from Ms. Morton to resolve the action. At the time, the matter had been before the Court for one day, and it was anticipated that another day would be required to complete the hearing. The offer was roughly half of the UBCIC's legal costs and disbursements at that time.
+[31] Mrs. Morton did not respond to that settlement offer.
+[32] Notably, the offer included the UBCIC's rationale for the offer. It explained:
+In our view, this offer is a generous, as the Union is very likely to be successful in having your claim dismissed and we do not see a basis for the Court to deviate from the presumption that you pay the Union full indemnity costs. You have tendered no evidence that there is a causal connection between any damages suffered by you to the Union Letter. Accordingly, you cannot succeed in persuading the Court that (1) there was harm to you caused by the Union Letter; or (2) that such harm is serious enough to outweigh the value of the Union's freedom of expression. On this basis alone (without needing to go into the details of the various defences raised by the Union), your claim will almost certainly be dismissed.
+[33] Indeed, while I also concluded that the UBCIC had raised valid defences, the rationale set out in the settlement offer proved to be accurate.
+[34] The UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond militate against deviating from the presumptive costs award.
+2. Determinations Made Under s 4 of the PPPA
+[35] As noted, because the UBCIC focussed the "merits-based hurdle" under s 4(2)(a) on the validity of its defences, no findings were made as to whether Ms. Morton established a prima facie defamation claim.
+[36] However, in my view, the determinations made in respect of the "public weighing exercise" under s. 4(2)(b) are significant. On that analysis, I concluded that there was a "high public interest" in protecting the UBCIC's expression that outweighed the "negligible (if any) harm" that Ms. Morton may have incurred as a result of the Impugned Statement: Dismissal Reasons at paras 144-151.
+[37] That conclusion was based on several considerations including that the UBCIC Letter and the Impugned Statement constituted participation in political decision-making and fell "squarely within the s. 2(b) core values most deserving of protection": Dismissal Reasons at para 150.
+[38] That finding militates in favour of the appropriateness of the presumptive costs order.
+3. Motivation of the Parties
+[39] No explicit conclusions were made regarding Ms. Morton's motivation in respect of either her distribution of the book or her commencement of the defamation action. However, in the assessment under s 4(2)(b), I discussed in the Dismissal Reasons the UBCIC's motivation in writing the UBCIC Letter:
+[148] As noted, the UBCIC has a long and established history of activism and advocacy in the public interest and has been vocal in challenging residential school denialism. Given its well-documented work in that regard, there can be little, if any, dispute that the UBCIC Letter was written with that goal in mind and, in particular, with the goal of responding to what it viewed as the dissemination of misinformation harmful to residential school survivors and their families .
+[149] The individuals the UBCIC Letter was intended to protect--Indigenous people generally and residential school survivors and their families in particular--are also a marginalized, protected group in Canadian society which further enhances the public interest in protecting its expression.
+[40] I also concluded that, given its mandate, the UBCIC had a "legal, social, or moral duty" to communicate with Council about its honestly held concerns as set out in the Impugned statement: Dismissal Reasons at para 99.
+[41] In my view, that motivation weighs in favour of the appropriateness of the presumptive costs order.
+V. CONCLUSION
+[42] As outlined above, none of the arguments offered by Ms. Morton persuades me that it would be inappropriate to make the presumptive order for costs. To the contrary, taking into account the unique circumstances of this case, including the legal and factual findings made at the dismissal hearing, I am satisfied that the presumptive costs order set out in s 7(1) of the PPPA is appropriate.
+[43] Accordingly, the UBCIC is entitled to costs on the application, including this application for costs, and in the proceeding, assessed as costs on a full indemnity basis.
+"Ahmad J."

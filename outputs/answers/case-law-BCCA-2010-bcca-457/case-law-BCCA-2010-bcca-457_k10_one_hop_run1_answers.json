@@ -1,0 +1,1476 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "case-law-BCCA-2010-bcca-457",
+    "condition": "one_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/case-law-BCCA-2010-bcca-457.txt",
+    "document_sha256": "20bbf459329147b6f381c3c9da7137e040f660d788e88de5753b1e61a4543177",
+    "questions_file": "outputs/questions/case-law-BCCA-2010-bcca-457_2026-12-09_1511_questions.json",
+    "questions_sha256": "d673726f3424584ed8023fee55b7a0ee67d37cba37dd4f5eeb7e000b3d53d0f9",
+    "subgraph_file": "outputs/subgraphs/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_k10_subgraph.json",
+    "subgraph_sha256": "7a54462f11a809fa9e87881b86ff771b0d49d95295a21dfae0e1c88bb71d73a6",
+    "triple_list": "one_hop",
+    "started": "2026-12-15T11:30:00-05:00",
+    "updated": "2026-12-15T11:31:47-05:00",
+    "totals": {
+      "prompt_tokens": 278834,
+      "completion_tokens": 4394,
+      "cached_tokens": null,
+      "estimated_cost": 0.028543
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the main issue in the case of Conner v. Bulla?",
+      "answer": "The main issue in the case of *Conner v. Bulla* was whether the Court of Appeal should grant relief from forfeiture to the purchaser, Mr. Conner, who had repudiated the agreement to purchase a one-half interest in the property, thereby entitling him to the return of the partial purchase payments he had made to the vendor, Mr. Bulla, after deducting any proven damages.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 6131,
+        "completion_tokens": 85,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006258500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_009",
+        "REL_010",
+        "REL_006",
+        "REL_007",
+        "REL_001",
+        "REL_005",
+        "REL_004",
+        "REL_003",
+        "REL_002",
+        "REL_056"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"216927 Alberta Ltd. v. New Town of Fox Creek, 3 W.W.R. 321 (Alta. C.A.): accepted purchaser repudiation bars common-law recovery.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n\nQuestion: What was the main issue in the case of Conner v. Bulla?",
+      "answered_at": "2026-12-15T11:30:02-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was the amount that Mr. Conner initially paid to Mr. Bulla?",
+      "answer": "$125,000",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5435,
+        "completion_tokens": 9,
+        "cached_tokens": null,
+        "estimated_cost": 0.00054485
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 9,
+      "triple_ids": [
+        "REL_056",
+        "REL_017",
+        "REL_029",
+        "REL_197",
+        "REL_144",
+        "REL_025",
+        "REL_235",
+        "REL_231",
+        "REL_236"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"LEADS_TO\", \"The finding of a 50 percent interest for $250,000, with $125,000 initially and $1,250 monthly, stands.\")\n\nQuestion: What was the amount that Mr. Conner initially paid to Mr. Bulla?",
+      "answered_at": "2026-12-15T11:30:03-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What arrangement did the judge find regarding Mr. Conner's payment obligations?",
+      "answer": "The judge found that the arrangement was for Mr. Conner to purchase a one-half interest in the property for a total consideration of $250,000. He was to pay one-half of the agreed amount ($125,000) initially, and the balance of $125,000 was to be paid in monthly instalments of $1,250 per month until the purchase price was paid in full. In practical terms, the tenant of the property was to pay $1,250 per month, and those funds would be paid over to Mr. Bulla directly in satisfaction of Mr. Conner's obligation.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5533,
+        "completion_tokens": 139,
+        "cached_tokens": null,
+        "estimated_cost": 0.00057415
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_185",
+        "REL_017",
+        "REL_035",
+        "REL_051",
+        "REL_149",
+        "REL_169",
+        "REL_009",
+        "REL_032",
+        "REL_156",
+        "REL_197"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Conner was found responsible for damage during tenancy.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n\nQuestion: What arrangement did the judge find regarding Mr. Conner's payment obligations?",
+      "answered_at": "2026-12-15T11:30:06-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What happened to the tenant of the property during the agreement?",
+      "answer": "The tenant of the property departed by the early fall of 2004 and ceased paying rent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5435,
+        "completion_tokens": 22,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005468
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_021",
+        "REL_020",
+        "REL_042",
+        "REL_167",
+        "REL_011",
+        "REL_022",
+        "REL_013",
+        "REL_023",
+        "REL_041",
+        "REL_175"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The tenant departed by early fall 2004 and ceased paying rent.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"Tenant rent of $1,250 was intended to satisfy monthly purchase payments.\")\n(\"What vendor losses should be considered?\", \"ARISES_FROM\", \"The tenant departed by early fall 2004 and ceased paying rent.\")\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla owned residential property at 8051 Coleman Street, Mission, British Columbia, in 2003.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"Conner ceased payments and withdrew from the agreement.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner alleged purchase of most of the property for road access, excluding a small strip.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What vendor losses should be considered?\", \"ARISES_FROM\", \"Conner took possession with consent in early 2004 and installed a tenant.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n\nQuestion: What happened to the tenant of the property during the agreement?",
+      "answered_at": "2026-12-15T11:30:07-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What did Mr. Bulla do after the tenant vacated the property?",
+      "answer": "After the tenant vacated the property, Mr. Bulla took control of the house, boarded it up, discovered extensive damage due to excessive moisture, arranged for extensive repairs to be carried out to the structure, and later the house burned down.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5457,
+        "completion_tokens": 50,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005532000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_167",
+        "REL_168",
+        "REL_056",
+        "REL_175",
+        "REL_158",
+        "REL_159",
+        "REL_058",
+        "REL_011",
+        "REL_021",
+        "REL_044"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla owned residential property at 8051 Coleman Street, Mission, British Columbia, in 2003.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The tenant departed by early fall 2004 and ceased paying rent.\")\n(\"What vendor losses should be considered?\", \"ARISES_FROM\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n\nQuestion: What did Mr. Bulla do after the tenant vacated the property?",
+      "answered_at": "2026-12-15T11:30:08-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "What did the judge conclude about Mr. Conner's actions regarding the agreement?",
+      "answer": "The judge concluded that Mr. Conner breached the agreement by ceasing his monthly payments and withdrawing from the contract.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5435,
+        "completion_tokens": 24,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005471
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_185",
+        "REL_149",
+        "REL_036",
+        "REL_023",
+        "REL_153",
+        "REL_051",
+        "REL_022",
+        "REL_032",
+        "REL_156",
+        "REL_174"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted repudiation differs from rescission; a purchaser cannot benefit from unilateral wrongdoing.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"Conner ceased payments and withdrew from the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Conner ceased payments and withdrew from the agreement.\")\n\nQuestion: What did the judge conclude about Mr. Conner's actions regarding the agreement?",
+      "answered_at": "2026-12-15T11:30:09-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "Did the judge accept Mr. Bulla's claim of repayment to Mr. Conner?",
+      "answer": "No",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5447,
+        "completion_tokens": 2,
+        "cached_tokens": null,
+        "estimated_cost": 0.000545
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_056",
+        "REL_058",
+        "REL_057",
+        "REL_059",
+        "REL_149",
+        "REL_185",
+        "REL_051",
+        "REL_032",
+        "REL_153",
+        "REL_036"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged repayment of $75,000.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted repudiation differs from rescission; a purchaser cannot benefit from unilateral wrongdoing.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n\nQuestion: Did the judge accept Mr. Bulla's claim of repayment to Mr. Conner?",
+      "answered_at": "2026-12-15T11:30:09-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "How much total had Mr. Bulla received from Mr. Conner according to the judge's findings?",
+      "answer": "Approximately $131,000",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5875,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00058915
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_056",
+        "REL_058",
+        "REL_009",
+        "REL_007",
+        "REL_001",
+        "REL_006",
+        "REL_003",
+        "REL_010",
+        "REL_057",
+        "REL_059"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged repayment of $75,000.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n\nQuestion: How much total had Mr. Bulla received from Mr. Conner according to the judge's findings?",
+      "answered_at": "2026-12-15T11:30:10-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What did the judge order regarding the repayment to Mr. Conner?",
+      "answer": "The judge ordered that the sum of $125,000 be repaid by Mr. Bulla to Mr. Conner.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5690,
+        "completion_tokens": 30,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005735
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_185",
+        "REL_149",
+        "REL_051",
+        "REL_035",
+        "REL_009",
+        "REL_032",
+        "REL_007",
+        "REL_208",
+        "REL_001",
+        "REL_017"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"LEADS_TO\", \"Conner had no common-law right to recover purchase money after repudiation.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n\nQuestion: What did the judge order regarding the repayment to Mr. Conner?",
+      "answered_at": "2026-12-15T11:30:11-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What principle did the court acknowledge regarding the retention of payments made by a purchaser?",
+      "answer": "The court acknowledged the principle that if monies paid by a purchaser to a vendor of realty are characterized as a true deposit, then upon repudiation of an agreement to purchase by the purchaser, such monies may be retained by the vendor. Additionally, the court noted that where a purchaser repudiates the contract and the vendor elects to accept the repudiation, the purchaser loses their right to recover their purchase money at common law, treating the money as forfeited, unless the court exercises its equitable jurisdiction under s. 24 of the Law and Equity Act to grant relief from forfeiture.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5646,
+        "completion_tokens": 123,
+        "cached_tokens": null,
+        "estimated_cost": 0.00058305
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_116",
+        "REL_079",
+        "REL_123",
+        "REL_115",
+        "REL_086",
+        "REL_029",
+        "REL_030",
+        "REL_122",
+        "REL_147",
+        "REL_085"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"ADDRESSES\", \"Was the initial payment a true deposit or partial purchase payment?\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"DERIVES_FROM\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"ADDRESSES\", \"Did the trial judge err in presuming repayment subject only to proven damages?\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"DERIVES_FROM\", \"216927 Alberta Ltd. v. New Town of Fox Creek, 3 W.W.R. 321 (Alta. C.A.): accepted purchaser repudiation bars common-law recovery.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"ADDRESSES\", \"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\")\n\nQuestion: What principle did the court acknowledge regarding the retention of payments made by a purchaser?",
+      "answered_at": "2026-12-15T11:30:13-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What did the judge state regarding the characterization of the initial payment made by Mr. Conner?",
+      "answer": "The judge stated that although the trial judge referred to the initial payment of $125,000 as a \"deposit,\" the payment should be characterized as a partial payment of the purchase price and not as a deposit.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5458,
+        "completion_tokens": 47,
+        "cached_tokens": null,
+        "estimated_cost": 0.00055285
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_144",
+        "REL_017",
+        "REL_185",
+        "REL_149",
+        "REL_025",
+        "REL_032",
+        "REL_051",
+        "REL_197",
+        "REL_029",
+        "REL_028"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n\nQuestion: What did the judge state regarding the characterization of the initial payment made by Mr. Conner?",
+      "answered_at": "2026-12-15T11:30:14-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What legal principle was discussed regarding relief from forfeiture?",
+      "answer": "The legal principle discussed is that a court may relieve against all penalties and forfeitures under section 24 of the Law and Equity Act, which restates the equitable principle that relief may be granted where the sum forfeited is out of all proportion to the loss suffered and it is unconscionable to retain the money. Additionally, the principle was discussed that when a payment is made as part payment of the purchase price (rather than a deposit), the purchaser is entitled to the money back upon repudiation of the contract by the vendor unless the contract contains a forfeiture clause, though the purchaser loses this right at common law if they repudiate the contract themselves.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5587,
+        "completion_tokens": 135,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005789500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_131",
+        "REL_130",
+        "REL_164",
+        "REL_217",
+        "REL_132",
+        "REL_218",
+        "REL_093",
+        "REL_092",
+        "REL_165",
+        "REL_163"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Only a modest portion of claimed damages was accepted, approximately equal to five instalments.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"Some relief might be justified by apparent disproportionality, but was not finally determined.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"The rehearing judge must determine losses and relief, if any.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"What conditions govern equitable relief?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"Can Conner obtain equitable relief under section 24?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Retained money appeared considerably greater than possible vendor losses.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n\nQuestion: What legal principle was discussed regarding relief from forfeiture?",
+      "answered_at": "2026-12-15T11:30:17-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What did the appellate court decide regarding the trial judge's findings?",
+      "answer": "The appellate court decided that the trial judge's findings concerning the nature of the transaction of purchase and sale and the sums paid on account thereof (including the rejection of the alleged repayment) should stand, but the matter regarding losses attributable to the breach and relief from forfeiture should be revisited by a judge of the Supreme Court of British Columbia in a new hearing limited to those specific questions.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5407,
+        "completion_tokens": 77,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005522500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_230",
+        "REL_105",
+        "REL_189",
+        "REL_231",
+        "REL_190",
+        "REL_051",
+        "REL_191",
+        "REL_200",
+        "REL_066",
+        "REL_201"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"The trial judge rejected the alleged repayment.\")\n\nQuestion: What did the appellate court decide regarding the trial judge's findings?",
+      "answered_at": "2026-12-15T11:30:19-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What instructions did the appellate court provide for the new hearing?",
+      "answer": "The appellate court provided the following instructions for the new hearing:\n\n1.  **Scope of the Hearing:** The new hearing should be limited to determining the losses of the vendor attributable to the breach of contract and deciding what should be done concerning possible relief from forfeiture based on the evidence already adduced at the original hearing.\n2.  **Preservation of Findings:** The findings of the trial judge (Justice Truscott) concerning the nature of the transaction, the sums paid on account, and the rejection of the alleged repayment of $75,000 should stand.\n3.  **Assignment of Judge:** The decision on whether the original judge (Justice Truscott) or another judge conducts the new hearing should be left to the trial court (the Supreme Court of British Columbia).\n4.  **Costs:** The appellant (Bulla) is entitled to his costs of the appeal, but the disposition of costs for the original trial and any new proceedings should be decided by the judge conducting the new hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5434,
+        "completion_tokens": 210,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005749
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_112",
+        "REL_111",
+        "REL_114",
+        "REL_067",
+        "REL_066",
+        "REL_068",
+        "REL_239",
+        "REL_070",
+        "REL_064",
+        "REL_245"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A limited rehearing may proceed on the original evidentiary record.\", \"ADDRESSES\", \"What findings and evidence should govern the new hearing?\")\n(\"A rehearing may preserve unaffected factual findings.\", \"ADDRESSES\", \"What findings and evidence should govern the new hearing?\")\n(\"Assignment of the rehearing judge may be left to the trial court.\", \"ADDRESSES\", \"Who should conduct the new hearing?\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"LEADS_TO\", \"The matter was remitted to the Supreme Court of British Columbia for a limited hearing on losses and relief.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The original record contained evidence of costs, expenses and property damage.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Assignment of the rehearing judge may be left to the trial court.\", \"LEADS_TO\", \"The trial court may decide whether Justice Truscott or another judge conducts the hearing.\")\n\nQuestion: What instructions did the appellate court provide for the new hearing?",
+      "answered_at": "2026-12-15T11:30:23-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What was the final disposition of the appeal?",
+      "answer": "The appeal was allowed, and the matter was remitted to the Supreme Court of British Columbia for a new hearing limited to determining the vendor's losses attributable to the breach of contract and the appropriate relief from forfeiture.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5427,
+        "completion_tokens": 43,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005491500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_231",
+        "REL_234",
+        "REL_244",
+        "REL_204",
+        "REL_107",
+        "REL_243",
+        "REL_203",
+        "REL_104",
+        "REL_235",
+        "REL_073"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"The appeal was unanimously allowed and the repayment disposition displaced by a limited rehearing.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Original trial and rehearing costs were reserved.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appeal be allowed?\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Bulla received appeal costs.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Justice Truscott ordered repayment of $125,000 on November 7, 2008.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"ADDRESSES\", \"Should the appeal be allowed?\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n\nQuestion: What was the final disposition of the appeal?",
+      "answered_at": "2026-12-15T11:30:24-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "Who were the judges involved in the appellate case?",
+      "answer": "The Honourable Mr. Justice Hall, The Honourable Mr. Justice Lowry, and The Honourable Madam Justice Garson.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5403,
+        "completion_tokens": 28,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005445
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_105",
+        "REL_230",
+        "REL_231",
+        "REL_190",
+        "REL_189",
+        "REL_191",
+        "REL_061",
+        "REL_060",
+        "REL_206",
+        "REL_106"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Assignment of the rehearing judge may be left to the trial court.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n\nQuestion: Who were the judges involved in the appellate case?",
+      "answered_at": "2026-12-15T11:30:25-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What was the date of the appellate hearing?",
+      "answer": "October 8, 2010",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5440,
+        "completion_tokens": 10,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005455
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_105",
+        "REL_231",
+        "REL_230",
+        "REL_190",
+        "REL_077",
+        "REL_064",
+        "REL_239",
+        "REL_067",
+        "REL_066",
+        "REL_061"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Who should conduct the new hearing?\", \"ARISES_FROM\", \"Justice Truscott ordered repayment of $125,000 on November 7, 2008.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"LEADS_TO\", \"The matter was remitted to the Supreme Court of British Columbia for a limited hearing on losses and relief.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n\nQuestion: What was the date of the appellate hearing?",
+      "answered_at": "2026-12-15T11:30:26-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What evidence did Mr. Wilson provide in support of Mr. Bulla's claim?",
+      "answer": "Mr. Wilson testified that he agreed to buy one-half of a property from Mr. Bulla for an agreed sum, and he stated that he discussed with both Mr. Conner and Mr. Bulla the 50 percent purchase of the property by Mr. Conner.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5436,
+        "completion_tokens": 57,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005521500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_015",
+        "REL_069",
+        "REL_070",
+        "REL_065",
+        "REL_191",
+        "REL_064",
+        "REL_063",
+        "REL_066",
+        "REL_160",
+        "REL_067"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Wilson corroborated Bulla's account through a similar transaction and discussions.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The original record contained evidence of costs, expenses and property damage.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"The original record contained evidence of costs, expenses and property damage.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n\nQuestion: What evidence did Mr. Wilson provide in support of Mr. Bulla's claim?",
+      "answered_at": "2026-12-15T11:30:27-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the trial judge assess the damages claimed by Mr. Bulla?",
+      "answer": "The trial judge did not accept much of the evidence of Mr. Bulla concerning the extent of the damage and ultimately found that only a modest portion of the damages claimed by Mr. Bulla had been established. He found that only an amount of damages roughly equivalent to the sum of rent paid should be deducted from the total sum of approximately $131,000 that had been received by Mr. Bulla on account of the purchase price.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5599,
+        "completion_tokens": 92,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005737
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_176",
+        "REL_058",
+        "REL_076",
+        "REL_059",
+        "REL_159",
+        "REL_175",
+        "REL_002",
+        "REL_168",
+        "REL_056",
+        "REL_008"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"How should costs be allocated?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Hansen v. Trinity (The), 2007 CarswellBC 2100: relief may be denied where expenses substantially equal recovery sought.\")\n\nQuestion: How did the trial judge assess the damages claimed by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:30:29-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What does the term 'relief from forfeiture' refer to in this case?",
+      "answer": "Relief from forfeiture refers to the equitable jurisdiction of the court under section 24 of the Law and Equity Act to relieve a defaulting purchaser from losing monies paid as a partial payment of the purchase price, where the sum forfeited is out of all proportion to the loss suffered by the vendor and it is unconscionable to retain the money.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5593,
+        "completion_tokens": 73,
+        "cached_tokens": null,
+        "estimated_cost": 0.00057025
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_131",
+        "REL_164",
+        "REL_130",
+        "REL_132",
+        "REL_218",
+        "REL_217",
+        "REL_093",
+        "REL_165",
+        "REL_092",
+        "REL_163"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Only a modest portion of claimed damages was accepted, approximately equal to five instalments.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"The rehearing judge must determine losses and relief, if any.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"Some relief might be justified by apparent disproportionality, but was not finally determined.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"What conditions govern equitable relief?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Retained money appeared considerably greater than possible vendor losses.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"Can Conner obtain equitable relief under section 24?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n\nQuestion: What does the term 'relief from forfeiture' refer to in this case?",
+      "answered_at": "2026-12-15T11:30:30-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What was the significance of the $75,000 payment mentioned by Mr. Bulla?",
+      "answer": "Mr. Bulla alleged that he arranged to have the sum of $75,000 paid over to Mr. Conner in November 2004 following an attempt by Conner and friends to \"strong arm\" him into repaying monies previously paid for the property interest; however, the trial judge did not accept this evidence of repayment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5655,
+        "completion_tokens": 74,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005766
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_056",
+        "REL_058",
+        "REL_057",
+        "REL_059",
+        "REL_014",
+        "REL_015",
+        "REL_003",
+        "REL_007",
+        "REL_001",
+        "REL_110"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged repayment of $75,000.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla testified that the agreement was for a half interest for $250,000.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Wilson corroborated Bulla's account through a similar transaction and discussions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"ADDRESSES\", \"Did Bulla repay $75,000?\")\n\nQuestion: What was the significance of the $75,000 payment mentioned by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:30:32-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What was the outcome of the appeal regarding costs?",
+      "answer": "The successful appellants ordinarily receive appeal costs; remitted costs may be reserved. In this case, the appellant (Bulla) was found entitled to his costs of the appeal, but the disposition of costs for the original trial and any new proceedings was left to the judge conducting the new hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5347,
+        "completion_tokens": 60,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005437
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 7,
+      "triple_ids": [
+        "REL_244",
+        "REL_204",
+        "REL_113",
+        "REL_203",
+        "REL_243",
+        "REL_076",
+        "REL_075"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Original trial and rehearing costs were reserved.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"ADDRESSES\", \"How should costs be allocated?\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Justice Truscott ordered repayment of $125,000 on November 7, 2008.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Bulla received appeal costs.\")\n(\"How should costs be allocated?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"How should costs be allocated?\", \"ARISES_FROM\", \"Justice Truscott ordered repayment of $125,000 on November 7, 2008.\")\n\nQuestion: What was the outcome of the appeal regarding costs?",
+      "answered_at": "2026-12-15T11:30:34-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What did the appellate court express about making factual findings on appeal?",
+      "answer": "The appellate court expressed that it is generally reluctant to make factual findings on appeal, especially in a case where credibility is an important consideration.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5404,
+        "completion_tokens": 28,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005446
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_105",
+        "REL_230",
+        "REL_190",
+        "REL_231",
+        "REL_189",
+        "REL_191",
+        "REL_107",
+        "REL_111",
+        "REL_200",
+        "REL_106"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appeal be allowed?\")\n(\"A rehearing may preserve unaffected factual findings.\", \"ADDRESSES\", \"What findings and evidence should govern the new hearing?\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n\nQuestion: What did the appellate court express about making factual findings on appeal?",
+      "answered_at": "2026-12-15T11:30:35-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What did the trial judge find regarding the condition of the house given to Mr. Conner?",
+      "answer": "The trial judge accepted that the house had been given to Mr. Conner in a reasonable state of repair.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5442,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00054765
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_185",
+        "REL_156",
+        "REL_051",
+        "REL_036",
+        "REL_013",
+        "REL_149",
+        "REL_023",
+        "REL_153",
+        "REL_032",
+        "REL_066"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner alleged purchase of most of the property for road access, excluding a small strip.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted repudiation differs from rescission; a purchaser cannot benefit from unilateral wrongdoing.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n\nQuestion: What did the trial judge find regarding the condition of the house given to Mr. Conner?",
+      "answered_at": "2026-12-15T11:30:35-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What was the role of the Law and Equity Act in this case?",
+      "answer": "The Law and Equity Act, specifically section 24, conferred discretionary equitable jurisdiction on the court to relieve against penalties and forfeitures, despite the absence of a right to recover monies at common law when the purchaser repudiated the agreement. The Act allowed the court to grant relief if the sum forfeited was out of all proportion to the loss suffered and it was unconscionable to retain the money, rather than strictly applying common-law rules where the defaulting purchaser loses the right to recover purchase money.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5655,
+        "completion_tokens": 104,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005811
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_125",
+        "REL_010",
+        "REL_181",
+        "REL_138",
+        "REL_126",
+        "REL_155",
+        "REL_171",
+        "REL_088",
+        "REL_156",
+        "REL_142"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"DERIVES_FROM\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Do not restrict equitable expenses to strict common-law causation requirements.\", \"APPLIED_TO\", \"Only a modest portion of claimed damages was accepted, approximately equal to five instalments.\")\n(\"Do not restrict equitable expenses to strict common-law causation requirements.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Equitable loss assessment differs from common-law damages assessment.\", \"APPLIED_TO\", \"Only a modest portion of claimed damages was accepted, approximately equal to five instalments.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"ADDRESSES\", \"Can Conner obtain equitable relief under section 24?\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"DERIVES_FROM\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n\nQuestion: What was the role of the Law and Equity Act in this case?",
+      "answered_at": "2026-12-15T11:30:37-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What was the nature of Mr. Conner's agreement with Mr. Bulla according to the judge?",
+      "answer": "According to the judge, the nature of the agreement was that Mr. Conner was to purchase a one-half interest in the property for a total consideration of $250,000. The arrangement involved an initial payment of $125,000, with the balance of $125,000 to be paid in monthly instalments of $1,250 per month. The judge characterized the initial payment as a partial payment of the purchase price rather than a deposit.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5974,
+        "completion_tokens": 105,
+        "cached_tokens": null,
+        "estimated_cost": 0.00061315
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_012",
+        "REL_009",
+        "REL_056",
+        "REL_010",
+        "REL_185",
+        "REL_006",
+        "REL_007",
+        "REL_001",
+        "REL_003",
+        "REL_005"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner entered an oral agreement with Bulla to purchase an interest in the property.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n\nQuestion: What was the nature of Mr. Conner's agreement with Mr. Bulla according to the judge?",
+      "answered_at": "2026-12-15T11:30:40-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What did the judge conclude about the credibility of both parties?",
+      "answer": "The judge found that there were deficiencies in the credibility of both the plaintiff and the defendant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5414,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00054425
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_189",
+        "REL_060",
+        "REL_230",
+        "REL_191",
+        "REL_059",
+        "REL_190",
+        "REL_231",
+        "REL_105",
+        "REL_064",
+        "REL_206"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Assignment of the rehearing judge may be left to the trial court.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n\nQuestion: What did the judge conclude about the credibility of both parties?",
+      "answered_at": "2026-12-15T11:30:40-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What was the appellate court's stance on the trial judge's reference to the payment as a deposit?",
+      "answer": "The appellate court held that while the trial judge referred to the initial payment as a \"deposit,\" the payment should be characterized as a partial payment of the purchase price rather than a true deposit, and therefore the court did not lay particular stress on the trial judge's reference to the money as being a deposit.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5572,
+        "completion_tokens": 62,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005665000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_028",
+        "REL_146",
+        "REL_024",
+        "REL_080",
+        "REL_117",
+        "REL_079",
+        "REL_118",
+        "REL_082",
+        "REL_116",
+        "REL_115"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"ADDRESSES\", \"Was the initial payment a true deposit or partial purchase payment?\")\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"DERIVES_FROM\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"ADDRESSES\", \"Was the initial payment a true deposit or partial purchase payment?\")\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"ADDRESSES\", \"Was the initial payment a true deposit or partial purchase payment?\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"DERIVES_FROM\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n\nQuestion: What was the appellate court's stance on the trial judge's reference to the payment as a deposit?",
+      "answered_at": "2026-12-15T11:30:42-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "What was the judge's ultimate finding regarding the return of Mr. Conner's payments?",
+      "answer": "The judge found that Mr. Conner was entitled to the return of his monies paid because the contract did not include a provision entitling Mr. Bulla to retain the deposit monies and monthly payments if Mr. Conner did not complete the contract, except insofar as those monies could be used to satisfy any proven damages by Mr. Bulla. The judge ordered that the sum of $125,000 be repaid by Mr. Bulla to Mr. Conner, deducting an amount of damages roughly equivalent to the sum of rent paid from the total sum of approximately $131,000 received by Mr. Bulla.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5810,
+        "completion_tokens": 139,
+        "cached_tokens": null,
+        "estimated_cost": 0.00060185
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_185",
+        "REL_149",
+        "REL_032",
+        "REL_009",
+        "REL_051",
+        "REL_035",
+        "REL_007",
+        "REL_001",
+        "REL_003",
+        "REL_010"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n\nQuestion: What was the judge's ultimate finding regarding the return of Mr. Conner's payments?",
+      "answered_at": "2026-12-15T11:30:45-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What did the case of Stockloser v. Johnson illustrate regarding deposits?",
+      "answer": "The case of Stockloser v. Johnson illustrated that when money is paid as a deposit (which is equivalent to a forfeiture clause), a buyer who is in default cannot recover the money at law at all. Conversely, if there is no forfeiture clause and money is handed over in part payment of the purchase price, the buyer cannot recover the money while the seller keeps the contract open, but once the seller rescinds the contract or treats it as at an end owing to the buyer's default, the buyer is entitled to recover his money by action at law, subject to a cross-claim by the seller for damages.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5512,
+        "completion_tokens": 124,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005698000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 6,
+      "triple_ids": [
+        "REL_117",
+        "REL_115",
+        "REL_003",
+        "REL_119",
+        "REL_120",
+        "REL_007"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"DERIVES_FROM\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation.\", \"DERIVES_FROM\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Without a forfeiture clause, a defaulting buyer cannot recover partial payments while the seller keeps the contract open.\", \"DERIVES_FROM\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"On vendor rescission following buyer default, partial payments may generally be recovered absent a forfeiture clause, subject to damages and the distinction concerning purchaser repudiation.\", \"DERIVES_FROM\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n\nQuestion: What did the case of Stockloser v. Johnson illustrate regarding deposits?",
+      "answered_at": "2026-12-15T11:30:48-05:00"
+    },
+    {
+      "question_id": "031",
+      "question": "What did the appellate court suggest about the trial judge's standards regarding losses suffered by Mr. Bulla?",
+      "answer": "The appellate court suggested that the trial judge may have applied an overly rigorous standard concerning losses occasioned to the vendor arising out of the breach of contract by the purchaser, effectively treating the exercise of equitable discretion under section 24 of the Law and Equity Act as if it were a cross-claim for damages at common law. The court noted that losses reasonably attributable to the breach can be greater in quantum than sums recoverable as common-law damages and that the trial judge erred by requiring proof of a causal link between the repudiation and the loss suffered.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5589,
+        "completion_tokens": 113,
+        "cached_tokens": null,
+        "estimated_cost": 0.00057585
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_176",
+        "REL_058",
+        "REL_059",
+        "REL_175",
+        "REL_061",
+        "REL_190",
+        "REL_002",
+        "REL_221",
+        "REL_228",
+        "REL_008"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Equitable loss assessment differs from common-law damages assessment.\", \"LEADS_TO\", \"The trial judge may have applied an excessively restrictive loss standard.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"LEADS_TO\", \"The trial judge may have applied an excessively restrictive loss standard.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Hansen v. Trinity (The), 2007 CarswellBC 2100: relief may be denied where expenses substantially equal recovery sought.\")\n\nQuestion: What did the appellate court suggest about the trial judge's standards regarding losses suffered by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:30:50-05:00"
+    },
+    {
+      "question_id": "032",
+      "question": "What overall conclusion did the appellate court reach regarding Mr. Conner's right to his payments?",
+      "answer": "The appellate court concluded that while Mr. Conner had no right to recover the monies at common law due to his repudiation of the agreement, a court of equity may grant him some relief from forfeiture under section 24 of the Law and Equity Act because the monies paid were considerably more than the vendor's possible losses. However, the Court of Appeal determined it was not feasible or appropriate to decide the specific amount of relief on appeal due to the factual nature of the issue and credibility concerns; instead, it allowed the appeal and ordered that the matter be revisited by a judge of the Supreme Court of British Columbia to determine the appropriate quantum of losses and the extent of relief from forfeiture.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5839,
+        "completion_tokens": 142,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006052000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_149",
+        "REL_032",
+        "REL_035",
+        "REL_009",
+        "REL_007",
+        "REL_017",
+        "REL_001",
+        "REL_174",
+        "REL_006",
+        "REL_003"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Conner ceased payments and withdrew from the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n\nQuestion: What overall conclusion did the appellate court reach regarding Mr. Conner's right to his payments?",
+      "answered_at": "2026-12-15T11:30:53-05:00"
+    },
+    {
+      "question_id": "033",
+      "question": "What was indicated about the nature of the appeal process in this case?",
+      "answer": "The appeal was unanimously allowed, but no final repayment amount was awarded on appeal. Instead, the matter was remitted to the Supreme Court of British Columbia for a limited rehearing to determine the appropriate quantum of losses attributable to the breach of contract and to decide on possible relief from forfeiture, as the Court of Appeal was reluctant to make original factual findings involving credibility.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5418,
+        "completion_tokens": 73,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005527500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_231",
+        "REL_107",
+        "REL_234",
+        "REL_073",
+        "REL_071",
+        "REL_244",
+        "REL_235",
+        "REL_204",
+        "REL_074",
+        "REL_072"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appeal be allowed?\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"The appeal was unanimously allowed and the repayment disposition displaced by a limited rehearing.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Original trial and rehearing costs were reserved.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Conner argued the result was appropriate despite possible legal error.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Justice Truscott ordered repayment of $125,000 on November 7, 2008.\")\n\nQuestion: What was indicated about the nature of the appeal process in this case?",
+      "answered_at": "2026-12-15T11:30:55-05:00"
+    },
+    {
+      "question_id": "034",
+      "question": "What was the trial judge's finding regarding damages claimed by Mr. Bulla?",
+      "answer": "The trial judge found that only a modest portion of the damages claimed by Mr. Bulla had been established and that only an amount of damages roughly equivalent to the sum of rent paid should be deducted from the total sum of approximately $131,000 that had been received by Mr. Bulla on account of the purchase price.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5527,
+        "completion_tokens": 70,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005632000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_058",
+        "REL_059",
+        "REL_176",
+        "REL_056",
+        "REL_159",
+        "REL_002",
+        "REL_175",
+        "REL_110",
+        "REL_057",
+        "REL_158"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"ADDRESSES\", \"Did Bulla repay $75,000?\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged repayment of $75,000.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n\nQuestion: What was the trial judge's finding regarding damages claimed by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:30:57-05:00"
+    },
+    {
+      "question_id": "035",
+      "question": "How did the appellate court view the trial judge's approach to the facts of the case?",
+      "answer": "The appellate court viewed the trial judge's approach as fundamentally flawed, noting that the judge imposed an overly rigorous standard concerning losses occasioned to the vendor and restricted the factors considered in exercising discretion under section 24 of the Law and Equity Act by requiring proof of a causal link between the repudiation and the loss suffered. The appellate court also noted that the trial judge's analysis contained legal error and that the matter required a factual assessment by a judge of the Supreme Court of British Columbia.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5426,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00055745
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_230",
+        "REL_105",
+        "REL_190",
+        "REL_189",
+        "REL_231",
+        "REL_191",
+        "REL_192",
+        "REL_106",
+        "REL_071",
+        "REL_143"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"APPLIED_TO\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n\nQuestion: How did the appellate court view the trial judge's approach to the facts of the case?",
+      "answered_at": "2026-12-15T11:30:59-05:00"
+    },
+    {
+      "question_id": "036",
+      "question": "What was the amount Mr. Conner was to pay monthly according to the agreement?",
+      "answer": "$1,250",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5488,
+        "completion_tokens": 7,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005498500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_017",
+        "REL_013",
+        "REL_012",
+        "REL_018",
+        "REL_019",
+        "REL_020",
+        "REL_016",
+        "REL_026",
+        "REL_014",
+        "REL_011"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner alleged purchase of most of the property for road access, excluding a small strip.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner entered an oral agreement with Bulla to purchase an interest in the property.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"The balance of $125,000 was payable in monthly instalments of $1,250.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"The balance of $125,000 was payable in monthly instalments of $1,250.\")\n(\"Which party breached or repudiated?\", \"ARISES_FROM\", \"Tenant rent of $1,250 was intended to satisfy monthly purchase payments.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The balance of $125,000 was payable in monthly instalments of $1,250.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla testified that the agreement was for a half interest for $250,000.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla owned residential property at 8051 Coleman Street, Mission, British Columbia, in 2003.\")\n\nQuestion: What was the amount Mr. Conner was to pay monthly according to the agreement?",
+      "answered_at": "2026-12-15T11:30:59-05:00"
+    },
+    {
+      "question_id": "037",
+      "question": "What did Mr. Bulla find upon inspection of the house after the tenant left?",
+      "answer": "Upon inspection of the house, Mr. Bulla discovered that it had suffered extensive damage due to excessive moisture.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5458,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00054925
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_167",
+        "REL_168",
+        "REL_175",
+        "REL_158",
+        "REL_044",
+        "REL_159",
+        "REL_045",
+        "REL_011",
+        "REL_176",
+        "REL_058"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief need not return all money; vendor losses may be compensated.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"What vendor losses should be considered?\", \"ARISES_FROM\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Relief may be conditioned on costs, expenses, damages and compensation.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"What vendor losses should be considered?\", \"ARISES_FROM\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Bulla owned residential property at 8051 Coleman Street, Mission, British Columbia, in 2003.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n\nQuestion: What did Mr. Bulla find upon inspection of the house after the tenant left?",
+      "answered_at": "2026-12-15T11:31:00-05:00"
+    },
+    {
+      "question_id": "038",
+      "question": "What did the appellate court conclude regarding the trial judge's findings on the nature of the transaction?",
+      "answer": "The appellate court concluded that the trial judge's findings concerning the nature of the transaction of purchase and sale and the sums paid on account thereof (or not paid) should stand.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5475,
+        "completion_tokens": 36,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005529
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_024",
+        "REL_028",
+        "REL_146",
+        "REL_143",
+        "REL_231",
+        "REL_016",
+        "REL_191",
+        "REL_240",
+        "REL_064",
+        "REL_230"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Was the initial payment a true deposit or partial purchase payment?\", \"ARISES_FROM\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"LEADS_TO\", \"Established transaction and payment findings must be preserved.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n\nQuestion: What did the appellate court conclude regarding the trial judge's findings on the nature of the transaction?",
+      "answered_at": "2026-12-15T11:31:01-05:00"
+    },
+    {
+      "question_id": "039",
+      "question": "What was the significance of the case of 375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. mentioned in the judgment?",
+      "answer": "The case of 375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. was significant because it provided a useful discussion of the law governing situations where a purchaser repudiates an agreement and seeks the return of partial payments. Specifically, it established that:\n\n1.  When a payment is made as part payment of the purchase price (not a deposit), a purchaser is entitled to the money back upon repudiation unless the contract contains a forfeiture clause.\n2.  If the purchaser repudiates the contract and the vendor elects to accept the repudiation, the purchaser loses the right to recover the purchase money at common law.\n3.  However, a court has jurisdiction under s. 24 of the Law and Equity Act to relieve against forfeiture.\n4.  In exercising this discretion, the court should consider losses reasonably attributable to the breach, which may include losses greater in quantum than those recoverable as damages at common law (e.g., expenses incurred before the breach, such as real estate commissions), rather than requiring a strict causal link between the repudiation and the loss.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 6070,
+        "completion_tokens": 233,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006419500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_001",
+        "REL_006",
+        "REL_002",
+        "REL_126",
+        "REL_007",
+        "REL_136",
+        "REL_005",
+        "REL_123",
+        "REL_138",
+        "REL_003"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Do not restrict equitable expenses to strict common-law causation requirements.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n\nQuestion: What was the significance of the case of 375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. mentioned in the judgment?",
+      "answered_at": "2026-12-15T11:31:06-05:00"
+    },
+    {
+      "question_id": "040",
+      "question": "What did the appellate court indicate about the evidentiary findings of the trial judge?",
+      "answer": "The appellate court indicated that the trial judge's approach was fundamentally flawed, specifically noting that the judge imposed an overly rigorous standard concerning losses occasioned to the vendor and restricted the factors considered in exercising discretion under section 24 of the Law and Equity Act by requiring proof of a causal link between the repudiation and the loss suffered. The appellate court also found legal error in the trial judge's analysis regarding the characterization of the payments and the applicable legal principles. However, the appellate court held that it was not feasible or appropriate to decide the issues concerning possible relief from forfeiture on appeal because such decisions involve a large component of fact-finding, particularly regarding credibility, which is the province of the trial judge. Consequently, the appellate court ordered that the matter be revisited by a judge of the Supreme Court of British Columbia for a new hearing limited to determining the appropriate quantum of vendor losses attributable to the breach and the appropriate relief from forfeiture.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5424,
+        "completion_tokens": 188,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005706000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_230",
+        "REL_105",
+        "REL_191",
+        "REL_189",
+        "REL_190",
+        "REL_231",
+        "REL_066",
+        "REL_064",
+        "REL_068",
+        "REL_067"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n\nQuestion: What did the appellate court indicate about the evidentiary findings of the trial judge?",
+      "answered_at": "2026-12-15T11:31:09-05:00"
+    },
+    {
+      "question_id": "041",
+      "question": "What was the relationship between the payments made by Mr. Conner and the damages claimed by Mr. Bulla?",
+      "answer": "Based on the case document, the payments made by Mr. Conner (approximately $131,000 total, consisting of an initial $125,000 and five monthly payments of $1,250) were found by the trial judge to exceed the damages claimed by Mr. Bulla. The judge determined that only a modest portion of the damages claimed by Mr. Bulla had been established, finding that the amount of damages was roughly equivalent to the sum of rent paid. Consequently, the judge ordered that the sum of $125,000 be repaid to Mr. Conner, deducting only the amount equivalent to the rent from the total received. The Court of Appeal noted that the monies paid by Mr. Conner seemed to be \"considerably more than the quantum of any possible losses incurred by the vendor.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 6127,
+        "completion_tokens": 179,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006395500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_009",
+        "REL_006",
+        "REL_001",
+        "REL_056",
+        "REL_010",
+        "REL_003",
+        "REL_002",
+        "REL_007",
+        "REL_008",
+        "REL_005"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Hansen v. Trinity (The), 2007 CarswellBC 2100: relief may be denied where expenses substantially equal recovery sought.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n\nQuestion: What was the relationship between the payments made by Mr. Conner and the damages claimed by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:31:13-05:00"
+    },
+    {
+      "question_id": "042",
+      "question": "What legal principles were considered regarding the characterization of payments in real estate transactions?",
+      "answer": "The legal principles considered regarding the characterization of payments in real estate transactions include:\n\n1.  **Substance over Terminology:** The characterization of a payment depends on the substance and circumstances of the transaction rather than the terminology used (e.g., whether it is called a \"deposit\").\n2.  **Partial Payment vs. Deposit:**\n    *   If a payment is made as a **partial payment** of the purchase price, the purchaser is generally entitled to the money back upon repudiation of the contract by the vendor, unless the contract contains a forfeiture clause.\n    *   If a payment is made as a **true deposit** (which operates similarly to an express forfeiture clause), the vendor is entitled to retain the payment if the purchaser repudiates the contract.\n3.  **Relief from Forfeiture:** Even if a payment is treated as a deposit or forfeiture clause, a court has jurisdiction under s. 24 of the *Law and Equity Act* to relieve against forfeiture if:\n    *   The sum forfeited is out of all proportion to the loss suffered by the vendor.\n    *   It is unconscionable to retain the money.\n    *   The court may impose terms regarding costs, expenses, damages, and compensations.\n4.  **Losses in Relief from Forfeiture:** When determining relief from forfeiture, the court should consider losses reasonably attributable to the breach of contract, not just losses requiring proof of a direct causal link to the repudiation (as losses may include items like real estate commissions paid prior to the transaction).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5581,
+        "completion_tokens": 328,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006073000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_082",
+        "REL_146",
+        "REL_207",
+        "REL_143",
+        "REL_145",
+        "REL_144",
+        "REL_118",
+        "REL_086",
+        "REL_003",
+        "REL_117"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"ADDRESSES\", \"Was the initial payment a true deposit or partial purchase payment?\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge called the initial payment a deposit but effectively treated it as partial payment.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"LEADS_TO\", \"The initial $125,000 was partial purchase payment, not a true deposit.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"The balance of $125,000 was payable in monthly instalments of $1,250.\")\n(\"Characterization depends on substance and circumstances rather than terminology.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"ADDRESSES\", \"Did the trial judge err in presuming repayment subject only to proven damages?\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"A true deposit operates similarly to an express forfeiture clause.\", \"DERIVES_FROM\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n\nQuestion: What legal principles were considered regarding the characterization of payments in real estate transactions?",
+      "answered_at": "2026-12-15T11:31:20-05:00"
+    },
+    {
+      "question_id": "043",
+      "question": "What did the appellate court suggest regarding the trial judge's findings and the need for a new hearing?",
+      "answer": "The appellate court suggested that the trial judge's approach was fundamentally flawed and that the matter should be revisited by a judge of the Supreme Court of British Columbia to find facts. The appellate court indicated that the findings of the trial judge concerning the nature of the transaction, the sums paid, and the rejection of the alleged repayment should stand. However, the appellate court declined to decide the issues concerning possible relief from forfeiture itself, noting that such a decision involves a large component of fact and credibility, which the appellate court is reluctant to make. Instead, the new hearing should be limited to determining the losses of the vendor attributable to the breach of contract and deciding on possible relief from forfeiture based on the evidence already adduced at the original hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5420,
+        "completion_tokens": 148,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005642
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_066",
+        "REL_068",
+        "REL_067",
+        "REL_064",
+        "REL_111",
+        "REL_200",
+        "REL_230",
+        "REL_070",
+        "REL_201",
+        "REL_105"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The trial judge accepted the agreement for a 50 percent interest for $250,000.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"ADDRESSES\", \"What findings and evidence should govern the new hearing?\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"What findings and evidence should govern the new hearing?\", \"ARISES_FROM\", \"The original record contained evidence of costs, expenses and property damage.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"The trial judge rejected the alleged repayment.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n\nQuestion: What did the appellate court suggest regarding the trial judge's findings and the need for a new hearing?",
+      "answered_at": "2026-12-15T11:31:23-05:00"
+    },
+    {
+      "question_id": "044",
+      "question": "What was the outcome of the appeal regarding the return of Mr. Conner's payments?",
+      "answer": "The appeal was allowed, and the matter was remitted to the Supreme Court of British Columbia for a new hearing limited to determining the vendor's losses attributable to the breach and deciding on relief from forfeiture, rather than immediately ordering the return of the payments.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5896,
+        "completion_tokens": 51,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005972500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_009",
+        "REL_149",
+        "REL_007",
+        "REL_001",
+        "REL_197",
+        "REL_032",
+        "REL_185",
+        "REL_008",
+        "REL_003",
+        "REL_005"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"A rehearing may preserve unaffected factual findings.\", \"APPLIED_TO\", \"Conner paid $125,000 initially.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Hansen v. Trinity (The), 2007 CarswellBC 2100: relief may be denied where expenses substantially equal recovery sought.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n\nQuestion: What was the outcome of the appeal regarding the return of Mr. Conner's payments?",
+      "answered_at": "2026-12-15T11:31:24-05:00"
+    },
+    {
+      "question_id": "045",
+      "question": "What was the nature of the agreement between Mr. Conner and Mr. Bulla according to the findings of the judge?",
+      "answer": "According to the findings of the judge, the agreement was that Mr. Conner was to purchase a one-half interest in the property for a total consideration of $250,000. The arrangement involved an initial payment of $125,000, with the balance of $125,000 to be paid in monthly instalments of $1,250 per month. These instalments were to be satisfied by the tenant of the property paying $1,250 per month, with those funds paid directly to Mr. Bulla.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5978,
+        "completion_tokens": 120,
+        "cached_tokens": null,
+        "estimated_cost": 0.0006158000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_012",
+        "REL_056",
+        "REL_009",
+        "REL_010",
+        "REL_006",
+        "REL_185",
+        "REL_007",
+        "REL_001",
+        "REL_003",
+        "REL_005"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner entered an oral agreement with Bulla to purchase an interest in the property.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"REFERENCES\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Vanvic Enterprises Ltd. v. Mack, 3 W.W.R. 644: retention of true deposits.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., 3 D.L.R. 835, affirmed 3 D.L.R. 577 (S.C.C.): just and equitable relief.\")\n\nQuestion: What was the nature of the agreement between Mr. Conner and Mr. Bulla according to the findings of the judge?",
+      "answered_at": "2026-12-15T11:31:32-05:00"
+    },
+    {
+      "question_id": "046",
+      "question": "What did the appellate court identify as a key consideration in the exercise of discretion regarding relief from forfeiture?",
+      "answer": "The appellate court identified that the key consideration in the exercise of discretion regarding relief from forfeiture is whether the sum forfeited is out of all proportion to the loss suffered and whether it is unconscionable to retain the money. The court also noted that the trial judge should have regard to losses reasonably attributable to the breach of contract by the defaulting party, rather than requiring proof of a causal link between the repudiation and the loss as if considering a common law cross-claim for damages.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5597,
+        "completion_tokens": 100,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005747
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_130",
+        "REL_217",
+        "REL_131",
+        "REL_218",
+        "REL_164",
+        "REL_093",
+        "REL_132",
+        "REL_165",
+        "REL_092",
+        "REL_163"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"Some relief might be justified by apparent disproportionality, but was not finally determined.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"Law and Equity Act, historical section 21: statutory expression of equitable principles.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"LEADS_TO\", \"The rehearing judge must determine losses and relief, if any.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Only a modest portion of claimed damages was accepted, approximately equal to five instalments.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"What conditions govern equitable relief?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"DERIVES_FROM\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Retained money appeared considerably greater than possible vendor losses.\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"ADDRESSES\", \"Can Conner obtain equitable relief under section 24?\")\n(\"Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable.\", \"APPLIED_TO\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n\nQuestion: What did the appellate court identify as a key consideration in the exercise of discretion regarding relief from forfeiture?",
+      "answered_at": "2026-12-15T11:31:35-05:00"
+    },
+    {
+      "question_id": "047",
+      "question": "What did the trial judge find regarding Mr. Conner's payments in terms of contract completion?",
+      "answer": "The trial judge found that Mr. Conner breached the agreement by ceasing his monthly payments and withdrawing from the contract.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5524,
+        "completion_tokens": 25,
+        "cached_tokens": null,
+        "estimated_cost": 0.00055615
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_149",
+        "REL_185",
+        "REL_051",
+        "REL_032",
+        "REL_035",
+        "REL_036",
+        "REL_156",
+        "REL_003",
+        "REL_017",
+        "REL_037"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Accepted purchaser repudiation bars common-law recovery even of partial payments.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Did the trial judge err in presuming repayment subject only to proven damages?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Five instalments brought total payments to approximately $131,000 ($131,250 mathematically).\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"The trial judge found Conner breached the agreement.\")\n(\"Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"Stockloser v. Johnson, 1 All E.R. 630 (C.A.): deposits and partial payments.\")\n(\"What were the established agreement terms?\", \"ARISES_FROM\", \"Conner paid $125,000 initially.\")\n(\"Can Conner obtain equitable relief under section 24?\", \"ARISES_FROM\", \"Retained money appeared considerably greater than possible vendor losses.\")\n\nQuestion: What did the trial judge find regarding Mr. Conner's payments in terms of contract completion?",
+      "answered_at": "2026-12-15T11:31:36-05:00"
+    },
+    {
+      "question_id": "048",
+      "question": "What was the appellate court's indication regarding the nature of damages claimed by Mr. Bulla?",
+      "answer": "The appellate court indicated that the trial judge erred by restricting the factors considered in granting relief from forfeiture to only those losses that could be proven as damages at common law. The court held that in exercising its discretion under section 24 of the Law and Equity Act, the trial judge should have regard to losses reasonably attributable to the breach of contract, which may be greater in quantum than sums recoverable as common-law damages. Specifically, the court noted that the trial judge failed to consider certain losses, such as the payment of a real estate commission, because they did not have a direct causal link to the repudiation under a common-law damages analysis, whereas such losses should be considered in determining the conscionability of retaining the partial payment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5511,
+        "completion_tokens": 150,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005736000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_076",
+        "REL_061",
+        "REL_059",
+        "REL_056",
+        "REL_176",
+        "REL_058",
+        "REL_073",
+        "REL_175",
+        "REL_002",
+        "REL_190"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"How should costs be allocated?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Should the appellate court determine relief or remit?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Both parties had credibility deficiencies.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"Bulla alleged Conner and others pressured him for repayment in November 2004.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla resumed control, secured the house and arranged repairs before it subsequently burned down.\")\n(\"Did Bulla repay $75,000?\", \"ARISES_FROM\", \"The trial judge rejected the alleged repayment.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Consider losses reasonably attributable to breach, including losses beyond common-law damages.\", \"APPLIED_TO\", \"Bulla discovered extensive moisture damage after the tenant departed.\")\n(\"Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture.\", \"CITES\", \"375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n\nQuestion: What was the appellate court's indication regarding the nature of damages claimed by Mr. Bulla?",
+      "answered_at": "2026-12-15T11:31:40-05:00"
+    },
+    {
+      "question_id": "049",
+      "question": "What did the appellate court conclude about the trial judge's approach to the facts of the case?",
+      "answer": "The appellate court concluded that the trial judge's approach was fundamentally flawed because he imposed an overly rigorous standard concerning losses occasioned to the vendor, treating the exercise of equitable discretion under s. 24 of the Law and Equity Act as if he were considering a cross-claim for damages at common law. The appellate court found that the trial judge erred in requiring proof of a causal link between the purchaser's repudiation and the loss suffered by the vendor, and in restricting the factors considered to those relevant to common law damages rather than losses reasonably attributable to the breach. Consequently, the appellate court held that the matter should be revisited by a judge of the Supreme Court of British Columbia to determine the appropriate quantum of losses and the proper relief from forfeiture, as the appellate court was reluctant to make factual findings involving credibility.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5418,
+        "completion_tokens": 166,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005667000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_230",
+        "REL_105",
+        "REL_190",
+        "REL_189",
+        "REL_231",
+        "REL_191",
+        "REL_192",
+        "REL_106",
+        "REL_071",
+        "REL_185"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Both parties had credibility deficiencies.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"APPLIED_TO\", \"Vendor losses involved disputed evidence and credibility.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"APPLIED_TO\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Assess relief through equitable discretion rather than presumed repayment less common-law damages.\", \"APPLIED_TO\", \"The trial judge found Conner breached the agreement.\")\n\nQuestion: What did the appellate court conclude about the trial judge's approach to the facts of the case?",
+      "answered_at": "2026-12-15T11:31:44-05:00"
+    },
+    {
+      "question_id": "050",
+      "question": "What was the basis for the appellate court's decision to allow the appeal?",
+      "answer": "The appellate court allowed the appeal because the trial judge's approach was fundamentally flawed in its analysis of the situation regarding relief from forfeiture. Specifically, the trial judge imposed an overly rigorous standard concerning losses occasioned to the vendor, effectively treating the exercise of discretion under s. 24 of the Law and Equity Act as if it were a cross-claim for damages at common law, rather than considering losses reasonably attributable to the breach. The appellate court determined that the matter required a new hearing by a judge of the Supreme Court of British Columbia to find facts regarding the vendor's losses and determine the appropriate relief from forfeiture, as the appellate court is reluctant to make original factual findings involving credibility.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 5415,
+        "completion_tokens": 138,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005622000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_107",
+        "REL_234",
+        "REL_071",
+        "REL_231",
+        "REL_073",
+        "REL_074",
+        "REL_230",
+        "REL_244",
+        "REL_105",
+        "REL_204"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"ADDRESSES\", \"Should the appeal be allowed?\")\n(\"Fundamental legal error requiring factual assessment may warrant remittal.\", \"LEADS_TO\", \"The appeal was unanimously allowed and the repayment disposition displaced by a limited rehearing.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"The trial judge presumed repayment entitlement subject to proven damages.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"No final repayment amount was awarded on appeal.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n(\"Should the appeal be allowed?\", \"ARISES_FROM\", \"Conner argued the result was appropriate despite possible legal error.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"LEADS_TO\", \"The appellate court declined to assess relief because of disputed facts and credibility.\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"LEADS_TO\", \"Original trial and rehearing costs were reserved.\")\n(\"Appellate courts are reluctant to make original factual findings involving credibility.\", \"ADDRESSES\", \"Should the appellate court determine relief or remit?\")\n(\"Successful appellants ordinarily receive appeal costs; remitted costs may be reserved.\", \"APPLIED_TO\", \"Bulla appealed seeking determination of equitable relief, if any.\")\n\nQuestion: What was the basis for the appellate court's decision to allow the appeal?",
+      "answered_at": "2026-12-15T11:31:47-05:00"
+    }
+  ]
+}

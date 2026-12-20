@@ -1,0 +1,185 @@
+{
+  "count": 30,
+  "qa_pairs": [
+    {
+      "question": "What was the main issue in the case of Atlas Conglomerate of Ridiculous Proportions LLC v. NFT Technologies Inc.?",
+      "answer": "The main issue was the enforcement of a judgment obtained in Florida against NFT Technologies Inc. for an alleged breach of a fixed-price contract, where only partial payment was made by the defendant, resulting in a judgment for the unpaid balance of US $127,500. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who represented the plaintiff and the defendant in this case?",
+      "answer": "The plaintiff, Atlas Conglomerate of Ridiculous Proportions LLC, was represented by counsel C.D. Rodocker, while the defendant, NFT Technologies Inc., was represented by G.A. Cuttler, K.C. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the outcome of the Florida court proceedings regarding NFT Technologies Inc.?",
+      "answer": "The Florida court granted a motion for default judgment against NFT Technologies Inc. due to its failure to comply with the court's requirements to retain new counsel, ultimately awarding the plaintiff $127,500 in compensatory damages plus interest. [3, 4]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What were the reasons given for the withdrawal of NFT's counsel in Florida?",
+      "answer": "The withdrawal of NFT's counsel was based on irreconcilable differences, which appeared to stem from non-payment of fees by NFT. [2]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the Florida court require NFT Technologies Inc. to do by July 8, 2024?",
+      "answer": "The Florida court required NFT Technologies Inc. to retain new counsel and file a notice to that effect with the court by July 8, 2024. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the total amount sought by the plaintiff in the British Columbia court?",
+      "answer": "The plaintiff sought judgment for the amount due on the Florida judgment plus accrued interest, totaling Canadian currency equivalent to $159,193.13 USD, or alternatively, $220,291.45 CAD. [5]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "On what basis did NFT Technologies Inc. oppose the enforcement of the Florida judgment?",
+      "answer": "NFT Technologies Inc. opposed the enforcement on the grounds that the judgment was not obtained in accordance with Canadian principles of natural justice. [6]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "answer": "The two primary bases are: a breach of fundamental justice, meaning minimum standards of fairness were not applied, and public policy, which prevents enforcement if it is contrary to the Canadian concept of justice. [6]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What does the defence of natural justice require from the defendant seeking to impugn a foreign judgment?",
+      "answer": "The defence of natural justice requires the defendant to prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice. [8]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the judge find regarding NFT's opportunity to defend itself in the Florida proceedings?",
+      "answer": "The judge found that NFT was not deprived of an opportunity to defend itself, despite the requirement to be represented by counsel, as the Florida procedural rules allowed participation through counsel rather than completely barring defense. [13]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the judge view NFT Technologies Inc.'s claim of impecuniosity as a reason for not retaining counsel?",
+      "answer": "The judge was not persuaded that NFT was so impecunious that it was wholly unable to retain counsel, noting there was no evidence that further financial support from shareholders was unavailable. [17]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What is the significance of the case Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao in relation to natural justice?",
+      "answer": "Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao reinforces the notion that the parameters of the defence of natural justice are not closed and emphasizes the importance of participation in legal proceedings. [9]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's conclusion regarding the public policy defence raised by NFT Technologies Inc.?",
+      "answer": "The court concluded that the requirement for corporate representation by counsel in Florida does not rise to a level deserving of condemnation under Canadian public policy, and thus declined to accept the public policy defence. [24]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "answer": "The court awarded the plaintiff the amount in Canadian funds equivalent to the outstanding Florida judgment, which was $159,193.13 at the time the notice of application was filed, with an understanding that this amount has since increased due to accrued interest. [25]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What type of interest did the court order on the judgment amount?",
+      "answer": "The court ordered post-judgment interest to be calculated pursuant to the Court Order Interest Act, rather than at the contractual rate requested by the plaintiff. [26]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What costs did the court award to the plaintiff in this case?",
+      "answer": "The court awarded the plaintiff costs of the proceeding at Scale B, declining to award full indemnity costs as the plaintiff was unsuccessful in that claim in Florida. [27]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What is the role of the court when assessing the fairness of a foreign judgment?",
+      "answer": "The court has a heightened duty to ensure that minimum standards of fairness have been applied in the foreign court's proceedings, particularly when enforcing a foreign judgment. [8]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did NFT Technologies Inc. fail to do that contributed to its default in the Florida proceedings?",
+      "answer": "NFT Technologies Inc. failed to retain new counsel by the deadline set by the Florida court and did not seek an extension of that deadline, leading to its default in the proceedings. [16]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "answer": "Justice Abrioux noted that two common indicia of natural justice are the adequacy of notice of the claim and the opportunity to defend, indicating these are essential for a fair legal process. [9]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court view the concept of self-representation for corporate entities?",
+      "answer": "The court viewed self-representation for corporate entities as the exception rather than the norm, indicating that representation by counsel is typically required and that any deviation from this norm should be approached with caution. [15]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the legal status of NFT Technologies Inc. during the relevant time period in 2024?",
+      "answer": "During the relevant time period in 2024, NFT Technologies Inc. was a publicly traded company, which factors into the assessment of its ability to self-represent in legal proceedings. [23]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What were the consequences of NFT's failure to comply with the Florida court's requirements?",
+      "answer": "The consequences of NFT's failure to comply with the Florida court's requirements included being deemed in default, leading to a partial default judgment being granted against it in the Florida proceedings. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court conclude about the necessity of a fair process in the enforcement of foreign judgments?",
+      "answer": "The court concluded that a fair process is essential and that the enforcing court must ensure that the defendant was granted an adequate opportunity to participate in the proceedings, which was not the case for NFT in Florida. [8]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What does the term 'public policy' refer to in the context of enforcing foreign judgments?",
+      "answer": "In the context of enforcing foreign judgments, 'public policy' refers to the principle that a foreign judgment will not be enforced if it is contrary to the fundamental morality of the Canadian legal system. [21]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the Florida court's order stipulate regarding NFT's ability to litigate pro se?",
+      "answer": "The Florida court's order stipulated that NFT Technologies Inc. could not litigate pro se, meaning it was required to be represented by counsel in the legal proceedings. [20]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What is the significance of the judgement amount awarded to the plaintiff in the context of the original contract?",
+      "answer": "The judgment amount of $127,500 awarded to the plaintiff reflects the unpaid balance due under the fixed-price contract, which was acknowledged in the original agreement between the parties. [1, 4]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "answer": "The court cited that the burden of alleging unfairness in the foreign legal system rests with the defendant in the foreign action, as stated in Beals v. Saldanha. [8]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What additional relief did the plaintiff seek beyond the judgement amount?",
+      "answer": "Beyond the judgment amount, the plaintiff sought contractual interest on the judgment amount at 18% per annum, special costs, and any further relief the court deemed just. [5]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the judge perceive the relationship between the requirement for corporate representation and the opportunity to defend?",
+      "answer": "The judge perceived the requirement for corporate representation as an impediment to NFT's defense, but concluded it did not entirely eliminate NFT's opportunity to engage in the proceedings through appropriate legal representation. [14]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "answer": "After the Florida judgment, the plaintiff pursued a notice of civil claim in British Columbia to seek enforcement of the judgment and additional relief. [5]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    }
+  ]
+}

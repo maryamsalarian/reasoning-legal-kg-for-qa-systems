@@ -1,0 +1,305 @@
+{
+  "count": 50,
+  "qa_pairs": [
+    {
+      "question": "What was the main issue in the case of Conner v. Bulla?",
+      "answer": "The main issue in the case was the disagreement between the parties regarding the terms of the oral agreement for the purchase and sale of a portion of the property owned by Mr. Bulla. Mr. Conner claimed he was to purchase the bulk of the property, while Mr. Bulla contended that the agreement was for Mr. Conner to buy a one-half interest in the property for $250,000. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the amount that Mr. Conner initially paid to Mr. Bulla?",
+      "answer": "Mr. Conner initially paid Mr. Bulla $125,000, which was half of the agreed total purchase price of $250,000. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What arrangement did the judge find regarding Mr. Conner's payment obligations?",
+      "answer": "The judge found that the remaining balance of the purchase price, another $125,000, was to be paid in monthly installments of $1,250 until the total purchase price was paid in full. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What happened to the tenant of the property during the agreement?",
+      "answer": "The tenant of the property, who may have conducted a marihuana grow operation, ceased paying rent and eventually left the property, leading to Mr. Bulla discovering that the house had suffered extensive damage. [6]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did Mr. Bulla do after the tenant vacated the property?",
+      "answer": "After the tenant vacated, Mr. Bulla took control of the house, boarded it up, and arranged for extensive repairs to be carried out before the house ultimately burned down. [6]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the judge conclude about Mr. Conner's actions regarding the agreement?",
+      "answer": "The judge concluded that Mr. Conner breached the agreement by ceasing his monthly payments and withdrawing from the contract. [23]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Did the judge accept Mr. Bulla's claim of repayment to Mr. Conner?",
+      "answer": "No, the judge did not accept Mr. Bulla's evidence of having paid back $75,000 to Mr. Conner, citing deficiencies in credibility for both parties. [7]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How much total had Mr. Bulla received from Mr. Conner according to the judge's findings?",
+      "answer": "According to the judge's findings, Mr. Bulla had received a total of approximately $131,000 on account of the agreed purchase price of $250,000. [7]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the judge order regarding the repayment to Mr. Conner?",
+      "answer": "The judge ordered that Mr. Bulla repay Mr. Conner the sum of $125,000, finding that the contract did not entitle Mr. Bulla to retain the deposit and monthly payments if Mr. Conner did not complete the contract. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What principle did the court acknowledge regarding the retention of payments made by a purchaser?",
+      "answer": "The court acknowledged that if monies paid by a purchaser are characterized as a true deposit, the vendor may retain those funds upon the purchaser's repudiation of the agreement. However, the judge characterized Mr. Conner's payment as a partial payment of the purchase price, not a deposit. [9]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the judge state regarding the characterization of the initial payment made by Mr. Conner?",
+      "answer": "The judge stated that the initial payment of $125,000 should be characterized as a partial payment of the purchase price rather than a deposit, which would affect the vendor's right to retain those funds. [9]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What legal principle was discussed regarding relief from forfeiture?",
+      "answer": "The legal principle discussed was that a court has jurisdiction to relieve against forfeiture under the Law and Equity Act, which allows for relief in cases where the sum forfeited is disproportionate to the loss suffered and it would be unconscionable to retain the money. [12]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the appellate court decide regarding the trial judge's findings?",
+      "answer": "The appellate court found that the trial judge's approach was fundamentally flawed and determined that a new hearing was warranted to assess the losses attributable to Mr. Conner's breach of contract and potential relief from forfeiture. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What instructions did the appellate court provide for the new hearing?",
+      "answer": "The appellate court instructed that the new hearing should be limited to questions of the vendor's losses attributable to the breach of contract and the possible relief from forfeiture, while maintaining the trial judge's findings concerning the nature of the transaction and sums paid. [21]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the final disposition of the appeal?",
+      "answer": "The appeal was allowed in the terms indicated by the appellate court, meaning the previous judgment was overturned and the case was sent back for a new hearing. [26]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who were the judges involved in the appellate case?",
+      "answer": "The judges involved in the appellate case were The Honourable Mr. Justice Hall, The Honourable Mr. Justice Lowry, and The Honourable Madam Justice Garson. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the date of the appellate hearing?",
+      "answer": "The date of the appellate hearing was October 8, 2010. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What evidence did Mr. Wilson provide in support of Mr. Bulla's claim?",
+      "answer": "Mr. Wilson testified that he had discussed with both Mr. Conner and Mr. Bulla about the 50 percent purchase of Coleman by Mr. Conner, supporting Mr. Bulla's claim regarding the terms of the agreement. [5]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the trial judge assess the damages claimed by Mr. Bulla?",
+      "answer": "The trial judge found that only a modest portion of the damages claimed by Mr. Bulla had been established and determined that only an amount roughly equivalent to the sum of rent paid should be deducted from the total amount received by Mr. Bulla. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What does the term 'relief from forfeiture' refer to in this case?",
+      "answer": "'Relief from forfeiture' refers to the legal principle allowing a court to grant relief to a party who has made payments but faces the risk of losing those payments due to a breach of contract, particularly when retaining the payments would be deemed unconscionable. [12]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the significance of the $75,000 payment mentioned by Mr. Bulla?",
+      "answer": "The significance of the $75,000 payment was that Mr. Bulla claimed to have repaid this amount to Mr. Conner, but the trial judge did not accept this evidence, affecting the court's view on the total payments made by Mr. Conner. [7]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the outcome of the appeal regarding costs?",
+      "answer": "The appellate court indicated that the usual order in such circumstances is that the appellant should be entitled to costs of the appeal, but left the decision on costs of the original trial to the judge conducting any new hearing. [22]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the appellate court express about making factual findings on appeal?",
+      "answer": "The appellate court expressed reluctance to make factual findings on appeal, especially in cases where credibility is important, indicating that such matters should be addressed by a trial judge. [20]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the trial judge find regarding the condition of the house given to Mr. Conner?",
+      "answer": "The trial judge found that the house had been given to Mr. Conner in a reasonable state of repair and that he was liable for any damages that occurred during his tenancy. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the role of the Law and Equity Act in this case?",
+      "answer": "The Law and Equity Act played a role in providing the jurisdiction for the court to relieve against penalties and forfeitures, suggesting that the court could consider equitable relief in the context of the breach of contract. [12]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the nature of Mr. Conner's agreement with Mr. Bulla according to the judge?",
+      "answer": "The judge characterized Mr. Conner's agreement with Mr. Bulla as one to purchase a 50 percent interest in the property for a total consideration of $250,000, with specific terms for payments. [22]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the judge conclude about the credibility of both parties?",
+      "answer": "The judge found deficiencies in the credibility of both Mr. Conner and Mr. Bulla, which influenced his acceptance of the evidence presented in the case. [7]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the appellate court's stance on the trial judge's reference to the payment as a deposit?",
+      "answer": "The appellate court noted that while the trial judge referred to the initial payment as a 'deposit,' it was more accurately characterized as a partial payment of the purchase price, which affected the vendor's right to retain it. [9]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the judge's ultimate finding regarding the return of Mr. Conner's payments?",
+      "answer": "The judge ultimately found that Mr. Conner was entitled to the return of his payments because the contract did not allow Mr. Bulla to retain those funds if the contract was not completed. [24]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the case of Stockloser v. Johnson illustrate regarding deposits?",
+      "answer": "The case of Stockloser v. Johnson illustrated that if money is paid as a deposit, the vendor may retain the payment when the purchaser defaults, indicating the importance of the characterization of payments in contract law. [10]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the appellate court suggest about the trial judge's standards regarding losses suffered by Mr. Bulla?",
+      "answer": "The appellate court suggested that the trial judge may have imposed an overly rigorous standard concerning the losses suffered by Mr. Bulla, which could have affected the decision on the return of the payments made by Mr. Conner. [17]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What overall conclusion did the appellate court reach regarding Mr. Conner's right to his payments?",
+      "answer": "The appellate court concluded that Mr. Conner, after repudiating the agreement, had no right at common law to recover his payments but acknowledged that a court of equity might grant him some relief from forfeiture. [17]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was indicated about the nature of the appeal process in this case?",
+      "answer": "It was indicated that the appeal process would not revisit all issues originally extant in the litigation but would focus on the specific questions of losses and potential relief from forfeiture. [21]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the trial judge's finding regarding damages claimed by Mr. Bulla?",
+      "answer": "The trial judge found that only a modest portion of the damages claimed by Mr. Bulla had been established, impacting the overall assessment of losses in the case. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the appellate court view the trial judge's approach to the facts of the case?",
+      "answer": "The appellate court viewed the trial judge's approach as fundamentally flawed, suggesting that the judge failed to adequately consider the relevant legal principles and the evidence presented. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the amount Mr. Conner was to pay monthly according to the agreement?",
+      "answer": "Mr. Conner was to pay $1,250 per month until the total purchase price was paid in full. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did Mr. Bulla find upon inspection of the house after the tenant left?",
+      "answer": "Upon inspection of the house after the tenant left, Mr. Bulla found that it had suffered extensive damage due to excessive moisture. [6]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the appellate court conclude regarding the trial judge's findings on the nature of the transaction?",
+      "answer": "The appellate court concluded that the trial judge's findings regarding the nature of the transaction should stand, particularly concerning the sums paid on account. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the significance of the case of 375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. mentioned in the judgment?",
+      "answer": "The significance of the case of 375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. was that it provided a useful discussion on the law governing the retention of payments made in property transactions, especially in the context of repudiation of contracts. [10]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the appellate court indicate about the evidentiary findings of the trial judge?",
+      "answer": "The appellate court indicated that it is difficult for the appellate court to make factual findings where there are issues of credibility, and such determinations should primarily be made by a trial judge. [20]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the relationship between the payments made by Mr. Conner and the damages claimed by Mr. Bulla?",
+      "answer": "The relationship was such that the judge found only a small portion of the damages claimed by Mr. Bulla was established, which would impact the total amount that could be retained by Mr. Bulla. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What legal principles were considered regarding the characterization of payments in real estate transactions?",
+      "answer": "Legal principles considered included the distinction between payments characterized as deposits versus partial payments, affecting the vendor's right to retain funds upon a purchaser's default. [10]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the appellate court suggest regarding the trial judge's findings and the need for a new hearing?",
+      "answer": "The appellate court suggested that due to the trial judge's flawed approach, a new hearing was necessary to properly assess damages and potential relief from forfeiture. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the outcome of the appeal regarding the return of Mr. Conner's payments?",
+      "answer": "The appellate court ultimately allowed the appeal, indicating that Mr. Conner may be entitled to some relief regarding the return of his payments under equitable principles. [26]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the nature of the agreement between Mr. Conner and Mr. Bulla according to the findings of the judge?",
+      "answer": "According to the judge's findings, the agreement was for Mr. Conner to purchase a 50 percent interest in Mr. Bulla's property for $250,000, with specific terms for payment. [22]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the appellate court identify as a key consideration in the exercise of discretion regarding relief from forfeiture?",
+      "answer": "The appellate court identified that when considering relief from forfeiture, a trial judge should consider the losses reasonably attributable to the breach of contract by the defaulting party. [19]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the trial judge find regarding Mr. Conner's payments in terms of contract completion?",
+      "answer": "The trial judge found that Mr. Conner's payments were not forfeited because the agreement did not permit Mr. Bulla to retain those payments if Mr. Conner did not complete the contract. [24]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the appellate court's indication regarding the nature of damages claimed by Mr. Bulla?",
+      "answer": "The appellate court indicated that damages claimed by Mr. Bulla needed to be properly assessed in light of the breach and the findings of the trial judge, especially regarding the modest portion of damages established. [8]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the appellate court conclude about the trial judge's approach to the facts of the case?",
+      "answer": "The appellate court concluded that the trial judge's approach was flawed, particularly in not fully considering relevant legal principles and the evidence presented by both parties. [20]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the basis for the appellate court's decision to allow the appeal?",
+      "answer": "The basis for the appellate court's decision to allow the appeal was the determination that the trial judge's findings and approach were fundamentally flawed, necessitating a new hearing to properly assess the circumstances of the case. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    }
+  ]
+}

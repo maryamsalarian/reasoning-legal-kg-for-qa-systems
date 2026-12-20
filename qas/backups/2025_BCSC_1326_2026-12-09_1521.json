@@ -1,0 +1,185 @@
+{
+  "count": 30,
+  "qa_pairs": [
+    {
+      "question": "What was the main legal issue in Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd.?",
+      "answer": "The main legal issue was whether the affairs of Golden Spigot Pub Ltd. and Six Mile Pub Ltd. were being conducted in a manner oppressive to the petitioners, and whether to liquidate Golden Spigot based on that alleged oppression. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the outcome of the petitioners' claim for an oppression remedy?",
+      "answer": "The petitioners' claim for an oppression remedy was dismissed, as the court found no grounds for applying this remedy. [2, 8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What alternative legal basis did the court find for the liquidation of Golden Spigot?",
+      "answer": "The court found that it was just and equitable for Golden Spigot to be liquidated based on the breakdown of mutual trust and confidence in the business relationship between Eddy Ng and David Wong. [2]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who was appointed as the liquidator for Golden Spigot?",
+      "answer": "C.E. Craig & Associates was appointed as the liquidator for Golden Spigot. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What additional provisions did the petitioners seek in the order, which the court deemed premature?",
+      "answer": "The petitioners sought provisions directing David Wong to turn over company property, account for funds drawn from Golden Spigot, and empower the liquidator to investigate the company's affairs and conduct legal proceedings. The court found these requests premature. [5, 7]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What reasoning did the court provide for dismissing the oppression remedy claim?",
+      "answer": "The court stated that the oppression remedy claim was a distinct cause of action that needed to be explicitly addressed in the order, and since no grounds were found for it, the claim was dismissed. [6]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "On what basis did the respondents argue against awarding costs to the petitioners?",
+      "answer": "The respondents argued that the petitioners should receive no costs because they were not substantially successful relative to the number and complexity of claims advanced, having only succeeded on the just and equitable claim under s. 324. [9]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's conclusion regarding the petitioners' entitlement to costs?",
+      "answer": "The court concluded that the petitioners should receive their costs, as they substantially succeeded in obtaining a liquidation order, which was the sole form of substantive relief sought. [16]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What does the term 'substantial success' mean in the context of this case?",
+      "answer": "'Substantial success' refers to a level of success in legal proceedings where a party achieves a significant portion of their claims or objectives, typically about 75% or better, although not strictly quantified. [14, 46]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court interpret the relationship between the petitioners and the respondents?",
+      "answer": "The court recognized that while David Wong and Eddy Ng initially intended to be equal partners, David Wong effectively consolidated greater ownership over time, making the petitioners the minority shareholders in the context of the dispute. [18]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court state regarding the potential costs liability of Golden Spigot and Six Mile?",
+      "answer": "The court found that holding Golden Spigot or Six Mile liable for costs could erode the value of the petitioners' equitable interests, and therefore it would not be just to impose such costs on them. [20]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the role of the Supreme Court of British Columbia in this case?",
+      "answer": "The Supreme Court of British Columbia was responsible for adjudicating the petitioners' requests for relief under the Business Corporations Act and for determining the terms of the order and costs following the judgment. [1, 3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court say about the complexity of the issues during the hearing?",
+      "answer": "The court noted that the oppression remedy claim consumed most of the hearing time due to its complexity, but this did not affect the importance of obtaining the liquidation order, which was the primary goal of the petitioners. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What statute governs the oppression remedy in British Columbia?",
+      "answer": "The oppression remedy is governed by section 227 of the Business Corporations Act, S.B.C. 1996, c. 57. [1]",
+      "type": "definition",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the significance of the breakdown of trust between Eddy Ng and David Wong?",
+      "answer": "The breakdown of trust was significant as it justified the court's conclusion that liquidation of Golden Spigot was just and equitable, reflecting the collapse of the partnership foundation based on mutual confidence. [2]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What procedural step followed the court's judgment on the merits?",
+      "answer": "The procedural step that followed was the settlement of the terms of the order and the ruling on costs related to the case. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court find regarding the alignment of interests among respondents?",
+      "answer": "The court found that while the respondents argued their interests were aligned, the evidence indicated that Golden Spigot was merely a holding company, and its liquidation did not serve the interests of the shareholders in the same way. [19]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court conclude about the necessity of the additional provisions sought by the petitioners?",
+      "answer": "The court concluded that the additional provisions sought by the petitioners were premature and that the statutory process under section 325 of the BCA should not be short-circuited at that stage. [7]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the date of the hearing for this case?",
+      "answer": "The hearing for this case took place on June 17, 2025, in Victoria, B.C. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court emphasize regarding the importance of the oppression remedy claim?",
+      "answer": "The court emphasized that the oppression remedy claim, while distinct, did not hold more importance than the other avenues available for achieving liquidation, and thus did not warrant special consideration for costs. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's stance on the potential for the petitioners to realize the value of Eddy Ng's contributions?",
+      "answer": "The court indicated that the petitioners' inability to realize the value of Eddy Ng's contributions was largely due to the respondents' refusal to acknowledge his role as a partner, justifying the costs awarded to the petitioners. [17]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the primary form of relief sought by the petitioners in this case?",
+      "answer": "The primary form of relief sought by the petitioners was the liquidation of Golden Spigot. [16]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who were the petitioners in this case?",
+      "answer": "The petitioners were Eddy Ng Management Services Ltd., Ling Zhu Ng, Betty Ng, Vincent Ng, and Maria Tapp. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the court's decision regarding costs awarded to the petitioners?",
+      "answer": "The court awarded costs to the petitioners at Scale B against all respondents, except for Golden Spigot and Six Mile. [21]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the role of Justice A. Saunders in this case?",
+      "answer": "Justice A. Saunders presided over the case and provided the reasons for judgment regarding the settlement of the order and costs. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What factors did the court consider in determining costs?",
+      "answer": "The court considered the complexity of the claims, the level of success achieved by the petitioners, and the nature of the relationship between the parties in determining the costs. [9, 16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court indicate about the statutory mechanism for further orders?",
+      "answer": "The court indicated that BCA s. 325 provides a mechanism for interested parties to apply for further orders, which the court found was premature to address at this time. [7]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the final judgment date for this case?",
+      "answer": "The final judgment date for this case was July 14, 2025. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the court assess the relative importance of the claims made by the petitioners?",
+      "answer": "The court assessed the relative importance of the claims globally, determining that the petitioners' primary goal was the liquidation order, not the success of the oppression remedy claim. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the context of the business relationship between Eddy Ng and David Wong?",
+      "answer": "The business relationship between Eddy Ng and David Wong was characterized as a partnership undertaking, though it ultimately broke down, leading to the court's decision for liquidation. [2]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    }
+  ]
+}

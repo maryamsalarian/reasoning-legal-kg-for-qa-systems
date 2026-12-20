@@ -1,0 +1,2503 @@
+{
+  "vertices_": [
+    {
+      "id_": "CASE001",
+      "type_": "Case",
+      "label_": "Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement."
+    },
+    {
+      "id_": "CC001",
+      "type_": "CitedCase",
+      "label_": "Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences."
+    },
+    {
+      "id_": "CC002",
+      "type_": "CitedCase",
+      "label_": "Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao, 2025 BCCA 141 — meaningful participation and public policy."
+    },
+    {
+      "id_": "CC003",
+      "type_": "CitedCase",
+      "label_": "Atlantic Chemicals Trading of North America Inc. v. Morizon Holdings Ltd., 2005 BCCA 456 — discretionary corporate representation."
+    },
+    {
+      "id_": "CC004",
+      "type_": "CitedCase",
+      "label_": "2538520 Ontario Limited v. Eastern Platinum Limited, 2025 BCSC 1096 — closely held corporate representation."
+    },
+    {
+      "id_": "ST001",
+      "type_": "Statute",
+      "label_": "Court Order Interest Act, R.S.B.C. 1996, c. 79"
+    },
+    {
+      "id_": "REG001",
+      "type_": "Regulation",
+      "label_": "Federal Rule 55 — default and default judgment; classified as Regulation under the supplied taxonomy."
+    },
+    {
+      "id_": "REG002",
+      "type_": "Regulation",
+      "label_": "Florida procedural prohibition on corporate self-representation; specific rule number not identified."
+    },
+    {
+      "id_": "MF001",
+      "type_": "MaterialFact",
+      "label_": "Alleged breach of fixed-price contract involving partial payment. [1]"
+    },
+    {
+      "id_": "MF002",
+      "type_": "MaterialFact",
+      "label_": "Florida judgment for USD 127,500 in December 2024. [1]"
+    },
+    {
+      "id_": "MF003",
+      "type_": "MaterialFact",
+      "label_": "NFT initially retained counsel who filed a defence. [2]"
+    },
+    {
+      "id_": "MF004",
+      "type_": "MaterialFact",
+      "label_": "Counsel withdrew June 10, 2024, apparently over unpaid fees. [2]"
+    },
+    {
+      "id_": "MF005",
+      "type_": "MaterialFact",
+      "label_": "Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation. [3]"
+    },
+    {
+      "id_": "MF006",
+      "type_": "MaterialFact",
+      "label_": "Deadline for replacement counsel was July 8, 2024. [3]"
+    },
+    {
+      "id_": "MF007",
+      "type_": "MaterialFact",
+      "label_": "NFT failed to comply with the deadline. [3]"
+    },
+    {
+      "id_": "MF008",
+      "type_": "MaterialFact",
+      "label_": "NFT was deemed in default under Federal Rule 55. [3]"
+    },
+    {
+      "id_": "MF009",
+      "type_": "MaterialFact",
+      "label_": "Default judgment granted in part December 12, 2024. [3]"
+    },
+    {
+      "id_": "MF010",
+      "type_": "MaterialFact",
+      "label_": "Florida court denied full indemnity costs. [3]"
+    },
+    {
+      "id_": "MF011",
+      "type_": "MaterialFact",
+      "label_": "Florida award included USD 127,500 and contractual interest. [4]"
+    },
+    {
+      "id_": "MF012",
+      "type_": "MaterialFact",
+      "label_": "Florida court denied declaratory and equitable relief. [4]"
+    },
+    {
+      "id_": "MF013",
+      "type_": "MaterialFact",
+      "label_": "BC enforcement action commenced January 28, 2025. [5]"
+    },
+    {
+      "id_": "MF014",
+      "type_": "MaterialFact",
+      "label_": "Plaintiff sought recognition and enforcement. [5]"
+    },
+    {
+      "id_": "MF015",
+      "type_": "MaterialFact",
+      "label_": "Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45. [5]"
+    },
+    {
+      "id_": "MF016",
+      "type_": "MaterialFact",
+      "label_": "Plaintiff sought 18% contractual interest or statutory interest. [5]"
+    },
+    {
+      "id_": "MF017",
+      "type_": "MaterialFact",
+      "label_": "Plaintiff sought full indemnity, special or ordinary costs. [5]"
+    },
+    {
+      "id_": "MF018",
+      "type_": "MaterialFact",
+      "label_": "NFT opposed enforcement but conceded summary trial suitability. [6]"
+    },
+    {
+      "id_": "MF019",
+      "type_": "MaterialFact",
+      "label_": "NFT raised natural justice and public policy defences. [6–7]"
+    },
+    {
+      "id_": "MF020",
+      "type_": "MaterialFact",
+      "label_": "NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17."
+    },
+    {
+      "id_": "MF021",
+      "type_": "MaterialFact",
+      "label_": "Lloyd stated he would have defended NFT if permitted. [10]"
+    },
+    {
+      "id_": "MF022",
+      "type_": "MaterialFact",
+      "label_": "NFT relied on shareholder loans in June 2024. [11]"
+    },
+    {
+      "id_": "MF023",
+      "type_": "MaterialFact",
+      "label_": "Shareholder advanced $100,000 June 12, 2024. [11]"
+    },
+    {
+      "id_": "MF024",
+      "type_": "MaterialFact",
+      "label_": "$75,000 allocated to directors and officers insurance. [11]"
+    },
+    {
+      "id_": "MF025",
+      "type_": "MaterialFact",
+      "label_": "Remaining $25,000 reportedly used for essential expenses. [11]"
+    },
+    {
+      "id_": "MF026",
+      "type_": "MaterialFact",
+      "label_": "NFT owed counsel slightly more than $20,000 in May 2024. [12]"
+    },
+    {
+      "id_": "MF027",
+      "type_": "MaterialFact",
+      "label_": "Counsel demanded substantial payment May 9, 2024. [12]"
+    },
+    {
+      "id_": "MF028",
+      "type_": "MaterialFact",
+      "label_": "Florida rule impeded preferred representation but permitted participation through counsel. [14]"
+    },
+    {
+      "id_": "MF029",
+      "type_": "MaterialFact",
+      "label_": "NFT did not seek deadline extension. [16]"
+    },
+    {
+      "id_": "MF030",
+      "type_": "MaterialFact",
+      "label_": "NFT did not pursue other procedural dispensation. [16]"
+    },
+    {
+      "id_": "MF031",
+      "type_": "MaterialFact",
+      "label_": "No evidence NFT negotiated continued or limited representation. [16]"
+    },
+    {
+      "id_": "MF032",
+      "type_": "MaterialFact",
+      "label_": "No evidence further shareholder advances were unavailable. [17]"
+    },
+    {
+      "id_": "MF033",
+      "type_": "MaterialFact",
+      "label_": "Court inferred NFT prioritized other expenses over counsel. [17]"
+    },
+    {
+      "id_": "MF034",
+      "type_": "MaterialFact",
+      "label_": "NFT argued Florida prohibition violated Canadian fundamental morality. [19–20]"
+    },
+    {
+      "id_": "MF035",
+      "type_": "MaterialFact",
+      "label_": "NFT relied on 2538520 Ontario Limited precedent. [23]"
+    },
+    {
+      "id_": "MF036",
+      "type_": "MaterialFact",
+      "label_": "That precedent involved a closely held company and claimed sole shareholder and controlling mind. [23]"
+    },
+    {
+      "id_": "MF037",
+      "type_": "MaterialFact",
+      "label_": "NFT was not closely held. [23]"
+    },
+    {
+      "id_": "MF038",
+      "type_": "MaterialFact",
+      "label_": "NFT traded publicly on NEO Exchange in 2024. [23]"
+    },
+    {
+      "id_": "MF039",
+      "type_": "MaterialFact",
+      "label_": "Outstanding judgment was USD 159,193.13 in July 2025. [25]"
+    },
+    {
+      "id_": "MF040",
+      "type_": "MaterialFact",
+      "label_": "Balance subsequently increased through accrued interest. [25]"
+    },
+    {
+      "id_": "MF041",
+      "type_": "MaterialFact",
+      "label_": "Precise Canadian equivalent remained to be determined. [25]"
+    },
+    {
+      "id_": "LI001",
+      "type_": "LegalIssue",
+      "label_": "Suitability for summary trial."
+    },
+    {
+      "id_": "LI002",
+      "type_": "LegalIssue",
+      "label_": "Recognition and enforcement of Florida judgment."
+    },
+    {
+      "id_": "LI003",
+      "type_": "LegalIssue",
+      "label_": "Whether corporate counsel requirement and alleged impecuniosity denied natural justice."
+    },
+    {
+      "id_": "LI004",
+      "type_": "LegalIssue",
+      "label_": "Whether NFT proved inability to retain counsel."
+    },
+    {
+      "id_": "LI005",
+      "type_": "LegalIssue",
+      "label_": "Whether Florida counsel requirement violates Canadian public policy."
+    },
+    {
+      "id_": "LI006",
+      "type_": "LegalIssue",
+      "label_": "Whether corporations have an absolute right to non-lawyer representation in BC."
+    },
+    {
+      "id_": "LI007",
+      "type_": "LegalIssue",
+      "label_": "Whether closely held corporation precedent applies to publicly traded NFT."
+    },
+    {
+      "id_": "LI008",
+      "type_": "LegalIssue",
+      "label_": "Amount of Canadian currency award including accrued interest."
+    },
+    {
+      "id_": "LI009",
+      "type_": "LegalIssue",
+      "label_": "Contractual versus statutory post-judgment interest."
+    },
+    {
+      "id_": "LI010",
+      "type_": "LegalIssue",
+      "label_": "Entitlement to full indemnity, special or ordinary costs."
+    },
+    {
+      "id_": "R001",
+      "type_": "Rule",
+      "label_": "Court must be satisfied summary trial is appropriate. [6; implicit]"
+    },
+    {
+      "id_": "R002",
+      "type_": "Rule",
+      "label_": "Foreign judgment enforcement may be refused for fraud, natural justice or public policy. [6]"
+    },
+    {
+      "id_": "R003",
+      "type_": "Rule",
+      "label_": "Proven denial of natural justice permits refusal of enforcement. [8]"
+    },
+    {
+      "id_": "R004",
+      "type_": "Rule",
+      "label_": "Challenger bears civil burden of proving procedural unfairness. [8]"
+    },
+    {
+      "id_": "R005",
+      "type_": "Rule",
+      "label_": "Enforcing court must independently ensure minimum procedural fairness. [8]"
+    },
+    {
+      "id_": "R006",
+      "type_": "Rule",
+      "label_": "Plaintiff need not prove general fairness of foreign system. [8]"
+    },
+    {
+      "id_": "R007",
+      "type_": "Rule",
+      "label_": "Fair process requires basic safeguards including judicial independence and ethical standards. [8]"
+    },
+    {
+      "id_": "R008",
+      "type_": "Rule",
+      "label_": "Natural justice concerns procedure, not merits. [8]"
+    },
+    {
+      "id_": "R009",
+      "type_": "Rule",
+      "label_": "Compliance with foreign procedure does not excuse violation of Canadian natural justice. [8]"
+    },
+    {
+      "id_": "R010",
+      "type_": "Rule",
+      "label_": "Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements. [8–9]"
+    },
+    {
+      "id_": "R011",
+      "type_": "Rule",
+      "label_": "Participation has a qualitative element. [9]"
+    },
+    {
+      "id_": "R012",
+      "type_": "Rule",
+      "label_": "Florida corporations must participate through counsel. [3,14]"
+    },
+    {
+      "id_": "R013",
+      "type_": "Rule",
+      "label_": "Failure to defend may lead to default under Federal Rule 55. [3]"
+    },
+    {
+      "id_": "R014",
+      "type_": "Rule",
+      "label_": "Counsel requirement alone does not establish denial of opportunity to defend. [13–14]"
+    },
+    {
+      "id_": "R015",
+      "type_": "Rule",
+      "label_": "Assess alleged impecuniosity using resources and spending priorities. [17; case-specific]"
+    },
+    {
+      "id_": "R016",
+      "type_": "Rule",
+      "label_": "Consider efforts to obtain extensions or alternative representation. [16; case-specific]"
+    },
+    {
+      "id_": "R017",
+      "type_": "Rule",
+      "label_": "Counsel is the norm for BC corporations. [14–15]"
+    },
+    {
+      "id_": "R018",
+      "type_": "Rule",
+      "label_": "Non-lawyer corporate representation is exceptional and discretionary. [15,23]"
+    },
+    {
+      "id_": "R019",
+      "type_": "Rule",
+      "label_": "Public policy requires underlying foreign law to violate fundamental Canadian morality. [21]"
+    },
+    {
+      "id_": "R020",
+      "type_": "Rule",
+      "label_": "Public policy targets law rather than merely its outcome. [21]"
+    },
+    {
+      "id_": "R021",
+      "type_": "Rule",
+      "label_": "Public policy defence is narrow to balance comity and fairness. [21]"
+    },
+    {
+      "id_": "R022",
+      "type_": "Rule",
+      "label_": "Closely held ownership and sole controlling shareholder may support discretionary representation. [23]"
+    },
+    {
+      "id_": "R023",
+      "type_": "Rule",
+      "label_": "Other legal or beneficial ownership interests are relevant to discretion. [23]"
+    },
+    {
+      "id_": "R024",
+      "type_": "Rule",
+      "label_": "Closely held exception does not establish entitlement for public corporations. [23]"
+    },
+    {
+      "id_": "R025",
+      "type_": "Rule",
+      "label_": "Florida prohibition does not meet public policy threshold in this case. [22–24]"
+    },
+    {
+      "id_": "R026",
+      "type_": "Rule",
+      "label_": "Failure of asserted defences permits otherwise eligible judgment enforcement. [25]"
+    },
+    {
+      "id_": "R027",
+      "type_": "Rule",
+      "label_": "Award Canadian equivalent of outstanding judgment including accrued interest. [25; case-specific]"
+    },
+    {
+      "id_": "R028",
+      "type_": "Rule",
+      "label_": "Counsel should agree amount or settle before Registrar. [25]"
+    },
+    {
+      "id_": "R029",
+      "type_": "Rule",
+      "label_": "Apply statutory rather than contractual post-judgment interest in this case. [26]"
+    },
+    {
+      "id_": "R030",
+      "type_": "Rule",
+      "label_": "Consider foreign refusal of indemnity costs and compelling justification. [27]"
+    },
+    {
+      "id_": "R031",
+      "type_": "Rule",
+      "label_": "Award ordinary Scale B costs in this proceeding. [27]"
+    },
+    {
+      "id_": "CON001",
+      "type_": "Conclusion",
+      "label_": "Summary trial suitable. [6]"
+    },
+    {
+      "id_": "CON002",
+      "type_": "Conclusion",
+      "label_": "NFT had opportunity to defend through counsel. [13–14]"
+    },
+    {
+      "id_": "CON003",
+      "type_": "Conclusion",
+      "label_": "NFT did not prove complete inability to retain counsel. [17]"
+    },
+    {
+      "id_": "CON004",
+      "type_": "Conclusion",
+      "label_": "NFT prioritized other expenses over counsel. [17]"
+    },
+    {
+      "id_": "CON005",
+      "type_": "Conclusion",
+      "label_": "Natural justice defence rejected. [18]"
+    },
+    {
+      "id_": "CON006",
+      "type_": "Conclusion",
+      "label_": "Florida prohibition does not violate fundamental Canadian morality. [22]"
+    },
+    {
+      "id_": "CON007",
+      "type_": "Conclusion",
+      "label_": "No absolute right to corporate non-lawyer representation in BC. [23]"
+    },
+    {
+      "id_": "CON008",
+      "type_": "Conclusion",
+      "label_": "Closely held precedent distinguishable. [23]"
+    },
+    {
+      "id_": "CON009",
+      "type_": "Conclusion",
+      "label_": "Discretionary permission for Lloyd uncertain; no entitlement. [23]"
+    },
+    {
+      "id_": "CON010",
+      "type_": "Conclusion",
+      "label_": "Public policy defence rejected. [24]"
+    },
+    {
+      "id_": "CON011",
+      "type_": "Conclusion",
+      "label_": "Florida judgment recognized and enforceable in BC. [25]"
+    },
+    {
+      "id_": "CON012",
+      "type_": "Conclusion",
+      "label_": "Canadian equivalent of outstanding judgment awarded. [25]"
+    },
+    {
+      "id_": "CON013",
+      "type_": "Conclusion",
+      "label_": "Final amount to be agreed or settled before Registrar. [25]"
+    },
+    {
+      "id_": "CON014",
+      "type_": "Conclusion",
+      "label_": "Contractual post-judgment interest denied. [26]"
+    },
+    {
+      "id_": "CON015",
+      "type_": "Conclusion",
+      "label_": "Statutory post-judgment interest awarded. [26]"
+    },
+    {
+      "id_": "CON016",
+      "type_": "Conclusion",
+      "label_": "Full indemnity costs denied. [27]"
+    },
+    {
+      "id_": "CON017",
+      "type_": "Conclusion",
+      "label_": "Scale B costs awarded. [27]"
+    }
+  ],
+  "relations_": [
+    {
+      "id_": "REL001",
+      "type_": "CITES",
+      "from_": "CASE001",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL002",
+      "type_": "CITES",
+      "from_": "CASE001",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL003",
+      "type_": "CITES",
+      "from_": "CASE001",
+      "to_": "CC003"
+    },
+    {
+      "id_": "REL004",
+      "type_": "CITES",
+      "from_": "CASE001",
+      "to_": "CC004"
+    },
+    {
+      "id_": "REL005",
+      "type_": "REFERENCES",
+      "from_": "CASE001",
+      "to_": "ST001"
+    },
+    {
+      "id_": "REL006",
+      "type_": "REFERENCES",
+      "from_": "CASE001",
+      "to_": "REG001"
+    },
+    {
+      "id_": "REL007",
+      "type_": "REFERENCES",
+      "from_": "CASE001",
+      "to_": "REG002"
+    },
+    {
+      "id_": "REL008",
+      "type_": "ARISES_FROM",
+      "from_": "LI001",
+      "to_": "MF018"
+    },
+    {
+      "id_": "REL009",
+      "type_": "ARISES_FROM",
+      "from_": "LI001",
+      "to_": "MF013"
+    },
+    {
+      "id_": "REL010",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF001"
+    },
+    {
+      "id_": "REL011",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF002"
+    },
+    {
+      "id_": "REL012",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF008"
+    },
+    {
+      "id_": "REL013",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL014",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF011"
+    },
+    {
+      "id_": "REL015",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF012"
+    },
+    {
+      "id_": "REL016",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF013"
+    },
+    {
+      "id_": "REL017",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF014"
+    },
+    {
+      "id_": "REL018",
+      "type_": "ARISES_FROM",
+      "from_": "LI002",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL019",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF003"
+    },
+    {
+      "id_": "REL020",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF004"
+    },
+    {
+      "id_": "REL021",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL022",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL023",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF007"
+    },
+    {
+      "id_": "REL024",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF008"
+    },
+    {
+      "id_": "REL025",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL026",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL027",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL028",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL029",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF029"
+    },
+    {
+      "id_": "REL030",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF030"
+    },
+    {
+      "id_": "REL031",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL032",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL033",
+      "type_": "ARISES_FROM",
+      "from_": "LI003",
+      "to_": "MF033"
+    },
+    {
+      "id_": "REL034",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL035",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF022"
+    },
+    {
+      "id_": "REL036",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF023"
+    },
+    {
+      "id_": "REL037",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF024"
+    },
+    {
+      "id_": "REL038",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF025"
+    },
+    {
+      "id_": "REL039",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF026"
+    },
+    {
+      "id_": "REL040",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF027"
+    },
+    {
+      "id_": "REL041",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL042",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL043",
+      "type_": "ARISES_FROM",
+      "from_": "LI004",
+      "to_": "MF033"
+    },
+    {
+      "id_": "REL044",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL045",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL046",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL047",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL048",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL049",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL050",
+      "type_": "ARISES_FROM",
+      "from_": "LI005",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL051",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL052",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL053",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL054",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF036"
+    },
+    {
+      "id_": "REL055",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL056",
+      "type_": "ARISES_FROM",
+      "from_": "LI006",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL057",
+      "type_": "ARISES_FROM",
+      "from_": "LI007",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL058",
+      "type_": "ARISES_FROM",
+      "from_": "LI007",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL059",
+      "type_": "ARISES_FROM",
+      "from_": "LI007",
+      "to_": "MF036"
+    },
+    {
+      "id_": "REL060",
+      "type_": "ARISES_FROM",
+      "from_": "LI007",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL061",
+      "type_": "ARISES_FROM",
+      "from_": "LI007",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL062",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF002"
+    },
+    {
+      "id_": "REL063",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF011"
+    },
+    {
+      "id_": "REL064",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF015"
+    },
+    {
+      "id_": "REL065",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF039"
+    },
+    {
+      "id_": "REL066",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF040"
+    },
+    {
+      "id_": "REL067",
+      "type_": "ARISES_FROM",
+      "from_": "LI008",
+      "to_": "MF041"
+    },
+    {
+      "id_": "REL068",
+      "type_": "ARISES_FROM",
+      "from_": "LI009",
+      "to_": "MF011"
+    },
+    {
+      "id_": "REL069",
+      "type_": "ARISES_FROM",
+      "from_": "LI009",
+      "to_": "MF016"
+    },
+    {
+      "id_": "REL070",
+      "type_": "ARISES_FROM",
+      "from_": "LI010",
+      "to_": "MF010"
+    },
+    {
+      "id_": "REL071",
+      "type_": "ARISES_FROM",
+      "from_": "LI010",
+      "to_": "MF017"
+    },
+    {
+      "id_": "REL072",
+      "type_": "ADDRESSES",
+      "from_": "R001",
+      "to_": "LI001"
+    },
+    {
+      "id_": "REL073",
+      "type_": "ADDRESSES",
+      "from_": "R002",
+      "to_": "LI002"
+    },
+    {
+      "id_": "REL074",
+      "type_": "ADDRESSES",
+      "from_": "R002",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL075",
+      "type_": "ADDRESSES",
+      "from_": "R002",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL076",
+      "type_": "ADDRESSES",
+      "from_": "R003",
+      "to_": "LI002"
+    },
+    {
+      "id_": "REL077",
+      "type_": "ADDRESSES",
+      "from_": "R003",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL078",
+      "type_": "ADDRESSES",
+      "from_": "R004",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL079",
+      "type_": "ADDRESSES",
+      "from_": "R004",
+      "to_": "LI004"
+    },
+    {
+      "id_": "REL080",
+      "type_": "ADDRESSES",
+      "from_": "R005",
+      "to_": "LI002"
+    },
+    {
+      "id_": "REL081",
+      "type_": "ADDRESSES",
+      "from_": "R005",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL082",
+      "type_": "ADDRESSES",
+      "from_": "R006",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL083",
+      "type_": "ADDRESSES",
+      "from_": "R006",
+      "to_": "LI004"
+    },
+    {
+      "id_": "REL084",
+      "type_": "ADDRESSES",
+      "from_": "R007",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL085",
+      "type_": "ADDRESSES",
+      "from_": "R008",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL086",
+      "type_": "ADDRESSES",
+      "from_": "R009",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL087",
+      "type_": "ADDRESSES",
+      "from_": "R010",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL088",
+      "type_": "ADDRESSES",
+      "from_": "R011",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL089",
+      "type_": "ADDRESSES",
+      "from_": "R012",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL090",
+      "type_": "ADDRESSES",
+      "from_": "R012",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL091",
+      "type_": "ADDRESSES",
+      "from_": "R013",
+      "to_": "LI002"
+    },
+    {
+      "id_": "REL092",
+      "type_": "ADDRESSES",
+      "from_": "R013",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL093",
+      "type_": "ADDRESSES",
+      "from_": "R014",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL094",
+      "type_": "ADDRESSES",
+      "from_": "R015",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL095",
+      "type_": "ADDRESSES",
+      "from_": "R015",
+      "to_": "LI004"
+    },
+    {
+      "id_": "REL096",
+      "type_": "ADDRESSES",
+      "from_": "R016",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL097",
+      "type_": "ADDRESSES",
+      "from_": "R016",
+      "to_": "LI004"
+    },
+    {
+      "id_": "REL098",
+      "type_": "ADDRESSES",
+      "from_": "R017",
+      "to_": "LI003"
+    },
+    {
+      "id_": "REL099",
+      "type_": "ADDRESSES",
+      "from_": "R017",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL100",
+      "type_": "ADDRESSES",
+      "from_": "R017",
+      "to_": "LI006"
+    },
+    {
+      "id_": "REL101",
+      "type_": "ADDRESSES",
+      "from_": "R018",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL102",
+      "type_": "ADDRESSES",
+      "from_": "R018",
+      "to_": "LI006"
+    },
+    {
+      "id_": "REL103",
+      "type_": "ADDRESSES",
+      "from_": "R018",
+      "to_": "LI007"
+    },
+    {
+      "id_": "REL104",
+      "type_": "ADDRESSES",
+      "from_": "R019",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL105",
+      "type_": "ADDRESSES",
+      "from_": "R020",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL106",
+      "type_": "ADDRESSES",
+      "from_": "R021",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL107",
+      "type_": "ADDRESSES",
+      "from_": "R022",
+      "to_": "LI006"
+    },
+    {
+      "id_": "REL108",
+      "type_": "ADDRESSES",
+      "from_": "R022",
+      "to_": "LI007"
+    },
+    {
+      "id_": "REL109",
+      "type_": "ADDRESSES",
+      "from_": "R023",
+      "to_": "LI006"
+    },
+    {
+      "id_": "REL110",
+      "type_": "ADDRESSES",
+      "from_": "R023",
+      "to_": "LI007"
+    },
+    {
+      "id_": "REL111",
+      "type_": "ADDRESSES",
+      "from_": "R024",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL112",
+      "type_": "ADDRESSES",
+      "from_": "R024",
+      "to_": "LI006"
+    },
+    {
+      "id_": "REL113",
+      "type_": "ADDRESSES",
+      "from_": "R024",
+      "to_": "LI007"
+    },
+    {
+      "id_": "REL114",
+      "type_": "ADDRESSES",
+      "from_": "R025",
+      "to_": "LI005"
+    },
+    {
+      "id_": "REL115",
+      "type_": "ADDRESSES",
+      "from_": "R026",
+      "to_": "LI002"
+    },
+    {
+      "id_": "REL116",
+      "type_": "ADDRESSES",
+      "from_": "R027",
+      "to_": "LI008"
+    },
+    {
+      "id_": "REL117",
+      "type_": "ADDRESSES",
+      "from_": "R028",
+      "to_": "LI008"
+    },
+    {
+      "id_": "REL118",
+      "type_": "ADDRESSES",
+      "from_": "R029",
+      "to_": "LI009"
+    },
+    {
+      "id_": "REL119",
+      "type_": "ADDRESSES",
+      "from_": "R030",
+      "to_": "LI010"
+    },
+    {
+      "id_": "REL120",
+      "type_": "ADDRESSES",
+      "from_": "R031",
+      "to_": "LI010"
+    },
+    {
+      "id_": "REL121",
+      "type_": "DERIVES_FROM",
+      "from_": "R002",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL122",
+      "type_": "DERIVES_FROM",
+      "from_": "R003",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL123",
+      "type_": "DERIVES_FROM",
+      "from_": "R004",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL124",
+      "type_": "DERIVES_FROM",
+      "from_": "R005",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL125",
+      "type_": "DERIVES_FROM",
+      "from_": "R006",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL126",
+      "type_": "DERIVES_FROM",
+      "from_": "R007",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL127",
+      "type_": "DERIVES_FROM",
+      "from_": "R008",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL128",
+      "type_": "DERIVES_FROM",
+      "from_": "R009",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL129",
+      "type_": "DERIVES_FROM",
+      "from_": "R010",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL130",
+      "type_": "DERIVES_FROM",
+      "from_": "R010",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL131",
+      "type_": "DERIVES_FROM",
+      "from_": "R011",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL132",
+      "type_": "DERIVES_FROM",
+      "from_": "R017",
+      "to_": "CC003"
+    },
+    {
+      "id_": "REL133",
+      "type_": "DERIVES_FROM",
+      "from_": "R018",
+      "to_": "CC003"
+    },
+    {
+      "id_": "REL134",
+      "type_": "DERIVES_FROM",
+      "from_": "R019",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL135",
+      "type_": "DERIVES_FROM",
+      "from_": "R019",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL136",
+      "type_": "DERIVES_FROM",
+      "from_": "R020",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL137",
+      "type_": "DERIVES_FROM",
+      "from_": "R020",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL138",
+      "type_": "DERIVES_FROM",
+      "from_": "R021",
+      "to_": "CC001"
+    },
+    {
+      "id_": "REL139",
+      "type_": "DERIVES_FROM",
+      "from_": "R021",
+      "to_": "CC002"
+    },
+    {
+      "id_": "REL140",
+      "type_": "DERIVES_FROM",
+      "from_": "R022",
+      "to_": "CC004"
+    },
+    {
+      "id_": "REL141",
+      "type_": "DERIVES_FROM",
+      "from_": "R023",
+      "to_": "CC004"
+    },
+    {
+      "id_": "REL142",
+      "type_": "DERIVES_FROM",
+      "from_": "R012",
+      "to_": "REG002"
+    },
+    {
+      "id_": "REL143",
+      "type_": "DERIVES_FROM",
+      "from_": "R013",
+      "to_": "REG001"
+    },
+    {
+      "id_": "REL144",
+      "type_": "DERIVES_FROM",
+      "from_": "R029",
+      "to_": "ST001"
+    },
+    {
+      "id_": "REL145",
+      "type_": "APPLIED_TO",
+      "from_": "R001",
+      "to_": "MF018"
+    },
+    {
+      "id_": "REL146",
+      "type_": "APPLIED_TO",
+      "from_": "R002",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL147",
+      "type_": "APPLIED_TO",
+      "from_": "R002",
+      "to_": "MF013"
+    },
+    {
+      "id_": "REL148",
+      "type_": "APPLIED_TO",
+      "from_": "R002",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL149",
+      "type_": "APPLIED_TO",
+      "from_": "R003",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL150",
+      "type_": "APPLIED_TO",
+      "from_": "R003",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL151",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL152",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF022"
+    },
+    {
+      "id_": "REL153",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF023"
+    },
+    {
+      "id_": "REL154",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF024"
+    },
+    {
+      "id_": "REL155",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF025"
+    },
+    {
+      "id_": "REL156",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF029"
+    },
+    {
+      "id_": "REL157",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF030"
+    },
+    {
+      "id_": "REL158",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL159",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL160",
+      "type_": "APPLIED_TO",
+      "from_": "R004",
+      "to_": "MF033"
+    },
+    {
+      "id_": "REL161",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF003"
+    },
+    {
+      "id_": "REL162",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF004"
+    },
+    {
+      "id_": "REL163",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL164",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL165",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF007"
+    },
+    {
+      "id_": "REL166",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL167",
+      "type_": "APPLIED_TO",
+      "from_": "R005",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL168",
+      "type_": "APPLIED_TO",
+      "from_": "R006",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL169",
+      "type_": "APPLIED_TO",
+      "from_": "R006",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL170",
+      "type_": "APPLIED_TO",
+      "from_": "R008",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL171",
+      "type_": "APPLIED_TO",
+      "from_": "R008",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL172",
+      "type_": "APPLIED_TO",
+      "from_": "R009",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL173",
+      "type_": "APPLIED_TO",
+      "from_": "R009",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL174",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF003"
+    },
+    {
+      "id_": "REL175",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL176",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL177",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF007"
+    },
+    {
+      "id_": "REL178",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL179",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL180",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF029"
+    },
+    {
+      "id_": "REL181",
+      "type_": "APPLIED_TO",
+      "from_": "R010",
+      "to_": "MF030"
+    },
+    {
+      "id_": "REL182",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL183",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL184",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL185",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF029"
+    },
+    {
+      "id_": "REL186",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF030"
+    },
+    {
+      "id_": "REL187",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL188",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL189",
+      "type_": "APPLIED_TO",
+      "from_": "R011",
+      "to_": "MF033"
+    },
+    {
+      "id_": "REL190",
+      "type_": "APPLIED_TO",
+      "from_": "R012",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL191",
+      "type_": "APPLIED_TO",
+      "from_": "R012",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL192",
+      "type_": "APPLIED_TO",
+      "from_": "R012",
+      "to_": "MF007"
+    },
+    {
+      "id_": "REL193",
+      "type_": "APPLIED_TO",
+      "from_": "R012",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL194",
+      "type_": "APPLIED_TO",
+      "from_": "R012",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL195",
+      "type_": "APPLIED_TO",
+      "from_": "R013",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL196",
+      "type_": "APPLIED_TO",
+      "from_": "R013",
+      "to_": "MF007"
+    },
+    {
+      "id_": "REL197",
+      "type_": "APPLIED_TO",
+      "from_": "R013",
+      "to_": "MF008"
+    },
+    {
+      "id_": "REL198",
+      "type_": "APPLIED_TO",
+      "from_": "R013",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL199",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF003"
+    },
+    {
+      "id_": "REL200",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL201",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL202",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL203",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL204",
+      "type_": "APPLIED_TO",
+      "from_": "R014",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL205",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL206",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF022"
+    },
+    {
+      "id_": "REL207",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF023"
+    },
+    {
+      "id_": "REL208",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF024"
+    },
+    {
+      "id_": "REL209",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF025"
+    },
+    {
+      "id_": "REL210",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF026"
+    },
+    {
+      "id_": "REL211",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF027"
+    },
+    {
+      "id_": "REL212",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL213",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF032"
+    },
+    {
+      "id_": "REL214",
+      "type_": "APPLIED_TO",
+      "from_": "R015",
+      "to_": "MF033"
+    },
+    {
+      "id_": "REL215",
+      "type_": "APPLIED_TO",
+      "from_": "R016",
+      "to_": "MF006"
+    },
+    {
+      "id_": "REL216",
+      "type_": "APPLIED_TO",
+      "from_": "R016",
+      "to_": "MF027"
+    },
+    {
+      "id_": "REL217",
+      "type_": "APPLIED_TO",
+      "from_": "R016",
+      "to_": "MF029"
+    },
+    {
+      "id_": "REL218",
+      "type_": "APPLIED_TO",
+      "from_": "R016",
+      "to_": "MF030"
+    },
+    {
+      "id_": "REL219",
+      "type_": "APPLIED_TO",
+      "from_": "R016",
+      "to_": "MF031"
+    },
+    {
+      "id_": "REL220",
+      "type_": "APPLIED_TO",
+      "from_": "R017",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL221",
+      "type_": "APPLIED_TO",
+      "from_": "R017",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL222",
+      "type_": "APPLIED_TO",
+      "from_": "R017",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL223",
+      "type_": "APPLIED_TO",
+      "from_": "R017",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL224",
+      "type_": "APPLIED_TO",
+      "from_": "R017",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL225",
+      "type_": "APPLIED_TO",
+      "from_": "R018",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL226",
+      "type_": "APPLIED_TO",
+      "from_": "R018",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL227",
+      "type_": "APPLIED_TO",
+      "from_": "R018",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL228",
+      "type_": "APPLIED_TO",
+      "from_": "R018",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL229",
+      "type_": "APPLIED_TO",
+      "from_": "R018",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL230",
+      "type_": "APPLIED_TO",
+      "from_": "R019",
+      "to_": "MF005"
+    },
+    {
+      "id_": "REL231",
+      "type_": "APPLIED_TO",
+      "from_": "R019",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL232",
+      "type_": "APPLIED_TO",
+      "from_": "R019",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL233",
+      "type_": "APPLIED_TO",
+      "from_": "R019",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL234",
+      "type_": "APPLIED_TO",
+      "from_": "R020",
+      "to_": "MF008"
+    },
+    {
+      "id_": "REL235",
+      "type_": "APPLIED_TO",
+      "from_": "R020",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL236",
+      "type_": "APPLIED_TO",
+      "from_": "R020",
+      "to_": "MF020"
+    },
+    {
+      "id_": "REL237",
+      "type_": "APPLIED_TO",
+      "from_": "R020",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL238",
+      "type_": "APPLIED_TO",
+      "from_": "R021",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL239",
+      "type_": "APPLIED_TO",
+      "from_": "R021",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL240",
+      "type_": "APPLIED_TO",
+      "from_": "R022",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL241",
+      "type_": "APPLIED_TO",
+      "from_": "R022",
+      "to_": "MF036"
+    },
+    {
+      "id_": "REL242",
+      "type_": "APPLIED_TO",
+      "from_": "R022",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL243",
+      "type_": "APPLIED_TO",
+      "from_": "R022",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL244",
+      "type_": "APPLIED_TO",
+      "from_": "R023",
+      "to_": "MF036"
+    },
+    {
+      "id_": "REL245",
+      "type_": "APPLIED_TO",
+      "from_": "R023",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL246",
+      "type_": "APPLIED_TO",
+      "from_": "R023",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL247",
+      "type_": "APPLIED_TO",
+      "from_": "R024",
+      "to_": "MF021"
+    },
+    {
+      "id_": "REL248",
+      "type_": "APPLIED_TO",
+      "from_": "R024",
+      "to_": "MF035"
+    },
+    {
+      "id_": "REL249",
+      "type_": "APPLIED_TO",
+      "from_": "R024",
+      "to_": "MF036"
+    },
+    {
+      "id_": "REL250",
+      "type_": "APPLIED_TO",
+      "from_": "R024",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL251",
+      "type_": "APPLIED_TO",
+      "from_": "R024",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL252",
+      "type_": "APPLIED_TO",
+      "from_": "R025",
+      "to_": "MF028"
+    },
+    {
+      "id_": "REL253",
+      "type_": "APPLIED_TO",
+      "from_": "R025",
+      "to_": "MF034"
+    },
+    {
+      "id_": "REL254",
+      "type_": "APPLIED_TO",
+      "from_": "R025",
+      "to_": "MF037"
+    },
+    {
+      "id_": "REL255",
+      "type_": "APPLIED_TO",
+      "from_": "R025",
+      "to_": "MF038"
+    },
+    {
+      "id_": "REL256",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF002"
+    },
+    {
+      "id_": "REL257",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF009"
+    },
+    {
+      "id_": "REL258",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF011"
+    },
+    {
+      "id_": "REL259",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF013"
+    },
+    {
+      "id_": "REL260",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF014"
+    },
+    {
+      "id_": "REL261",
+      "type_": "APPLIED_TO",
+      "from_": "R026",
+      "to_": "MF019"
+    },
+    {
+      "id_": "REL262",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF002"
+    },
+    {
+      "id_": "REL263",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF011"
+    },
+    {
+      "id_": "REL264",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF015"
+    },
+    {
+      "id_": "REL265",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF039"
+    },
+    {
+      "id_": "REL266",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF040"
+    },
+    {
+      "id_": "REL267",
+      "type_": "APPLIED_TO",
+      "from_": "R027",
+      "to_": "MF041"
+    },
+    {
+      "id_": "REL268",
+      "type_": "APPLIED_TO",
+      "from_": "R028",
+      "to_": "MF039"
+    },
+    {
+      "id_": "REL269",
+      "type_": "APPLIED_TO",
+      "from_": "R028",
+      "to_": "MF040"
+    },
+    {
+      "id_": "REL270",
+      "type_": "APPLIED_TO",
+      "from_": "R028",
+      "to_": "MF041"
+    },
+    {
+      "id_": "REL271",
+      "type_": "APPLIED_TO",
+      "from_": "R029",
+      "to_": "MF016"
+    },
+    {
+      "id_": "REL272",
+      "type_": "APPLIED_TO",
+      "from_": "R030",
+      "to_": "MF010"
+    },
+    {
+      "id_": "REL273",
+      "type_": "APPLIED_TO",
+      "from_": "R030",
+      "to_": "MF017"
+    },
+    {
+      "id_": "REL274",
+      "type_": "APPLIED_TO",
+      "from_": "R031",
+      "to_": "MF010"
+    },
+    {
+      "id_": "REL275",
+      "type_": "APPLIED_TO",
+      "from_": "R031",
+      "to_": "MF017"
+    },
+    {
+      "id_": "REL276",
+      "type_": "LEADS_TO",
+      "from_": "R001",
+      "to_": "CON001"
+    },
+    {
+      "id_": "REL277",
+      "type_": "LEADS_TO",
+      "from_": "R002",
+      "to_": "CON011"
+    },
+    {
+      "id_": "REL278",
+      "type_": "LEADS_TO",
+      "from_": "R003",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL279",
+      "type_": "LEADS_TO",
+      "from_": "R004",
+      "to_": "CON003"
+    },
+    {
+      "id_": "REL280",
+      "type_": "LEADS_TO",
+      "from_": "R004",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL281",
+      "type_": "LEADS_TO",
+      "from_": "R005",
+      "to_": "CON002"
+    },
+    {
+      "id_": "REL282",
+      "type_": "LEADS_TO",
+      "from_": "R005",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL283",
+      "type_": "LEADS_TO",
+      "from_": "R006",
+      "to_": "CON003"
+    },
+    {
+      "id_": "REL284",
+      "type_": "LEADS_TO",
+      "from_": "R006",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL285",
+      "type_": "LEADS_TO",
+      "from_": "R008",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL286",
+      "type_": "LEADS_TO",
+      "from_": "R009",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL287",
+      "type_": "LEADS_TO",
+      "from_": "R010",
+      "to_": "CON002"
+    },
+    {
+      "id_": "REL288",
+      "type_": "LEADS_TO",
+      "from_": "R010",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL289",
+      "type_": "LEADS_TO",
+      "from_": "R011",
+      "to_": "CON002"
+    },
+    {
+      "id_": "REL290",
+      "type_": "LEADS_TO",
+      "from_": "R011",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL291",
+      "type_": "LEADS_TO",
+      "from_": "R014",
+      "to_": "CON002"
+    },
+    {
+      "id_": "REL292",
+      "type_": "LEADS_TO",
+      "from_": "R014",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL293",
+      "type_": "LEADS_TO",
+      "from_": "R015",
+      "to_": "CON003"
+    },
+    {
+      "id_": "REL294",
+      "type_": "LEADS_TO",
+      "from_": "R015",
+      "to_": "CON004"
+    },
+    {
+      "id_": "REL295",
+      "type_": "LEADS_TO",
+      "from_": "R015",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL296",
+      "type_": "LEADS_TO",
+      "from_": "R016",
+      "to_": "CON002"
+    },
+    {
+      "id_": "REL297",
+      "type_": "LEADS_TO",
+      "from_": "R016",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL298",
+      "type_": "LEADS_TO",
+      "from_": "R017",
+      "to_": "CON005"
+    },
+    {
+      "id_": "REL299",
+      "type_": "LEADS_TO",
+      "from_": "R017",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL300",
+      "type_": "LEADS_TO",
+      "from_": "R017",
+      "to_": "CON007"
+    },
+    {
+      "id_": "REL301",
+      "type_": "LEADS_TO",
+      "from_": "R018",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL302",
+      "type_": "LEADS_TO",
+      "from_": "R018",
+      "to_": "CON007"
+    },
+    {
+      "id_": "REL303",
+      "type_": "LEADS_TO",
+      "from_": "R018",
+      "to_": "CON009"
+    },
+    {
+      "id_": "REL304",
+      "type_": "LEADS_TO",
+      "from_": "R019",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL305",
+      "type_": "LEADS_TO",
+      "from_": "R019",
+      "to_": "CON010"
+    },
+    {
+      "id_": "REL306",
+      "type_": "LEADS_TO",
+      "from_": "R020",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL307",
+      "type_": "LEADS_TO",
+      "from_": "R020",
+      "to_": "CON010"
+    },
+    {
+      "id_": "REL308",
+      "type_": "LEADS_TO",
+      "from_": "R021",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL309",
+      "type_": "LEADS_TO",
+      "from_": "R021",
+      "to_": "CON010"
+    },
+    {
+      "id_": "REL310",
+      "type_": "LEADS_TO",
+      "from_": "R022",
+      "to_": "CON008"
+    },
+    {
+      "id_": "REL311",
+      "type_": "LEADS_TO",
+      "from_": "R022",
+      "to_": "CON009"
+    },
+    {
+      "id_": "REL312",
+      "type_": "LEADS_TO",
+      "from_": "R023",
+      "to_": "CON008"
+    },
+    {
+      "id_": "REL313",
+      "type_": "LEADS_TO",
+      "from_": "R023",
+      "to_": "CON009"
+    },
+    {
+      "id_": "REL314",
+      "type_": "LEADS_TO",
+      "from_": "R024",
+      "to_": "CON007"
+    },
+    {
+      "id_": "REL315",
+      "type_": "LEADS_TO",
+      "from_": "R024",
+      "to_": "CON008"
+    },
+    {
+      "id_": "REL316",
+      "type_": "LEADS_TO",
+      "from_": "R024",
+      "to_": "CON009"
+    },
+    {
+      "id_": "REL317",
+      "type_": "LEADS_TO",
+      "from_": "R024",
+      "to_": "CON010"
+    },
+    {
+      "id_": "REL318",
+      "type_": "LEADS_TO",
+      "from_": "R025",
+      "to_": "CON006"
+    },
+    {
+      "id_": "REL319",
+      "type_": "LEADS_TO",
+      "from_": "R025",
+      "to_": "CON010"
+    },
+    {
+      "id_": "REL320",
+      "type_": "LEADS_TO",
+      "from_": "R026",
+      "to_": "CON011"
+    },
+    {
+      "id_": "REL321",
+      "type_": "LEADS_TO",
+      "from_": "R026",
+      "to_": "CON012"
+    },
+    {
+      "id_": "REL322",
+      "type_": "LEADS_TO",
+      "from_": "R027",
+      "to_": "CON012"
+    },
+    {
+      "id_": "REL323",
+      "type_": "LEADS_TO",
+      "from_": "R028",
+      "to_": "CON013"
+    },
+    {
+      "id_": "REL324",
+      "type_": "LEADS_TO",
+      "from_": "R029",
+      "to_": "CON014"
+    },
+    {
+      "id_": "REL325",
+      "type_": "LEADS_TO",
+      "from_": "R029",
+      "to_": "CON015"
+    },
+    {
+      "id_": "REL326",
+      "type_": "LEADS_TO",
+      "from_": "R030",
+      "to_": "CON016"
+    },
+    {
+      "id_": "REL327",
+      "type_": "LEADS_TO",
+      "from_": "R031",
+      "to_": "CON017"
+    }
+  ]
+}

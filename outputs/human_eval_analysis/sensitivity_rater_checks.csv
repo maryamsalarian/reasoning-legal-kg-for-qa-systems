@@ -1,0 +1,37 @@
+scope,criterion,comparison,group,n,mean_diff,ci_low,ci_high,x_better,y_better,ties,permutation_p,ttest_p,holm_p,significant,ttest_holm_p,ttest_significant
+without range ≥ 2 questions,correctness,one_hop vs baseline,overall,11,-0.0909,-0.1515,-0.0303,1,4,6,0.62,0.7,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,one_hop vs baseline,general-audience,5,0.0,0.0,0.0,1,1,3,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,one_hop vs baseline,legal-expert,6,-0.1667,-0.1667,-0.1667,0,3,3,0.251,0.0756,1.0,False,0.68,False
+without range ≥ 2 questions,correctness,two_hop vs baseline,overall,11,-0.1818,-0.2727,-0.0909,2,5,4,0.497,0.38,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,two_hop vs baseline,general-audience,5,-0.1333,-0.1333,-0.1333,1,1,3,1.0,0.772,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,two_hop vs baseline,legal-expert,6,-0.2222,-0.2778,-0.1667,1,4,1,0.313,0.175,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,two_hop vs one_hop,overall,11,-0.0909,-0.1515,-0.0303,2,4,5,0.53,0.341,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,two_hop vs one_hop,general-audience,5,-0.1333,-0.1333,-0.1333,0,1,4,1.0,0.374,1.0,False,1.0,False
+without range ≥ 2 questions,correctness,two_hop vs one_hop,legal-expert,6,-0.0556,-0.1111,0.0,2,3,1,1.0,0.695,1.0,False,1.0,False
+without R2,correctness,one_hop vs baseline,overall,35,-0.1143,-0.3286,0.1286,7,14,14,0.485,0.427,1.0,False,1.0,False
+without R2,correctness,one_hop vs baseline,general-audience,14,-0.0357,-0.3929,0.3214,3,6,5,1.0,0.883,1.0,False,1.0,False
+without R2,correctness,one_hop vs baseline,legal-expert,21,-0.1667,-0.4286,0.0952,4,8,9,0.448,0.367,1.0,False,1.0,False
+without R2,correctness,two_hop vs baseline,overall,35,-0.1429,-0.3571,0.0857,8,13,14,0.373,0.324,1.0,False,1.0,False
+without R2,correctness,two_hop vs baseline,general-audience,14,-0.0357,-0.25,0.1786,2,3,9,1.0,0.836,1.0,False,1.0,False
+without R2,correctness,two_hop vs baseline,legal-expert,21,-0.2143,-0.5238,0.0952,6,10,5,0.388,0.323,1.0,False,1.0,False
+without R2,correctness,two_hop vs one_hop,overall,35,-0.0286,-0.1714,0.1286,7,10,18,0.879,0.763,1.0,False,1.0,False
+without R2,correctness,two_hop vs one_hop,general-audience,14,0.0,-0.2143,0.2143,3,3,8,1.0,1.0,1.0,False,1.0,False
+without R2,correctness,two_hop vs one_hop,legal-expert,21,-0.0476,-0.2381,0.1429,4,7,10,0.86,0.724,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,one_hop vs baseline,overall,10,0.0,-0.2333,0.2667,1,2,7,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,one_hop vs baseline,general-audience,2,0.0,0.0,0.0,0,0,2,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,one_hop vs baseline,legal-expert,8,0.0,-0.2917,0.3333,1,2,5,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs baseline,overall,10,-0.0333,-0.3333,0.2333,2,5,3,1.0,0.885,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs baseline,general-audience,2,0.0,0.0,0.0,0,0,2,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs baseline,legal-expert,8,-0.0417,-0.375,0.2917,2,5,1,1.0,0.888,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs one_hop,overall,10,-0.0333,-0.2667,0.3,1,4,5,1.0,0.847,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs one_hop,general-audience,2,0.0,0.0,0.0,0,0,2,1.0,1.0,1.0,False,1.0,False
+without range ≥ 2 questions,completeness,two_hop vs one_hop,legal-expert,8,-0.0417,-0.25,0.375,1,4,3,1.0,0.85,1.0,False,1.0,False
+without R1,completeness,one_hop vs baseline,overall,35,-0.3,-0.5571,-0.0429,5,16,14,0.107,0.0963,0.88,False,0.683,False
+without R1,completeness,one_hop vs baseline,general-audience,14,-0.3214,-0.7857,0.1429,2,7,5,0.437,0.385,1.0,False,1.0,False
+without R1,completeness,one_hop vs baseline,legal-expert,21,-0.2857,-0.5476,-0.0238,3,9,9,0.164,0.124,0.986,False,0.743,False
+without R1,completeness,two_hop vs baseline,overall,35,-0.3,-0.5571,-0.0429,9,16,10,0.0978,0.0853,0.88,False,0.683,False
+without R1,completeness,two_hop vs baseline,general-audience,14,-0.2143,-0.5714,0.1429,3,4,7,0.585,0.523,1.0,False,1.0,False
+without R1,completeness,two_hop vs baseline,legal-expert,21,-0.3571,-0.619,-0.0952,6,12,3,0.0988,0.0696,0.88,False,0.626,False
+without R1,completeness,two_hop vs one_hop,overall,35,0.0,-0.1714,0.1714,9,11,15,1.0,1.0,1.0,False,1.0,False
+without R1,completeness,two_hop vs one_hop,general-audience,14,0.1071,-0.0714,0.2857,4,2,8,0.656,0.487,1.0,False,1.0,False
+without R1,completeness,two_hop vs one_hop,legal-expert,21,-0.0714,-0.2619,0.1429,5,9,7,0.684,0.545,1.0,False,1.0,False

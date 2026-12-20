@@ -1,0 +1,155 @@
+
+2018 BCCA 122 Swiss Reinsurance Company v. Camarin Limited
+COURT OF APPEAL FOR BRITISH COLUMBIA
+Citation:
+Swiss Reinsurance Company v. Camarin Limited,
+2018 BCCA 122
+Date: 20180405
+Docket: CA44800
+Between:
+Swiss Reinsurance Company
+Respondent
+(Plaintiff/Defendant by Counterclaim)
+And
+Camarin Limited
+Respondent
+(Defendant/Plaintiff by Counterclaim)
+And
+Aon Reed Stenhouse Inc.,
+Aon Limited, Aon Global Risk Consultants Limited
+and Alexander Howden Limited
+Appellants
+(Third Parties)
+Correction: The second page and the summary were corrected on April 6, 2018
+Before:
+The Honourable Mr. Justice Lowry
+The Honourable Madam Justice Garson
+The Honourable Madam Justice Fenlon
+On appeal from: An order of the Supreme Court of British Columbia, dated September 7, 2017 (Swiss Reinsurance Company v. Camarin Limited, 2017 BCSC 1586, Vancouver Docket S023476).
+Counsel for the Appellants:
+R.S. Anderson, Q.C.
+C. George
+Counsel for the Respondent Camarin:
+S.B. Hankinson, Q.C.
+R. Promislow
+A. Wu
+Counsel for the Respondent Swiss Reinsurance:
+D. Bryant
+Place and Date of Hearing:
+Vancouver, British Columbia
+March 2, 2018
+Place and Date of Judgment:
+Vancouver, British Columbia
+April 5, 2018
+Written Reasons by:
+The Honourable Madam Justice Garson
+Concurred in by:
+The Honourable Mr. Justice Lowry
+The Honourable Madam Justice Fenlon
+Summary:
+The third parties in the underlying action appeal the order of a case management judge allowing the respondent to amend its third party notice. The appellants say the amendments add new causes of action long after the expiry of the applicable limitation periods. The appellants also submit that the amendments cause prejudice because a key witness has died. The appellants say the chambers judge erred in fact by finding that the matters raised by the proposed amendments have already been exhaustively canvassed in earlier proceedings. Held: Appeal dismissed. A highly deferential standard of review applies to the judge's discretionary order. The judge made no error in finding that the proposed amendments raise no new cause of action. The amendments merely particularize the consequences of the appellants' alleged negligence. Although the judge did not expressly consider the "just and convenient" test, he was clearly alive to the issue of prejudice and concluded that any prejudice to the appellants was insufficient to justify refusing leave to amend.
+Reasons for Judgment of the Honourable Madam Justice Garson:
+[1] Aon Reed Stenhouse Inc., Aon Limited, Aon Global Risk Consultants Limited, and Alexander Howden Limited (collectively "Aon"), the third parties in the underlying action, appeal from an order of the case management judge assigned to manage and hear the new trial of this long-running dispute. The order granted Camarin Limited ("Camarin") leave to amend its third party notice.
+[2] By way of brief background, this is a contested insurance claim and counterclaim commenced in 2002 and tried in 2008. The trial judge pronounced judgment in 2012 (2012 BCSC 1006). In 2015, this Court allowed the appeal of Swiss Reinsurance Company ("Swiss Re") and remitted the claims, counterclaims, and third party claims for a new trial (2015 BCCA 466).
+[3] Following this Court's order remitting the matter to the Supreme Court for a new trial, Camarin sought and obtained leave to amend its third party notice, originally filed on November 5, 2004.
+[4] In reasons indexed at 2017 BCSC 1586 and pronounced on September 7, 2017, the case management judge, Justice Kent, permitted the amendments sought, subject to certain revisions he had specified. He also granted leave to file a further amended statement of defence.
+[5] This Court granted leave to appeal Justice Kent's order on October 27, 2017.
+[6] On appeal, Aon says the chambers judge erred in granting the amendment because the amended pleading raises a new cause of action long after the expiry of the applicable limitation period and because a key witness has passed away, depriving Aon of important evidence in responding to the new pleading. Another ground of objection arises because the chambers judge permitted Camarin to file its amended pleading in a form different from the pleading attached as Schedule B to Camarin's notice of application. Aon says the chambers judge should have reviewed Camarin's proposed changes to the pleading in Schedule B before granting leave to make those changes.
+Background
+[7] In his reasons for judgment, Justice Kent concisely summarized the background that is relevant to the question of the amendment to the third party notice:
+[5] This action arises out of claims totaling in excess of $25 million on policies of reinsurance issued in the years 1993 and 1995 to 1998. The reinsurance was part of a complicated liability insurance program for McMillan Bloedel Ltd. ("MB"), now Weyerhaeuser Company Ltd., and all of its subsidiary or affiliated companies, and applied to "all operations anywhere in the world".
+[6] The "layers" of the relevant insurance coverage were as follows:
+· the "primary" and "umbrella/drop-down" layer of coverage was provided by American Home Assurance Company ("American Home"), part of the AIG insurance group;
+· 50% of the American Home layer was then reinsured by Camarin, a captive reinsurance company incorporated in Barbados and an indirect subsidiary of MB; and
+· the Camarin layer of reinsurance was itself wholly reinsured by Swiss Re.
+[7] MB had its head office in Vancouver. Not surprisingly, given the breadth and sophistication of its organization and operations, it employed an experienced risk manager who was involved in structuring and supervising MB's complicated insurance program.
+[8] Aon Reed Stenhouse Inc., generally referred to in the pleadings in this case as "Aon Vancouver", acted as MB's Vancouver-based insurance broker for the purposes of securing the various insurance policies required as part of MB's insurance program, including the policies referred to above. Aon Vancouver is part of a worldwide Aon group of companies providing, among other things, risk management and insurance consulting and brokering services. The three other Aon companies named as third parties in this lawsuit and generally referred to in the pleadings as "Aon London" are or were Aon affiliates located in London who assisted in the placement of Camarin's reinsurance policies with Swiss Re.
+[9] The precise legal nature of the relationship between Camarin and the Aon third parties is very much in issue in these proceedings.
+[10] In 1993 MB's U.S. subsidiary acquired an Oregon company, American Cemwood Corporation ("Cemwood"). Cemwood manufactured and sold in the North American market a certain type of concrete/fibre roofing tile. The tiles turned out to have major defects which gave rise to widespread warranty claims and ultimately numerous lawsuits throughout the United States including at least four class actions against Cemwood and MB.
+[11] The liability claims were eventually presented to American Home for coverage under the primary/umbrella layer of MB's insurance program. Coverage was initially denied by American Home and coverage litigation ensued. Ultimately however, the liability and coverage litigation was settled by way of a payment in the "Richison" class action by American Home in the sum of approximately US $70 million, portions of which were allocated to each of the five primary/umbrella liability policies referred to above.
+[12] American Home sought indemnity from Camarin pursuant to the reinsurance coverage extended by the latter. Camarin appears to have agreed that it is obligated to pay $24.9 million U.S. to American Home. It has apparently paid $13.9 million U.S. of that amount, however Camarin has since become insolvent and has not paid the remaining balance.
+[13] Camarin's reinsurance policy with Swiss Re for 1991 and 1992 included a "follow the settlements" clause. This is a clause which effectively obligates a reinsurer to abide by the decision of the underlying insurer (the "reinsured") to acknowledge liability, quantum and coverage for the underlying loss. Absent a "follow the settlements" clause or other favourable specific policy wording concerning settlements, in order for a reinsurer such as Swiss Re to be liable on its reinsurance policy, the reinsured insurance company (here, Camarin) must prove on a balance of probabilities that:
+1. the original insureds (here MB/Cemwood) would have been liable in the underlying tort litigation (here the Richison class action) and:
+2. an award would have been made of damages of a sort insured under both the primary/umbrella and the reinsurance policies issued for each applicable policy year.
+For practical purposes, this test, which has now been endorsed by the Court of Appeal in this case, essentially requires:
+· a "trial within a trial" of both the liability and quantum issues in the same manner as the original plaintiff in the underlying tort proceedings would have had to prove its case against the original insureds in the jurisdiction where the suit was brought (i.e., in this case, the class action against MB/Cemwood in the California court); and
+· proof that the underlying insurance policies provided coverage for all or some of the liability and damages that would have been imposed in the original tort proceedings.
+[14] The Swiss Re reinsurance policies issued to Camarin for the years 1993 and 1995 to 1998 did not contain any "follow the settlements" clause. Whether the Aon third parties have any liability to Camarin for the absence of a "follow the settlements" clause in the policies is very much in issue in these proceedings.
+[15] Camarin claimed coverage for its exposure to American Home under the reinsurance policies issued by Swiss Re for the years 1993 and 1995 to 1998. Swiss Re denied the claim. It then instituted the present proceedings seeking rescission of the policies on the basis of alleged material misrepresentation and non-disclosure of the Cemwood tile defect exposures and litigation. Swiss Re claims that, had it been provided with this information in a timely and appropriate manner, it would never have agreed to issue the reinsurance policies for the years in question.
+[16] For its part, Camarin seeks to enforce coverage under the Swiss Re reinsurance policies and seeks damages on that account. It also issued third-party proceedings against the Aon entities blaming the latter for any misrepresentations or non-disclosure that may have occurred and for failing to include a "follow the settlements" clause in the policies.
+[8] I would add to this outline of facts that Aon admits the omission of the follow the settlements clause ("Follow Clause") was an inadvertent clerical error. It sought rectification of the policies to include the Follow Clause in a summary trial before Justice Burnyeat. The claim was dismissed in reasons found at 2007 BCSC 1202. No appeal was taken. At para. 68, Burnyeat J. found that no discussions took place between Camarin and Aon about whether a Follow Clause was a requirement of the Swiss Re policies.
+[9] Justice Kent characterized the proposed amended third party notice as merely providing greater detail of the negligence claims advanced in the original third party notice. He noted that all matters contained in the amendments were exhaustively canvassed in evidence and argument at the first trial. At para. 47, he acknowledged that the original third party notice could have been more clearly particularized, but found that it had alleged:
+· a retainer between Camarin and the Aon entities ;
+· duties of care and skill on Aon's part and implied by law with respect to communication on Camarin's behalf to Swiss Re (among others); and
+· similar duties respecting the placement/implementation of appropriate reinsurance coverage for Camarin's own obligations as a reinsurer.
+[10] He held that:
+[48] These pleadings were more than sufficient to found a brokers' liability claim under Canadian common law, whether in one or more of contract, tort or equity.
+[49] The pith and substance of Camarin's complaint about Aon has been clear from the start. As Aon well knows, Camarin faults Aon for:
+· failing to communicate all material information to Swiss Re necessary to avoid the policy rescission at a later date; and
+· failing to include a "follow the settlements" clause in the reinsurance policies to permit a "flow-through" to Swiss Re of any reinsurance liability that Camarin might have to American Home.
+[11] He concluded by noting that the proposed amendments do not add any new claims. He explained at para. 49:
+The proposed amendments to the Third Party Notice do not add any claims of law which were not already contemplated by the original pleading. They simply provide better particulars which mostly reflect the realities arising from the first trial and the appeal of that decision.
+Appellant Aon's argument
+[12] Aon contends that the chambers judge erred in law and in principle by failing to consider whether the amendments to Camarin's original third party notice were just and convenient in the circumstances in accordance with the test set out in Teal Cedar Products (1977) Ltd. v. Dale Intermediaries Ltd. (1996), 19 B.C.L.R. (3d) 282 (C.A.). In particular, Aon submits that the chambers judge erred:
+(a) by permitting amendments to the original third party notice that add new causes of action long after the expiry of the applicable limitation period;
+(b) by permitting amendments that, because of the long and unexplained delay, cause irreparable prejudice to Aon; and
+(c) in concluding that the subject matter of the amendments had been canvassed in the previous trial.
+[13] Aon submits that the chambers judge erroneously viewed "negligence" as the cause of action in the original third party notice. Aon points out that "negligence" is not a cause of action, but rather a label for a type of cause of action. Aon says the chambers judge effectively found that, because Camarin's original third party notice pleaded a claim in negligence, it was sufficient to ground the addition of any new causes of action in negligence. Aon argues that, at most, the original third party notice claimed Aon breached the standard of care in two ways: (a) by participating in the alleged misrepresentation to Swiss Re and (b) by failing to ensure a Follow Clause was included in the policies with Swiss Re. Aon says the claim that it failed to warn Camarin of the absence of the Follow Clause is a new alleged breach of the standard of care based on new material facts, thus amounting to a new cause of action.
+[14] Aon also says the chambers judge made a palpable and overriding error of fact when he found that all allegations in the amended pleading were "exhaustively canvassed" at the first trial (see RFJ at paras. 43, 45).
+[15] Aon claims it will suffer irreparable prejudice if the amendments are allowed because Camarin's delay in seeking to amend its pleading has affected Aon's ability to respond to the claims in the amendments. Mr. Russ Fountain, the risk manager at Weyerhaeuser Limited, has died. Memories of all witnesses have faded over the past 25 years.
+[16] Aon also contends that the chambers judge erred in law and in principle by allowing Camarin to file the amended pleading in a form different from that for which leave had been sought. Aon says the chambers judge should have reviewed the form of the pleading that Camarin ultimately filed rather than allowing changes to the draft pleading in the notice of application without seeing those changes first.
+Respondent Camarin's argument
+[17] Camarin submits that the standard of review applicable to the chambers judge's discretionary order is highly deferential.
+[18] Camarin says the case management judge reasonably exercised his discretion to permit amendments to Camarin's third party notice. Camarin asserts that the amendments raise no new cause of action, but rather merely clarify and particularize the claims in the original pleading. Relying on Letvad v. Fenwick, 2000 BCCA 630, Camarin says amendments that broaden the basis for a claim in negligence do not raise a new cause of action in negligence. Camarin submits that it is only where an amendment raises a "fundamentally different claim" that it can be said to raise a new cause of action: 1100997 Ontario Limited v. North Elgin Centre Inc., 2016 ONCA 848 at para. 23 [North Elgin].
+[19] Camarin says the chambers judge properly rejected Aon's argument that the failure to warn allegation amounted to a new cause of action. In Camarin's submission, the material facts alleged in its original third party notice were sufficient to raise a failure to warn claim. Camarin says its reliance on Aon to advise about the Follow Clause was implicit in Camarin's allegation that it retained Aon to provide expert broker services. Camarin says this is particularly so because Aon admitted that the Follow Clause was supposed to be included in the policies.
+[20] Even if the amendments contain new causes of action, Camarin says its proposed new pleading will not prejudice Aon. Camarin notes that the Limitation Act, S.B.C. 2012, c. 13, s. 22(5), expressly authorizes a judge to allow amendments that plead new causes of action after the expiration of a limitation period. The overriding test for amendment is the highly discretionary "just and convenient" test. In the circumstances of this litigation, and on the basis of the evidence before the case management judge, Camarin says it was just and convenient to allow the amendments.
+Discussion
+[21] In my view this appeal turns on two issues. The first is whether the proposed amendments raise a new cause of action. The second is whether it is just and convenient to permit the amendments. The determination of the first issue is a component of the ultimate question of whether it is just and convenient to allow Camarin to make the proposed amendments.
+[22] Rule 6-1 of the Supreme Court Civil Rules allows parties to amend pleadings with the leave of the court. In Century Services Inc. v. LeRoy, 2015 BCCA 120 at para. 10, this Court described the proper approach to applications to amend pleadings:
+The general approach to amendments is generous and non-technical, thereby to permit amendments as are necessary to determine the real question between the parties, considering always the interests of justice.
+[23] In Preferred Steel Construction Inc. v. M3 Steel (Kamloops) Ltd., 2015 BCCA 16 at para. 47, the Court emphasized the need for flexibility in dealing with applications to amend pleadings:
+litigation has an evolutionary quality, and there must be some flexibility in ensuring that pleadings adapt to changing circumstances.
+[24] A judge's decision to grant leave to amend pleadings is discretionary and attracts appellate deference. Nonetheless, a judge must exercise that discretion judicially and in accordance with the legal principles governing applications to amend. Appellate interference is warranted if there is an error in principle, a palpable and overriding error as to facts, or a demonstrated injustice: Preferred Steel at para. 33.
+[25] The standard of review is even more deferential where, as here, the order is made by a case management judge. In dismissing an application for leave to appeal in Robak Industries Ltd. v. Gardner, 2006 BCCA 395 (Chambers), Justice Donald explained the stringent standard of review applicable to the orders of a case management judge:
+[11] It is well settled that with appeals against discretionary interlocutory orders, the burden on an applicant is to show an error in principle or a clearly wrong result or a serious injustice: Yang v. Yang, 2000 BCCA 486.
+[12] The test is even more stringent when the order in question was made by a case management judge.
+[13] This Court's policy of non-intervention derives from the obvious reason that the orderly pre-trial processes in complex cases should be interrupted by this Court as seldom as possible given the power of the case management judge to adjust to evolving circumstances and even to re-visit directions when necessary.
+[Emphasis added.]
+[26] Although the standard of review applicable to a judge's decision to permit an amendment is generally deferential, the question of whether an amendment raises a new cause of action is a question of law: Wells Cartage Ltd. v. Goodyear Aerospace Corp. (1987), 40 D.L.R. (4th) 169 at para. 19 (B.C.C.A.), and is thus reviewable on a less deferential standard.
+[27] Aon contends that the chambers judge's decision to permit the amendment rested on his erroneous conclusion that the proposed amended pleading did not raise a new cause of action. Aon relies on the definition of "cause of action" found in Danyluk v. Ainsworth Technologies Inc., 2001 SCC 44 at para. 54:
+A cause of action has traditionally been defined as comprising every fact which it would be necessary for the plaintiff to prove, if disputed, in order to support his or her right to the judgment of the court: Poucher v. Wilkins (1915), 33 O.L.R. 125 (C.A.).
+[28] Camarin relies on Letang v. Cooper, [1965] 1 Q.B. 232 at 242-43, in which Lord Diplock defined a "cause of action" as "a factual situation the existence of which entitles one person to obtain from the court a remedy against another person." I see little difference between these two descriptions of a "cause of action".
+[29] In Wells Cartage, this Court found that the chambers judge erred in principle in finding that the plaintiff's proposed amendment raised a new cause of action. The plaintiff's original pleading alleged negligent manufacture and breach of an implied warranty of fitness. After pleadings were exchanged, the defendants produced an expert report asserting that the plaintiff had used the product in question incorrectly. The plaintiff subsequently applied to amend its pleadings to allege that the defendants failed to warn the plaintiff of the limitations on the product's use described in the expert's report.
+[30] This Court concluded that "the proposed amendments raise nothing which can realistically be called a new cause of action": para. 19. The Court acknowledged that, as against one of the defendants, the amendments may "take the cause of action from being one entirely in contract to being one also in tort": para. 23. However, the amendment did "not change the substance of the issues": para. 23. In coming to this conclusion, the Court noted that the proposed amendment was a "natural, almost inevitable response" to the expert's assertion that the plaintiff had pushed the product beyond its limits: para. 22.
+[31] In North Elgin at paras. 20-21, the Court suggested that a new cause of action does not arise if a party merely pleads a new or alternative remedy based on the same facts already pleaded.
+[32] At the hearing of the appeal, Aon argued that certain paragraphs of the amended pleading raised a new cause of action that was absent from the original third party notice. I therefore return to the original third party notice. The relevant facts pleaded in the original third party notice include the following:
+· Aon was retained to provide various services, including the negotiation of coverage terms requiring Swiss Re to follow the settlements and the provision of accurate explanations of the terms of Camarin's reinsurance coverage (paras. 15(d), (g));
+· Aon held itself out as possessing particular skill in insurance matters (para. 14) and owed contractual and legal duties of care to Camarin to exercise all reasonable care and skill in carrying out its insurance brokerage services (para. 16); and
+· Aon breached its duties to Camarin by failing to obtain coverage that included a Follow Clause (para. 25(a)).
+[33] Turning to the proposed amendments, Aon specified the following portions of the proposed amended pleading which it said raised a new cause of action and created prejudice for Aon:
+· Aon was retained to advise Camarin as to which forms of coverage and coverage terms were required to effect the structure of Camarin's insurance and reinsurance program, including advising as to the necessity of a Follow Clause (para. 16(e));
+· Aon was obliged to "warn" Camarin about the availability or unavailability of such coverage and terms, including the availability of a Follow Clause (para. 16(f));
+· Aon was obliged to inform Camarin if Aon failed to obtain a Follow Clause and to advise as to the implications of this gap in insurance and the alternatives available to Camarin to protect itself (para. 16(g));
+· Aon should have drawn Camarin's attention to the absence of a Follow Clause, the significance of its absence, and the alternatives available to Camarin (paras. 25-26);
+· If Aon had advised Camarin of the absence of the Follow Clause, Camarin would not have participated in the intended insurance structure (para. 28); and
+· By failing to obtain a Follow Clause and to advise Camarin of its absence, Aon breached the requisite standard of care and knew or ought to have known that this breach would deny Camarin the opportunity to protect itself against risk (para. 30).
+[34] In my view these two pleadings assert the same cause of action. The proposed amendment pleads with more particularity the consequences of the negligent conduct, but I cannot identify any claim in the proposed amended pleading that could be viewed as beyond the scope of the claims in the original pleading. The original third party notice alleged that Aon owed a duty to provide "accurate explanations of the terms" of Camarin's coverage. The amended third party notice alleges that Aon owed a "duty to advise" or "duty to warn". Both pleadings are based on the same facts. In these circumstances, the amendments to the third party notice do not constitute a different cause of action. I cannot identify any error in principle in Justice Kent's conclusion that the amended pleading advances no new cause of action.
+[35] Aon also contends that the chambers judge failed to address the question of whether permitting the amendment was just and convenient.
+[36] In Teal Cedar at para. 45, this Court discussed the exercise of discretion under s. 4(4) of the former Limitation Act, R.S.B.C. 1996, c. 266 (now s. 22(5) of the current Limitation Act), and the predecessor to R. 6-1 of the Supreme Court Civil Rules:
+On principle, therefore, it appears to me that the discretion to permit amendments afforded by both Rule 24(1) [now R. 6-1] and s. 4(4) of the Act was intended to be completely unfettered and subject only to the general rule that all such discretion is to be exercised judicially, in accordance with the evidence adduced and such guidelines as may appear from the authorities.
+[37] At para. 67 of Teal Cedar, the Court set out the following relevant factors in determining whether to allow an amendment that incorporates a new cause of action:
+- The extent of the delay;
+- Reasons for delay;
+- Any explanation put forward for the delay, which need not necessarily exculpate the party seeking the amendment from all fault;
+- The degree of prejudice caused by the delay; and
+- The extent of the connection, if any, between the existing claims and the proposed new cause of action.
+[38] Justice Kent did not expressly address the "just and convenient" test. Rather, he held that, as no new cause of action was pleaded, the amendment should be permitted. Aon contends that it is prejudiced by the amendment because of the delay of approximately 13 years between the original pleading and the application to amend. It points to the death of Weyerhaeuser's risk manager as the main cause of prejudice. However, Aon did not direct us to specific areas of Mr. Fountain's evidence that were not canvassed at the first trial or rectification summary trial. Although the chambers judge did not expressly address the Teal Cedar factors, he was clearly alive to the assertion of prejudice but unpersuaded that Aon would suffer prejudice.
+[39] I find it unnecessary to consider the disputed question of whether the chambers judge erred in relying on the closing submissions from the first trial in his consideration of Camarin's application.
+[40] The chambers judge's order also grants Camarin liberty to make further amendments to harmonize the syntax in references to previously filed pleadings. No objection to that part of the order is taken, though Aon did object to Camarin taking liberties by further expanding the pleading. The order under appeal references the pleading attached as Schedule B to the notice of application to amend. No other pleading is before us.
+Disposition
+[41] I would dismiss the appeal.
+"The Honourable Madam Justice Garson"
+I AGREE:
+"The Honourable Mr. Justice Lowry"
+I AGREE:
+"The Honourable Madam Justice Fenlon"

@@ -1,0 +1,13 @@
+question_set,comparison,group,n,mean_diff,ci_low,ci_high
+all questions (220),one_hop vs baseline,overall,220,0.0194,0.0049,0.0336
+all questions (220),two_hop vs baseline,overall,220,0.0245,0.0109,0.0376
+all questions (220),two_hop vs one_hop,overall,220,0.0051,-0.0031,0.0138
+rated questions (35),one_hop vs baseline,overall,35,0.0019,-0.0272,0.0294
+rated questions (35),two_hop vs baseline,overall,35,0.0059,-0.0206,0.0315
+rated questions (35),two_hop vs one_hop,overall,35,0.004,-0.0107,0.018
+"credible PGT, main rule (11)",one_hop vs baseline,overall,11,-0.0395,-0.0694,-0.022
+"credible PGT, main rule (11)",two_hop vs baseline,overall,11,-0.0288,-0.0603,-0.0106
+"credible PGT, main rule (11)",two_hop vs one_hop,overall,11,0.0107,0.0092,0.0122
+"credible PGT, lenient rule (20)",one_hop vs baseline,overall,20,-0.0074,-0.0398,0.0229
+"credible PGT, lenient rule (20)",two_hop vs baseline,overall,20,0.0053,-0.0308,0.0387
+"credible PGT, lenient rule (20)",two_hop vs one_hop,overall,20,0.0127,0.0035,0.0244

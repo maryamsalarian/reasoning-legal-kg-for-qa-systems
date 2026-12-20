@@ -1,0 +1,108 @@
+{
+  "rules": {
+    "credible_question": "median correctness >= 4 and median completeness >= 4",
+    "credible_share": 0.8,
+    "non_inferiority_margin": 0.5,
+    "alpha_minimum": 0.667
+  },
+  "share_credible": {
+    "credible": 11,
+    "questions": 35,
+    "share": 0.3143,
+    "ci_low": 0.1855,
+    "ci_high": 0.4798,
+    "by_difficulty": {
+      "general-audience": "9/14",
+      "legal-expert": "2/21"
+    }
+  },
+  "share_credible_lenient": {
+    "credible": 20,
+    "questions": 35,
+    "share": 0.5714,
+    "ci_low": 0.4086,
+    "ci_high": 0.7202,
+    "by_difficulty": {
+      "general-audience": "12/14",
+      "legal-expert": "8/21"
+    }
+  },
+  "splits_across_cutoff": {
+    "correctness": "24/35",
+    "completeness": "14/35"
+  },
+  "non_inferiority": [
+    {
+      "criterion": "correctness",
+      "comparison": "pgt vs baseline",
+      "n": 35,
+      "mean_diff": -0.419,
+      "ci_low": -0.6571,
+      "ci_high": -0.181,
+      "non_inferior": false
+    },
+    {
+      "criterion": "correctness",
+      "comparison": "pgt vs one_hop",
+      "n": 35,
+      "mean_diff": -0.3429,
+      "ci_low": -0.5714,
+      "ci_high": -0.1238,
+      "non_inferior": false
+    },
+    {
+      "criterion": "correctness",
+      "comparison": "pgt vs two_hop",
+      "n": 35,
+      "mean_diff": -0.3048,
+      "ci_low": -0.5048,
+      "ci_high": -0.1143,
+      "non_inferior": false
+    },
+    {
+      "criterion": "completeness",
+      "comparison": "pgt vs baseline",
+      "n": 35,
+      "mean_diff": -1.0857,
+      "ci_low": -1.4857,
+      "ci_high": -0.6857,
+      "non_inferior": false
+    },
+    {
+      "criterion": "completeness",
+      "comparison": "pgt vs one_hop",
+      "n": 35,
+      "mean_diff": -0.8286,
+      "ci_low": -1.2,
+      "ci_high": -0.4571,
+      "non_inferior": false
+    },
+    {
+      "criterion": "completeness",
+      "comparison": "pgt vs two_hop",
+      "n": 35,
+      "mean_diff": -0.8571,
+      "ci_low": -1.2381,
+      "ci_high": -0.4762,
+      "non_inferior": false
+    }
+  ],
+  "alpha_pgt": {
+    "correctness": {
+      "alpha": -0.0215,
+      "ci_low": -0.1676,
+      "ci_high": 0.1194
+    },
+    "completeness": {
+      "alpha": 0.4749,
+      "ci_low": 0.2513,
+      "ci_high": 0.6379
+    }
+  },
+  "conditions_met": {
+    "1_credible_share": false,
+    "2_non_inferior": false,
+    "3_rater_agreement": false
+  },
+  "outcome": "no verdict possible (rater agreement too low)"
+}

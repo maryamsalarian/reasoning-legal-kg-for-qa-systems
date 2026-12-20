@@ -1,0 +1,1736 @@
+{
+  "vertices_": [
+    {
+      "id_": "C1",
+      "type_": "Case",
+      "label_": "Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198."
+    },
+    {
+      "id_": "CC1",
+      "type_": "CitedCase",
+      "label_": "Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control."
+    },
+    {
+      "id_": "CC2",
+      "type_": "CitedCase",
+      "label_": "B.P.P.C. v. G.M.M., 2004 BCSC 540, para. 30: unlawful threats as a basis for duress."
+    },
+    {
+      "id_": "CC3",
+      "type_": "CitedCase",
+      "label_": "R.P. v. British Columbia (Director of Child, Family and Community Services), 2015 BCSC 2302, para. 15: unlawful or illegal threats in establishing duress."
+    },
+    {
+      "id_": "CC4",
+      "type_": "CitedCase",
+      "label_": "Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress."
+    },
+    {
+      "id_": "CC5",
+      "type_": "CitedCase",
+      "label_": "Stein v. Schommer, 2006 BCSC 1551, para. 15: burden of proving duress."
+    },
+    {
+      "id_": "S1",
+      "type_": "Statute",
+      "label_": "Societies Act, British Columbia: registration of petitioner as a society. (para. 2)"
+    },
+    {
+      "id_": "S2",
+      "type_": "Statute",
+      "label_": "Income Tax Act, Canada: referenced through Doukhobor concerning potential tax consequences of returning charitable donations. (para. 19)"
+    },
+    {
+      "id_": "MF1",
+      "type_": "MaterialFact",
+      "label_": "The petitioner is a registered charity and registered society under the Societies Act. (para. 2)"
+    },
+    {
+      "id_": "MF2",
+      "type_": "MaterialFact",
+      "label_": "On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)"
+    },
+    {
+      "id_": "MF3",
+      "type_": "MaterialFact",
+      "label_": "The property transfer was registered on May 24, 2018. (para. 2)"
+    },
+    {
+      "id_": "MF4",
+      "type_": "MaterialFact",
+      "label_": "The petitioner has paid all property expenses since transfer. (para. 2)"
+    },
+    {
+      "id_": "MF5",
+      "type_": "MaterialFact",
+      "label_": "A charitable donation receipt for $1,625,000 was issued on February 12, 2019. (para. 3)"
+    },
+    {
+      "id_": "MF6",
+      "type_": "MaterialFact",
+      "label_": "The donor retained a lifetime right to reside in the property. (para. 4)"
+    },
+    {
+      "id_": "MF7",
+      "type_": "MaterialFact",
+      "label_": "The donor requested return of the property in spring 2021. (para. 5)"
+    },
+    {
+      "id_": "MF8",
+      "type_": "MaterialFact",
+      "label_": "The petitioner sought declarations concerning its legal ability to return the property. (para. 5)"
+    },
+    {
+      "id_": "MF9",
+      "type_": "MaterialFact",
+      "label_": "The Province participated pursuant to its parens patriae responsibility for charitable activities. (para. 6)"
+    },
+    {
+      "id_": "MF10",
+      "type_": "MaterialFact",
+      "label_": "The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)"
+    },
+    {
+      "id_": "MF11",
+      "type_": "MaterialFact",
+      "label_": "The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)"
+    },
+    {
+      "id_": "MF12",
+      "type_": "MaterialFact",
+      "label_": "The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)"
+    },
+    {
+      "id_": "MF13",
+      "type_": "MaterialFact",
+      "label_": "The donor alleged emotional vulnerability following the loss of her grandson; this was affidavit evidence, not a finding of incapacity. (paras. 9–11)"
+    },
+    {
+      "id_": "MF14",
+      "type_": "MaterialFact",
+      "label_": "The donor stated she was 86 at transfer. (para. 11)"
+    },
+    {
+      "id_": "MF15",
+      "type_": "MaterialFact",
+      "label_": "The donor characterized the meeting at her daughter's home as coercive; the court rejected this characterization. (paras. 9, 18)"
+    },
+    {
+      "id_": "MF16",
+      "type_": "MaterialFact",
+      "label_": "The donor alleged she did not understand the documents; the court found her lawyer fully explained them. (paras. 9, 11, 18)"
+    },
+    {
+      "id_": "MF17",
+      "type_": "MaterialFact",
+      "label_": "The donor acknowledged longstanding temple attendance and spiritual motivation to donate. (para. 11)"
+    },
+    {
+      "id_": "MF18",
+      "type_": "MaterialFact",
+      "label_": "Gurnam Sandhu died in August 2023 and provided no responding affidavit. (para. 12)"
+    },
+    {
+      "id_": "MF19",
+      "type_": "MaterialFact",
+      "label_": "Gurvinder Sandhu stated the donation was her mother's independent decision. (para. 12)"
+    },
+    {
+      "id_": "MF20",
+      "type_": "MaterialFact",
+      "label_": "Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)"
+    },
+    {
+      "id_": "MF21",
+      "type_": "MaterialFact",
+      "label_": "Gurvinder and Gurnam provided transportation but remained outside the private legal consultation. (para. 12)"
+    },
+    {
+      "id_": "MF22",
+      "type_": "MaterialFact",
+      "label_": "Mehar Singh Sandhu was a director of the petitioner and met the donor to discuss the gift. (para. 13)"
+    },
+    {
+      "id_": "MF23",
+      "type_": "MaterialFact",
+      "label_": "Mehar stated the donor initiated discussions and confirmed her intention to proceed. (paras. 13–14)"
+    },
+    {
+      "id_": "MF24",
+      "type_": "MaterialFact",
+      "label_": "Mehar stated he encouraged careful consideration and independent legal advice. (paras. 13–14)"
+    },
+    {
+      "id_": "MF25",
+      "type_": "MaterialFact",
+      "label_": "Mehar was absent from execution and legal consultations. (para. 13)"
+    },
+    {
+      "id_": "MF26",
+      "type_": "MaterialFact",
+      "label_": "Mehar stated the donor never raised concerns about pressure from her son-in-law. (para. 14)"
+    },
+    {
+      "id_": "MF27",
+      "type_": "MaterialFact",
+      "label_": "A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)"
+    },
+    {
+      "id_": "MF28",
+      "type_": "MaterialFact",
+      "label_": "Murtaza certified that he reviewed the deed and Form A transfer and explained their legal consequences. (para. 15)"
+    },
+    {
+      "id_": "MF29",
+      "type_": "MaterialFact",
+      "label_": "The certificate recorded no apparent duress, fear, undue stress, misunderstanding, undue influence or improper inducement. (para. 15)"
+    },
+    {
+      "id_": "MF30",
+      "type_": "MaterialFact",
+      "label_": "The donor signed the certificate acknowledging comprehensive review. (para. 15)"
+    },
+    {
+      "id_": "MF31",
+      "type_": "MaterialFact",
+      "label_": "The court identified contradictions in the evidence. (para. 16)"
+    },
+    {
+      "id_": "MF32",
+      "type_": "MaterialFact",
+      "label_": "The court preferred Mehar and Gurvinder's evidence. (para. 17)"
+    },
+    {
+      "id_": "MF33",
+      "type_": "MaterialFact",
+      "label_": "The court found Gurnam had no affiliation with the petitioner, attended a different temple and had no apparent motive to pressure the donor. (para. 17)"
+    },
+    {
+      "id_": "MF34",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor, her husband and daughter had longstanding temple associations providing motivation to donate. (para. 17)"
+    },
+    {
+      "id_": "MF35",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor independently initiated discussions. (para. 18(a))"
+    },
+    {
+      "id_": "MF36",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor arranged the meeting and it was not coercively arranged. (para. 18(b))"
+    },
+    {
+      "id_": "MF37",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor was encouraged to take time and obtain independent legal advice. (para. 18(c))"
+    },
+    {
+      "id_": "MF38",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor obtained independent legal advice before execution. (para. 18(d))"
+    },
+    {
+      "id_": "MF39",
+      "type_": "MaterialFact",
+      "label_": "The court found Murtaza fully explained the documents. (para. 18(e))"
+    },
+    {
+      "id_": "MF40",
+      "type_": "MaterialFact",
+      "label_": "The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))"
+    },
+    {
+      "id_": "MF41",
+      "type_": "MaterialFact",
+      "label_": "The donor acknowledged her burden of proving duress. (para. 21)"
+    },
+    {
+      "id_": "MF42",
+      "type_": "MaterialFact",
+      "label_": "The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)"
+    },
+    {
+      "id_": "MF43",
+      "type_": "MaterialFact",
+      "label_": "The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)"
+    },
+    {
+      "id_": "MF44",
+      "type_": "MaterialFact",
+      "label_": "The donor identified no authority establishing third-party duress in the circumstances. (para. 26)"
+    },
+    {
+      "id_": "MF45",
+      "type_": "MaterialFact",
+      "label_": "Neither the petitioner nor the Province sought costs. (para. 28)"
+    },
+    {
+      "id_": "LI1",
+      "type_": "LegalIssue",
+      "label_": "Whether the charitable gift and transfer were legally valid. (para. 8)"
+    },
+    {
+      "id_": "LI2",
+      "type_": "LegalIssue",
+      "label_": "Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)"
+    },
+    {
+      "id_": "LI3",
+      "type_": "LegalIssue",
+      "label_": "Whether alleged pressure invalidated the gift through duress. (paras. 21–25)"
+    },
+    {
+      "id_": "LI4",
+      "type_": "LegalIssue",
+      "label_": "Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)"
+    },
+    {
+      "id_": "LI5",
+      "type_": "LegalIssue",
+      "label_": "Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)"
+    },
+    {
+      "id_": "LI6",
+      "type_": "LegalIssue",
+      "label_": "Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)"
+    },
+    {
+      "id_": "LI7",
+      "type_": "LegalIssue",
+      "label_": "Whether third-party conduct can constitute duress invalidating a gift. (para. 26)"
+    },
+    {
+      "id_": "LI8",
+      "type_": "LegalIssue",
+      "label_": "Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)"
+    },
+    {
+      "id_": "LI9",
+      "type_": "LegalIssue",
+      "label_": "Whether costs should be ordered when neither petitioner nor Province seeks them. (para. 28)"
+    },
+    {
+      "id_": "LI10",
+      "type_": "LegalIssue",
+      "label_": "Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)"
+    },
+    {
+      "id_": "R1",
+      "type_": "Rule",
+      "label_": "A completed gift is generally irrevocable and non-refundable. (paras. 19–20)"
+    },
+    {
+      "id_": "R2",
+      "type_": "Rule",
+      "label_": "A donor cannot alter completed gift terms or dictate use unless authority was reserved when the gift was made. (para. 19)"
+    },
+    {
+      "id_": "R3",
+      "type_": "Rule",
+      "label_": "Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)"
+    },
+    {
+      "id_": "R4",
+      "type_": "Rule",
+      "label_": "Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)"
+    },
+    {
+      "id_": "R5",
+      "type_": "Rule",
+      "label_": "Irrevocability protects charitable administration, beneficiaries and tax compliance. (para. 19)"
+    },
+    {
+      "id_": "R6",
+      "type_": "Rule",
+      "label_": "Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)"
+    },
+    {
+      "id_": "R7",
+      "type_": "Rule",
+      "label_": "Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)"
+    },
+    {
+      "id_": "R8",
+      "type_": "Rule",
+      "label_": "Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)"
+    },
+    {
+      "id_": "R9",
+      "type_": "Rule",
+      "label_": "Protest is a relevant factor in determining compulsion. (para. 23)"
+    },
+    {
+      "id_": "R10",
+      "type_": "Rule",
+      "label_": "Availability of an alternative course or adequate legal remedy is relevant to compulsion. (para. 23)"
+    },
+    {
+      "id_": "R11",
+      "type_": "Rule",
+      "label_": "Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)"
+    },
+    {
+      "id_": "R12",
+      "type_": "Rule",
+      "label_": "Prompt attempts to avoid a transaction after duress ceases are relevant to compulsion. (para. 23)"
+    },
+    {
+      "id_": "R13",
+      "type_": "Rule",
+      "label_": "The party asserting duress bears the burden of proving it. (paras. 21, 24)"
+    },
+    {
+      "id_": "R14",
+      "type_": "Rule",
+      "label_": "A voluntary transaction undertaken with knowledge of its consequences is not invalidated by duress absent sufficient coercion. (para. 25)"
+    },
+    {
+      "id_": "R15",
+      "type_": "Rule",
+      "label_": "Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)"
+    },
+    {
+      "id_": "CO1",
+      "type_": "Conclusion",
+      "label_": "The charitable gift and transfer are legally valid. (para. 27)"
+    },
+    {
+      "id_": "CO2",
+      "type_": "Conclusion",
+      "label_": "The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)"
+    },
+    {
+      "id_": "CO3",
+      "type_": "Conclusion",
+      "label_": "The donor failed to establish duress invalidating the deed or transfer. (para. 25)"
+    },
+    {
+      "id_": "CO4",
+      "type_": "Conclusion",
+      "label_": "No unlawful threat, illegitimate pressure, physical compulsion or coercion was established. (para. 25)"
+    },
+    {
+      "id_": "CO5",
+      "type_": "Conclusion",
+      "label_": "The donor obtained independent legal advice, understood the consequences and executed voluntarily. (para. 25)"
+    },
+    {
+      "id_": "CO6",
+      "type_": "Conclusion",
+      "label_": "The donor did not discharge the burden of proving duress. (para. 25)"
+    },
+    {
+      "id_": "CO7",
+      "type_": "Conclusion",
+      "label_": "The court doubted third-party duress and noted absence of authority but did not definitively resolve the question. (para. 26)"
+    },
+    {
+      "id_": "CO8",
+      "type_": "Conclusion",
+      "label_": "Subsequent regret is insufficient to invalidate the gift. (para. 25)"
+    },
+    {
+      "id_": "CO9",
+      "type_": "Conclusion",
+      "label_": "No costs order was made because neither petitioner nor Province sought costs. (para. 28)"
+    },
+    {
+      "id_": "CO10",
+      "type_": "Conclusion",
+      "label_": "The gift was valid notwithstanding the reserved lifetime residential entitlement; no independent revocation power was established. (paras. 4, 19–20, 27)"
+    }
+  ],
+  "relations_": [
+    {
+      "id_": "REL1",
+      "type_": "CITES",
+      "from_": "C1",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL2",
+      "type_": "CITES",
+      "from_": "C1",
+      "to_": "CC2"
+    },
+    {
+      "id_": "REL3",
+      "type_": "CITES",
+      "from_": "C1",
+      "to_": "CC3"
+    },
+    {
+      "id_": "REL4",
+      "type_": "CITES",
+      "from_": "C1",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL5",
+      "type_": "CITES",
+      "from_": "C1",
+      "to_": "CC5"
+    },
+    {
+      "id_": "REL6",
+      "type_": "REFERENCES",
+      "from_": "C1",
+      "to_": "S1"
+    },
+    {
+      "id_": "REL7",
+      "type_": "REFERENCES",
+      "from_": "C1",
+      "to_": "S2"
+    },
+    {
+      "id_": "REL8",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF1"
+    },
+    {
+      "id_": "REL9",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF2"
+    },
+    {
+      "id_": "REL10",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF3"
+    },
+    {
+      "id_": "REL11",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL12",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF8"
+    },
+    {
+      "id_": "REL13",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF9"
+    },
+    {
+      "id_": "REL14",
+      "type_": "ARISES_FROM",
+      "from_": "LI1",
+      "to_": "MF10"
+    },
+    {
+      "id_": "REL15",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF2"
+    },
+    {
+      "id_": "REL16",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF3"
+    },
+    {
+      "id_": "REL17",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF4"
+    },
+    {
+      "id_": "REL18",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF5"
+    },
+    {
+      "id_": "REL19",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF6"
+    },
+    {
+      "id_": "REL20",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL21",
+      "type_": "ARISES_FROM",
+      "from_": "LI2",
+      "to_": "MF8"
+    },
+    {
+      "id_": "REL22",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF10"
+    },
+    {
+      "id_": "REL23",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL24",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF12"
+    },
+    {
+      "id_": "REL25",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF13"
+    },
+    {
+      "id_": "REL26",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF14"
+    },
+    {
+      "id_": "REL27",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF15"
+    },
+    {
+      "id_": "REL28",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF16"
+    },
+    {
+      "id_": "REL29",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF17"
+    },
+    {
+      "id_": "REL30",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF18"
+    },
+    {
+      "id_": "REL31",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF31"
+    },
+    {
+      "id_": "REL32",
+      "type_": "ARISES_FROM",
+      "from_": "LI3",
+      "to_": "MF32"
+    },
+    {
+      "id_": "REL33",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL34",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF12"
+    },
+    {
+      "id_": "REL35",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF13"
+    },
+    {
+      "id_": "REL36",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF15"
+    },
+    {
+      "id_": "REL37",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF19"
+    },
+    {
+      "id_": "REL38",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF22"
+    },
+    {
+      "id_": "REL39",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF23"
+    },
+    {
+      "id_": "REL40",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF24"
+    },
+    {
+      "id_": "REL41",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF33"
+    },
+    {
+      "id_": "REL42",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF35"
+    },
+    {
+      "id_": "REL43",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF36"
+    },
+    {
+      "id_": "REL44",
+      "type_": "ARISES_FROM",
+      "from_": "LI4",
+      "to_": "MF40"
+    },
+    {
+      "id_": "REL45",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF16"
+    },
+    {
+      "id_": "REL46",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF20"
+    },
+    {
+      "id_": "REL47",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF21"
+    },
+    {
+      "id_": "REL48",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF24"
+    },
+    {
+      "id_": "REL49",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF25"
+    },
+    {
+      "id_": "REL50",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF27"
+    },
+    {
+      "id_": "REL51",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF28"
+    },
+    {
+      "id_": "REL52",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF29"
+    },
+    {
+      "id_": "REL53",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF30"
+    },
+    {
+      "id_": "REL54",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF37"
+    },
+    {
+      "id_": "REL55",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF38"
+    },
+    {
+      "id_": "REL56",
+      "type_": "ARISES_FROM",
+      "from_": "LI5",
+      "to_": "MF39"
+    },
+    {
+      "id_": "REL57",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL58",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF26"
+    },
+    {
+      "id_": "REL59",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF31"
+    },
+    {
+      "id_": "REL60",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF32"
+    },
+    {
+      "id_": "REL61",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF41"
+    },
+    {
+      "id_": "REL62",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL63",
+      "type_": "ARISES_FROM",
+      "from_": "LI6",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL64",
+      "type_": "ARISES_FROM",
+      "from_": "LI7",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL65",
+      "type_": "ARISES_FROM",
+      "from_": "LI7",
+      "to_": "MF12"
+    },
+    {
+      "id_": "REL66",
+      "type_": "ARISES_FROM",
+      "from_": "LI7",
+      "to_": "MF33"
+    },
+    {
+      "id_": "REL67",
+      "type_": "ARISES_FROM",
+      "from_": "LI7",
+      "to_": "MF40"
+    },
+    {
+      "id_": "REL68",
+      "type_": "ARISES_FROM",
+      "from_": "LI7",
+      "to_": "MF44"
+    },
+    {
+      "id_": "REL69",
+      "type_": "ARISES_FROM",
+      "from_": "LI8",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL70",
+      "type_": "ARISES_FROM",
+      "from_": "LI8",
+      "to_": "MF34"
+    },
+    {
+      "id_": "REL71",
+      "type_": "ARISES_FROM",
+      "from_": "LI8",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL72",
+      "type_": "ARISES_FROM",
+      "from_": "LI9",
+      "to_": "MF45"
+    },
+    {
+      "id_": "REL73",
+      "type_": "ARISES_FROM",
+      "from_": "LI10",
+      "to_": "MF2"
+    },
+    {
+      "id_": "REL74",
+      "type_": "ARISES_FROM",
+      "from_": "LI10",
+      "to_": "MF6"
+    },
+    {
+      "id_": "REL75",
+      "type_": "ARISES_FROM",
+      "from_": "LI10",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL76",
+      "type_": "DERIVES_FROM",
+      "from_": "R1",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL77",
+      "type_": "DERIVES_FROM",
+      "from_": "R2",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL78",
+      "type_": "DERIVES_FROM",
+      "from_": "R3",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL79",
+      "type_": "DERIVES_FROM",
+      "from_": "R4",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL80",
+      "type_": "DERIVES_FROM",
+      "from_": "R5",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL81",
+      "type_": "DERIVES_FROM",
+      "from_": "R6",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL82",
+      "type_": "DERIVES_FROM",
+      "from_": "R7",
+      "to_": "CC2"
+    },
+    {
+      "id_": "REL83",
+      "type_": "DERIVES_FROM",
+      "from_": "R7",
+      "to_": "CC3"
+    },
+    {
+      "id_": "REL84",
+      "type_": "DERIVES_FROM",
+      "from_": "R8",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL85",
+      "type_": "DERIVES_FROM",
+      "from_": "R9",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL86",
+      "type_": "DERIVES_FROM",
+      "from_": "R10",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL87",
+      "type_": "DERIVES_FROM",
+      "from_": "R11",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL88",
+      "type_": "DERIVES_FROM",
+      "from_": "R12",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL89",
+      "type_": "DERIVES_FROM",
+      "from_": "R13",
+      "to_": "CC5"
+    },
+    {
+      "id_": "REL90",
+      "type_": "DERIVES_FROM",
+      "from_": "R14",
+      "to_": "CC4"
+    },
+    {
+      "id_": "REL91",
+      "type_": "DERIVES_FROM",
+      "from_": "R15",
+      "to_": "CC1"
+    },
+    {
+      "id_": "REL92",
+      "type_": "ADDRESSES",
+      "from_": "R1",
+      "to_": "LI1"
+    },
+    {
+      "id_": "REL93",
+      "type_": "ADDRESSES",
+      "from_": "R1",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL94",
+      "type_": "ADDRESSES",
+      "from_": "R1",
+      "to_": "LI8"
+    },
+    {
+      "id_": "REL95",
+      "type_": "ADDRESSES",
+      "from_": "R2",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL96",
+      "type_": "ADDRESSES",
+      "from_": "R2",
+      "to_": "LI10"
+    },
+    {
+      "id_": "REL97",
+      "type_": "ADDRESSES",
+      "from_": "R3",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL98",
+      "type_": "ADDRESSES",
+      "from_": "R3",
+      "to_": "LI10"
+    },
+    {
+      "id_": "REL99",
+      "type_": "ADDRESSES",
+      "from_": "R4",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL100",
+      "type_": "ADDRESSES",
+      "from_": "R4",
+      "to_": "LI10"
+    },
+    {
+      "id_": "REL101",
+      "type_": "ADDRESSES",
+      "from_": "R5",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL102",
+      "type_": "ADDRESSES",
+      "from_": "R6",
+      "to_": "LI1"
+    },
+    {
+      "id_": "REL103",
+      "type_": "ADDRESSES",
+      "from_": "R6",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL104",
+      "type_": "ADDRESSES",
+      "from_": "R6",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL105",
+      "type_": "ADDRESSES",
+      "from_": "R7",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL106",
+      "type_": "ADDRESSES",
+      "from_": "R7",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL107",
+      "type_": "ADDRESSES",
+      "from_": "R8",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL108",
+      "type_": "ADDRESSES",
+      "from_": "R8",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL109",
+      "type_": "ADDRESSES",
+      "from_": "R9",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL110",
+      "type_": "ADDRESSES",
+      "from_": "R10",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL111",
+      "type_": "ADDRESSES",
+      "from_": "R11",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL112",
+      "type_": "ADDRESSES",
+      "from_": "R11",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL113",
+      "type_": "ADDRESSES",
+      "from_": "R11",
+      "to_": "LI5"
+    },
+    {
+      "id_": "REL114",
+      "type_": "ADDRESSES",
+      "from_": "R12",
+      "to_": "LI4"
+    },
+    {
+      "id_": "REL115",
+      "type_": "ADDRESSES",
+      "from_": "R13",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL116",
+      "type_": "ADDRESSES",
+      "from_": "R13",
+      "to_": "LI6"
+    },
+    {
+      "id_": "REL117",
+      "type_": "ADDRESSES",
+      "from_": "R14",
+      "to_": "LI1"
+    },
+    {
+      "id_": "REL118",
+      "type_": "ADDRESSES",
+      "from_": "R14",
+      "to_": "LI3"
+    },
+    {
+      "id_": "REL119",
+      "type_": "ADDRESSES",
+      "from_": "R14",
+      "to_": "LI5"
+    },
+    {
+      "id_": "REL120",
+      "type_": "ADDRESSES",
+      "from_": "R15",
+      "to_": "LI8"
+    },
+    {
+      "id_": "REL121",
+      "type_": "ADDRESSES",
+      "from_": "R15",
+      "to_": "LI2"
+    },
+    {
+      "id_": "REL122",
+      "type_": "APPLIED_TO",
+      "from_": "R1",
+      "to_": "MF2"
+    },
+    {
+      "id_": "REL123",
+      "type_": "APPLIED_TO",
+      "from_": "R1",
+      "to_": "MF3"
+    },
+    {
+      "id_": "REL124",
+      "type_": "APPLIED_TO",
+      "from_": "R1",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL125",
+      "type_": "APPLIED_TO",
+      "from_": "R1",
+      "to_": "MF8"
+    },
+    {
+      "id_": "REL126",
+      "type_": "APPLIED_TO",
+      "from_": "R2",
+      "to_": "MF6"
+    },
+    {
+      "id_": "REL127",
+      "type_": "APPLIED_TO",
+      "from_": "R2",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL128",
+      "type_": "APPLIED_TO",
+      "from_": "R3",
+      "to_": "MF2"
+    },
+    {
+      "id_": "REL129",
+      "type_": "APPLIED_TO",
+      "from_": "R3",
+      "to_": "MF3"
+    },
+    {
+      "id_": "REL130",
+      "type_": "APPLIED_TO",
+      "from_": "R3",
+      "to_": "MF4"
+    },
+    {
+      "id_": "REL131",
+      "type_": "APPLIED_TO",
+      "from_": "R3",
+      "to_": "MF6"
+    },
+    {
+      "id_": "REL132",
+      "type_": "APPLIED_TO",
+      "from_": "R4",
+      "to_": "MF6"
+    },
+    {
+      "id_": "REL133",
+      "type_": "APPLIED_TO",
+      "from_": "R4",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL134",
+      "type_": "APPLIED_TO",
+      "from_": "R5",
+      "to_": "MF1"
+    },
+    {
+      "id_": "REL135",
+      "type_": "APPLIED_TO",
+      "from_": "R5",
+      "to_": "MF5"
+    },
+    {
+      "id_": "REL136",
+      "type_": "APPLIED_TO",
+      "from_": "R5",
+      "to_": "MF8"
+    },
+    {
+      "id_": "REL137",
+      "type_": "APPLIED_TO",
+      "from_": "R6",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL138",
+      "type_": "APPLIED_TO",
+      "from_": "R6",
+      "to_": "MF15"
+    },
+    {
+      "id_": "REL139",
+      "type_": "APPLIED_TO",
+      "from_": "R6",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL140",
+      "type_": "APPLIED_TO",
+      "from_": "R6",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL141",
+      "type_": "APPLIED_TO",
+      "from_": "R7",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL142",
+      "type_": "APPLIED_TO",
+      "from_": "R7",
+      "to_": "MF15"
+    },
+    {
+      "id_": "REL143",
+      "type_": "APPLIED_TO",
+      "from_": "R7",
+      "to_": "MF33"
+    },
+    {
+      "id_": "REL144",
+      "type_": "APPLIED_TO",
+      "from_": "R7",
+      "to_": "MF36"
+    },
+    {
+      "id_": "REL145",
+      "type_": "APPLIED_TO",
+      "from_": "R7",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL146",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL147",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF12"
+    },
+    {
+      "id_": "REL148",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF13"
+    },
+    {
+      "id_": "REL149",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF17"
+    },
+    {
+      "id_": "REL150",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF32"
+    },
+    {
+      "id_": "REL151",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF33"
+    },
+    {
+      "id_": "REL152",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF34"
+    },
+    {
+      "id_": "REL153",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF35"
+    },
+    {
+      "id_": "REL154",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF36"
+    },
+    {
+      "id_": "REL155",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF37"
+    },
+    {
+      "id_": "REL156",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF40"
+    },
+    {
+      "id_": "REL157",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL158",
+      "type_": "APPLIED_TO",
+      "from_": "R8",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL159",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF16"
+    },
+    {
+      "id_": "REL160",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF20"
+    },
+    {
+      "id_": "REL161",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF21"
+    },
+    {
+      "id_": "REL162",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF25"
+    },
+    {
+      "id_": "REL163",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF27"
+    },
+    {
+      "id_": "REL164",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF28"
+    },
+    {
+      "id_": "REL165",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF29"
+    },
+    {
+      "id_": "REL166",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF30"
+    },
+    {
+      "id_": "REL167",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF37"
+    },
+    {
+      "id_": "REL168",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF38"
+    },
+    {
+      "id_": "REL169",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF39"
+    },
+    {
+      "id_": "REL170",
+      "type_": "APPLIED_TO",
+      "from_": "R11",
+      "to_": "MF40"
+    },
+    {
+      "id_": "REL171",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF11"
+    },
+    {
+      "id_": "REL172",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF12"
+    },
+    {
+      "id_": "REL173",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF31"
+    },
+    {
+      "id_": "REL174",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF32"
+    },
+    {
+      "id_": "REL175",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF41"
+    },
+    {
+      "id_": "REL176",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL177",
+      "type_": "APPLIED_TO",
+      "from_": "R13",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL178",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF29"
+    },
+    {
+      "id_": "REL179",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF30"
+    },
+    {
+      "id_": "REL180",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF34"
+    },
+    {
+      "id_": "REL181",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF35"
+    },
+    {
+      "id_": "REL182",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF38"
+    },
+    {
+      "id_": "REL183",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF39"
+    },
+    {
+      "id_": "REL184",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF42"
+    },
+    {
+      "id_": "REL185",
+      "type_": "APPLIED_TO",
+      "from_": "R14",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL186",
+      "type_": "APPLIED_TO",
+      "from_": "R15",
+      "to_": "MF7"
+    },
+    {
+      "id_": "REL187",
+      "type_": "APPLIED_TO",
+      "from_": "R15",
+      "to_": "MF43"
+    },
+    {
+      "id_": "REL188",
+      "type_": "LEADS_TO",
+      "from_": "R1",
+      "to_": "CO1"
+    },
+    {
+      "id_": "REL189",
+      "type_": "LEADS_TO",
+      "from_": "R1",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL190",
+      "type_": "LEADS_TO",
+      "from_": "R1",
+      "to_": "CO8"
+    },
+    {
+      "id_": "REL191",
+      "type_": "LEADS_TO",
+      "from_": "R2",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL192",
+      "type_": "LEADS_TO",
+      "from_": "R2",
+      "to_": "CO10"
+    },
+    {
+      "id_": "REL193",
+      "type_": "LEADS_TO",
+      "from_": "R3",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL194",
+      "type_": "LEADS_TO",
+      "from_": "R3",
+      "to_": "CO10"
+    },
+    {
+      "id_": "REL195",
+      "type_": "LEADS_TO",
+      "from_": "R4",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL196",
+      "type_": "LEADS_TO",
+      "from_": "R4",
+      "to_": "CO10"
+    },
+    {
+      "id_": "REL197",
+      "type_": "LEADS_TO",
+      "from_": "R5",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL198",
+      "type_": "LEADS_TO",
+      "from_": "R6",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL199",
+      "type_": "LEADS_TO",
+      "from_": "R6",
+      "to_": "CO4"
+    },
+    {
+      "id_": "REL200",
+      "type_": "LEADS_TO",
+      "from_": "R7",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL201",
+      "type_": "LEADS_TO",
+      "from_": "R7",
+      "to_": "CO4"
+    },
+    {
+      "id_": "REL202",
+      "type_": "LEADS_TO",
+      "from_": "R8",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL203",
+      "type_": "LEADS_TO",
+      "from_": "R8",
+      "to_": "CO4"
+    },
+    {
+      "id_": "REL204",
+      "type_": "LEADS_TO",
+      "from_": "R8",
+      "to_": "CO5"
+    },
+    {
+      "id_": "REL205",
+      "type_": "LEADS_TO",
+      "from_": "R11",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL206",
+      "type_": "LEADS_TO",
+      "from_": "R11",
+      "to_": "CO5"
+    },
+    {
+      "id_": "REL207",
+      "type_": "LEADS_TO",
+      "from_": "R13",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL208",
+      "type_": "LEADS_TO",
+      "from_": "R13",
+      "to_": "CO6"
+    },
+    {
+      "id_": "REL209",
+      "type_": "LEADS_TO",
+      "from_": "R13",
+      "to_": "CO1"
+    },
+    {
+      "id_": "REL210",
+      "type_": "LEADS_TO",
+      "from_": "R14",
+      "to_": "CO1"
+    },
+    {
+      "id_": "REL211",
+      "type_": "LEADS_TO",
+      "from_": "R14",
+      "to_": "CO3"
+    },
+    {
+      "id_": "REL212",
+      "type_": "LEADS_TO",
+      "from_": "R14",
+      "to_": "CO5"
+    },
+    {
+      "id_": "REL213",
+      "type_": "LEADS_TO",
+      "from_": "R15",
+      "to_": "CO1"
+    },
+    {
+      "id_": "REL214",
+      "type_": "LEADS_TO",
+      "from_": "R15",
+      "to_": "CO2"
+    },
+    {
+      "id_": "REL215",
+      "type_": "LEADS_TO",
+      "from_": "R15",
+      "to_": "CO8"
+    }
+  ]
+}

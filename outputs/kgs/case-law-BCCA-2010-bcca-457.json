@@ -1,0 +1,1986 @@
+{
+  "vertices_": [
+    {
+      "id_": "CASE_001",
+      "type_": "Case",
+      "label_": "Conner v. Bulla, 2010 BCCA 457, Court of Appeal for British Columbia, October 8, 2010, Docket CA036664. Appeal concerning recovery of partial purchase payments following purchaser repudiation and equitable relief from forfeiture."
+    },
+    {
+      "id_": "CC_001",
+      "type_": "CitedCase",
+      "label_": "375186 B.C. Ltd. v. Coquitlam Enterprises Ltd. (1997), 38 B.C.L.R. (3d) 247: recovery of partial payments and equitable relief."
+    },
+    {
+      "id_": "CC_002",
+      "type_": "CitedCase",
+      "label_": "375186 B.C. Ltd. v. Coquitlam Enterprises Ltd., [1998] B.C.J. No. 3086 (C.A.): equitable losses may exceed common-law damages."
+    },
+    {
+      "id_": "CC_003",
+      "type_": "CitedCase",
+      "label_": "Stockloser v. Johnson, [1954] 1 All E.R. 630 (C.A.): deposits and partial payments."
+    },
+    {
+      "id_": "CC_004",
+      "type_": "CitedCase",
+      "label_": "216927 Alberta Ltd. v. New Town of Fox Creek, [1990] 3 W.W.R. 321 (Alta. C.A.): accepted purchaser repudiation bars common-law recovery."
+    },
+    {
+      "id_": "CC_005",
+      "type_": "CitedCase",
+      "label_": "Oil City Petroleum (Leduc) Ltd. v. Amer. Leduc Petroleums Ltd., [1951] 3 D.L.R. 835, affirmed [1952] 3 D.L.R. 577 (S.C.C.): just and equitable relief."
+    },
+    {
+      "id_": "CC_006",
+      "type_": "CitedCase",
+      "label_": "B.C. Dev. Corp. v. NAB Hldg. Ltd. (1986), 6 B.C.L.R. (2d) 145 (C.A.): disproportionality and unconscionability."
+    },
+    {
+      "id_": "CC_007",
+      "type_": "CitedCase",
+      "label_": "Vanvic Enterprises Ltd. v. Mack, [1985] 3 W.W.R. 644: retention of true deposits."
+    },
+    {
+      "id_": "CC_008",
+      "type_": "CitedCase",
+      "label_": "Hansen v. Trinity (The), 2007 CarswellBC 2100: relief may be denied where expenses substantially equal recovery sought."
+    },
+    {
+      "id_": "ST_001",
+      "type_": "Statute",
+      "label_": "Law and Equity Act, R.S.B.C. 1996, c. 253, section 24: discretionary relief against penalties and forfeitures and appropriate conditions."
+    },
+    {
+      "id_": "ST_002",
+      "type_": "Statute",
+      "label_": "Law and Equity Act, historical section 21: statutory expression of equitable principles."
+    },
+    {
+      "id_": "MF_001",
+      "type_": "MaterialFact",
+      "label_": "Bulla owned residential property at 8051 Coleman Street, Mission, British Columbia, in 2003."
+    },
+    {
+      "id_": "MF_002",
+      "type_": "MaterialFact",
+      "label_": "Conner entered an oral agreement with Bulla to purchase an interest in the property."
+    },
+    {
+      "id_": "MF_003",
+      "type_": "MaterialFact",
+      "label_": "Conner alleged purchase of most of the property for road access, excluding a small strip."
+    },
+    {
+      "id_": "MF_004",
+      "type_": "MaterialFact",
+      "label_": "Bulla testified that the agreement was for a half interest for $250,000."
+    },
+    {
+      "id_": "MF_005",
+      "type_": "MaterialFact",
+      "label_": "Wilson corroborated Bulla's account through a similar transaction and discussions."
+    },
+    {
+      "id_": "MF_006",
+      "type_": "MaterialFact",
+      "label_": "The trial judge accepted the agreement for a 50 percent interest for $250,000."
+    },
+    {
+      "id_": "MF_007",
+      "type_": "MaterialFact",
+      "label_": "Conner paid $125,000 initially."
+    },
+    {
+      "id_": "MF_008",
+      "type_": "MaterialFact",
+      "label_": "The balance of $125,000 was payable in monthly instalments of $1,250."
+    },
+    {
+      "id_": "MF_009",
+      "type_": "MaterialFact",
+      "label_": "Conner took possession with consent in early 2004 and installed a tenant."
+    },
+    {
+      "id_": "MF_010",
+      "type_": "MaterialFact",
+      "label_": "Tenant rent of $1,250 was intended to satisfy monthly purchase payments."
+    },
+    {
+      "id_": "MF_011",
+      "type_": "MaterialFact",
+      "label_": "Five instalments brought total payments to approximately $131,000 ($131,250 mathematically)."
+    },
+    {
+      "id_": "MF_012",
+      "type_": "MaterialFact",
+      "label_": "The tenant departed by early fall 2004 and ceased paying rent."
+    },
+    {
+      "id_": "MF_013",
+      "type_": "MaterialFact",
+      "label_": "Conner ceased payments and withdrew from the agreement."
+    },
+    {
+      "id_": "MF_014",
+      "type_": "MaterialFact",
+      "label_": "The trial judge found Conner breached the agreement."
+    },
+    {
+      "id_": "MF_015",
+      "type_": "MaterialFact",
+      "label_": "There was no express forfeiture provision."
+    },
+    {
+      "id_": "MF_016",
+      "type_": "MaterialFact",
+      "label_": "Bulla discovered extensive moisture damage after the tenant departed."
+    },
+    {
+      "id_": "MF_017",
+      "type_": "MaterialFact",
+      "label_": "Bulla resumed control, secured the house and arranged repairs before it subsequently burned down."
+    },
+    {
+      "id_": "MF_018",
+      "type_": "MaterialFact",
+      "label_": "The house was in reasonable repair when possession transferred."
+    },
+    {
+      "id_": "MF_019",
+      "type_": "MaterialFact",
+      "label_": "Conner was found responsible for damage during tenancy."
+    },
+    {
+      "id_": "MF_020",
+      "type_": "MaterialFact",
+      "label_": "Bulla alleged Conner and others pressured him for repayment in November 2004."
+    },
+    {
+      "id_": "MF_021",
+      "type_": "MaterialFact",
+      "label_": "Bulla alleged repayment of $75,000."
+    },
+    {
+      "id_": "MF_022",
+      "type_": "MaterialFact",
+      "label_": "The trial judge rejected the alleged repayment."
+    },
+    {
+      "id_": "MF_023",
+      "type_": "MaterialFact",
+      "label_": "Both parties had credibility deficiencies."
+    },
+    {
+      "id_": "MF_024",
+      "type_": "MaterialFact",
+      "label_": "Only a modest portion of claimed damages was accepted, approximately equal to five instalments."
+    },
+    {
+      "id_": "MF_025",
+      "type_": "MaterialFact",
+      "label_": "The trial judge presumed repayment entitlement subject to proven damages."
+    },
+    {
+      "id_": "MF_026",
+      "type_": "MaterialFact",
+      "label_": "Justice Truscott ordered repayment of $125,000 on November 7, 2008."
+    },
+    {
+      "id_": "MF_027",
+      "type_": "MaterialFact",
+      "label_": "The trial judge called the initial payment a deposit but effectively treated it as partial payment."
+    },
+    {
+      "id_": "MF_028",
+      "type_": "MaterialFact",
+      "label_": "Bulla appealed seeking determination of equitable relief, if any."
+    },
+    {
+      "id_": "MF_029",
+      "type_": "MaterialFact",
+      "label_": "Conner argued the result was appropriate despite possible legal error."
+    },
+    {
+      "id_": "MF_030",
+      "type_": "MaterialFact",
+      "label_": "Retained money appeared considerably greater than possible vendor losses."
+    },
+    {
+      "id_": "MF_031",
+      "type_": "MaterialFact",
+      "label_": "Vendor losses involved disputed evidence and credibility."
+    },
+    {
+      "id_": "MF_032",
+      "type_": "MaterialFact",
+      "label_": "The original record contained evidence of costs, expenses and property damage."
+    },
+    {
+      "id_": "MF_033",
+      "type_": "MaterialFact",
+      "label_": "The appellate court proceeded on the basis of purchaser repudiation and cessation of performance."
+    },
+    {
+      "id_": "LI_001",
+      "type_": "LegalIssue",
+      "label_": "What were the established agreement terms?"
+    },
+    {
+      "id_": "LI_002",
+      "type_": "LegalIssue",
+      "label_": "Which party breached or repudiated?"
+    },
+    {
+      "id_": "LI_003",
+      "type_": "LegalIssue",
+      "label_": "Was the initial payment a true deposit or partial purchase payment?"
+    },
+    {
+      "id_": "LI_004",
+      "type_": "LegalIssue",
+      "label_": "Does a repudiating purchaser have a common-law right to recover partial payments without an express forfeiture clause?"
+    },
+    {
+      "id_": "LI_005",
+      "type_": "LegalIssue",
+      "label_": "Can Conner obtain equitable relief under section 24?"
+    },
+    {
+      "id_": "LI_006",
+      "type_": "LegalIssue",
+      "label_": "What conditions govern equitable relief?"
+    },
+    {
+      "id_": "LI_007",
+      "type_": "LegalIssue",
+      "label_": "What vendor losses should be considered?"
+    },
+    {
+      "id_": "LI_008",
+      "type_": "LegalIssue",
+      "label_": "Did the trial judge err in presuming repayment subject only to proven damages?"
+    },
+    {
+      "id_": "LI_009",
+      "type_": "LegalIssue",
+      "label_": "Did Bulla repay $75,000?"
+    },
+    {
+      "id_": "LI_010",
+      "type_": "LegalIssue",
+      "label_": "Should the appellate court determine relief or remit?"
+    },
+    {
+      "id_": "LI_011",
+      "type_": "LegalIssue",
+      "label_": "What findings and evidence should govern the new hearing?"
+    },
+    {
+      "id_": "LI_012",
+      "type_": "LegalIssue",
+      "label_": "Should the appeal be allowed?"
+    },
+    {
+      "id_": "LI_013",
+      "type_": "LegalIssue",
+      "label_": "How should costs be allocated?"
+    },
+    {
+      "id_": "LI_014",
+      "type_": "LegalIssue",
+      "label_": "Who should conduct the new hearing?"
+    },
+    {
+      "id_": "RU_001",
+      "type_": "Rule",
+      "label_": "A true deposit may ordinarily be retained by an innocent vendor on purchaser repudiation."
+    },
+    {
+      "id_": "RU_002",
+      "type_": "Rule",
+      "label_": "A true deposit operates similarly to an express forfeiture clause."
+    },
+    {
+      "id_": "RU_003",
+      "type_": "Rule",
+      "label_": "Characterization depends on substance and circumstances rather than terminology."
+    },
+    {
+      "id_": "RU_004",
+      "type_": "Rule",
+      "label_": "Without a forfeiture clause, a defaulting buyer cannot recover partial payments while the seller keeps the contract open."
+    },
+    {
+      "id_": "RU_005",
+      "type_": "Rule",
+      "label_": "On vendor rescission following buyer default, partial payments may generally be recovered absent a forfeiture clause, subject to damages and the distinction concerning purchaser repudiation."
+    },
+    {
+      "id_": "RU_006",
+      "type_": "Rule",
+      "label_": "Accepted purchaser repudiation bars common-law recovery even of partial payments."
+    },
+    {
+      "id_": "RU_007",
+      "type_": "Rule",
+      "label_": "Accepted repudiation differs from rescission; a purchaser cannot benefit from unilateral wrongdoing."
+    },
+    {
+      "id_": "RU_008",
+      "type_": "Rule",
+      "label_": "Section 24 confers discretionary equitable jurisdiction despite absence of common-law recovery."
+    },
+    {
+      "id_": "RU_009",
+      "type_": "Rule",
+      "label_": "Relief may be conditioned on costs, expenses, damages and compensation."
+    },
+    {
+      "id_": "RU_010",
+      "type_": "Rule",
+      "label_": "Relief depends on what is just and equitable in the circumstances."
+    },
+    {
+      "id_": "RU_011",
+      "type_": "Rule",
+      "label_": "Relief may be granted where forfeiture is grossly disproportionate and retention unconscionable."
+    },
+    {
+      "id_": "RU_012",
+      "type_": "Rule",
+      "label_": "Relief need not return all money; vendor losses may be compensated."
+    },
+    {
+      "id_": "RU_013",
+      "type_": "Rule",
+      "label_": "Equitable loss assessment differs from common-law damages assessment."
+    },
+    {
+      "id_": "RU_014",
+      "type_": "Rule",
+      "label_": "Consider losses reasonably attributable to breach, including losses beyond common-law damages."
+    },
+    {
+      "id_": "RU_015",
+      "type_": "Rule",
+      "label_": "Do not restrict equitable expenses to strict common-law causation requirements."
+    },
+    {
+      "id_": "RU_016",
+      "type_": "Rule",
+      "label_": "Relief may be denied where relevant expenses substantially equal the recovery sought."
+    },
+    {
+      "id_": "RU_017",
+      "type_": "Rule",
+      "label_": "Assess relief through equitable discretion rather than presumed repayment less common-law damages."
+    },
+    {
+      "id_": "RU_018",
+      "type_": "Rule",
+      "label_": "Appellate courts are reluctant to make original factual findings involving credibility."
+    },
+    {
+      "id_": "RU_019",
+      "type_": "Rule",
+      "label_": "Fundamental legal error requiring factual assessment may warrant remittal."
+    },
+    {
+      "id_": "RU_020",
+      "type_": "Rule",
+      "label_": "A rehearing may preserve unaffected factual findings."
+    },
+    {
+      "id_": "RU_021",
+      "type_": "Rule",
+      "label_": "A limited rehearing may proceed on the original evidentiary record."
+    },
+    {
+      "id_": "RU_022",
+      "type_": "Rule",
+      "label_": "Successful appellants ordinarily receive appeal costs; remitted costs may be reserved."
+    },
+    {
+      "id_": "RU_023",
+      "type_": "Rule",
+      "label_": "Assignment of the rehearing judge may be left to the trial court."
+    },
+    {
+      "id_": "CO_001",
+      "type_": "Conclusion",
+      "label_": "The finding of a 50 percent interest for $250,000, with $125,000 initially and $1,250 monthly, stands."
+    },
+    {
+      "id_": "CO_002",
+      "type_": "Conclusion",
+      "label_": "Conner breached and repudiated by ceasing payments and withdrawing."
+    },
+    {
+      "id_": "CO_003",
+      "type_": "Conclusion",
+      "label_": "The initial $125,000 was partial purchase payment, not a true deposit."
+    },
+    {
+      "id_": "CO_004",
+      "type_": "Conclusion",
+      "label_": "Conner had no common-law right to recover purchase money after repudiation."
+    },
+    {
+      "id_": "CO_005",
+      "type_": "Conclusion",
+      "label_": "Absence of an express forfeiture clause did not independently entitle Conner to repayment."
+    },
+    {
+      "id_": "CO_006",
+      "type_": "Conclusion",
+      "label_": "Conner could seek discretionary equitable relief under section 24."
+    },
+    {
+      "id_": "CO_007",
+      "type_": "Conclusion",
+      "label_": "Some relief might be justified by apparent disproportionality, but was not finally determined."
+    },
+    {
+      "id_": "CO_008",
+      "type_": "Conclusion",
+      "label_": "The trial judge fundamentally erred in presuming repayment subject only to proven damages."
+    },
+    {
+      "id_": "CO_009",
+      "type_": "Conclusion",
+      "label_": "The trial judge may have applied an excessively restrictive loss standard."
+    },
+    {
+      "id_": "CO_010",
+      "type_": "Conclusion",
+      "label_": "The new hearing must consider reasonably attributable losses beyond common-law damages."
+    },
+    {
+      "id_": "CO_011",
+      "type_": "Conclusion",
+      "label_": "The rehearing judge must determine losses and relief, if any."
+    },
+    {
+      "id_": "CO_012",
+      "type_": "Conclusion",
+      "label_": "The finding rejecting the alleged $75,000 repayment stands."
+    },
+    {
+      "id_": "CO_013",
+      "type_": "Conclusion",
+      "label_": "The appellate court declined to assess relief because of disputed facts and credibility."
+    },
+    {
+      "id_": "CO_014",
+      "type_": "Conclusion",
+      "label_": "The matter was remitted to the Supreme Court of British Columbia for a limited hearing on losses and relief."
+    },
+    {
+      "id_": "CO_015",
+      "type_": "Conclusion",
+      "label_": "Established transaction and payment findings must be preserved."
+    },
+    {
+      "id_": "CO_016",
+      "type_": "Conclusion",
+      "label_": "The rehearing must use existing evidence and not reopen all issues."
+    },
+    {
+      "id_": "CO_017",
+      "type_": "Conclusion",
+      "label_": "The trial court may decide whether Justice Truscott or another judge conducts the hearing."
+    },
+    {
+      "id_": "CO_018",
+      "type_": "Conclusion",
+      "label_": "The appeal was unanimously allowed and the repayment disposition displaced by a limited rehearing."
+    },
+    {
+      "id_": "CO_019",
+      "type_": "Conclusion",
+      "label_": "Bulla received appeal costs."
+    },
+    {
+      "id_": "CO_020",
+      "type_": "Conclusion",
+      "label_": "Original trial and rehearing costs were reserved."
+    },
+    {
+      "id_": "CO_021",
+      "type_": "Conclusion",
+      "label_": "No final repayment amount was awarded on appeal."
+    }
+  ],
+  "relations_": [
+    {
+      "id_": "REL_001",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_002",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_003",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_004",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_005",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_006",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_006"
+    },
+    {
+      "id_": "REL_007",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_008",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_008"
+    },
+    {
+      "id_": "REL_009",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_010",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "ST_002"
+    },
+    {
+      "id_": "REL_011",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_001"
+    },
+    {
+      "id_": "REL_012",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_002"
+    },
+    {
+      "id_": "REL_013",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_003"
+    },
+    {
+      "id_": "REL_014",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_004"
+    },
+    {
+      "id_": "REL_015",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_016",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_017",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_018",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_019",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_020",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_010"
+    },
+    {
+      "id_": "REL_021",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_012"
+    },
+    {
+      "id_": "REL_022",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_023",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_024",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_025",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_026",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_027",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_028",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_027"
+    },
+    {
+      "id_": "REL_029",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_030",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_031",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_032",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_033",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_034",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_035",
+      "type_": "ARISES_FROM",
+      "from_": "LI_005",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_036",
+      "type_": "ARISES_FROM",
+      "from_": "LI_005",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_037",
+      "type_": "ARISES_FROM",
+      "from_": "LI_005",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_038",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_039",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_040",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_041",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_009"
+    },
+    {
+      "id_": "REL_042",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_012"
+    },
+    {
+      "id_": "REL_043",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_044",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_045",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_017"
+    },
+    {
+      "id_": "REL_046",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_018"
+    },
+    {
+      "id_": "REL_047",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_019"
+    },
+    {
+      "id_": "REL_048",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_049",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_050",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_051",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_052",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_053",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_054",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_055",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_056",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_020"
+    },
+    {
+      "id_": "REL_057",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_021"
+    },
+    {
+      "id_": "REL_058",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_022"
+    },
+    {
+      "id_": "REL_059",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_023"
+    },
+    {
+      "id_": "REL_060",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_023"
+    },
+    {
+      "id_": "REL_061",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_062",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_063",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_064",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_065",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_066",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_067",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_022"
+    },
+    {
+      "id_": "REL_068",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_069",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_070",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_071",
+      "type_": "ARISES_FROM",
+      "from_": "LI_012",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_072",
+      "type_": "ARISES_FROM",
+      "from_": "LI_012",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_073",
+      "type_": "ARISES_FROM",
+      "from_": "LI_012",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_074",
+      "type_": "ARISES_FROM",
+      "from_": "LI_012",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_075",
+      "type_": "ARISES_FROM",
+      "from_": "LI_013",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_076",
+      "type_": "ARISES_FROM",
+      "from_": "LI_013",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_077",
+      "type_": "ARISES_FROM",
+      "from_": "LI_014",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_078",
+      "type_": "ARISES_FROM",
+      "from_": "LI_014",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_079",
+      "type_": "ADDRESSES",
+      "from_": "RU_001",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_080",
+      "type_": "ADDRESSES",
+      "from_": "RU_002",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_081",
+      "type_": "ADDRESSES",
+      "from_": "RU_002",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_082",
+      "type_": "ADDRESSES",
+      "from_": "RU_003",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_083",
+      "type_": "ADDRESSES",
+      "from_": "RU_004",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_084",
+      "type_": "ADDRESSES",
+      "from_": "RU_005",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_085",
+      "type_": "ADDRESSES",
+      "from_": "RU_006",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_086",
+      "type_": "ADDRESSES",
+      "from_": "RU_006",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_087",
+      "type_": "ADDRESSES",
+      "from_": "RU_007",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_088",
+      "type_": "ADDRESSES",
+      "from_": "RU_008",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_089",
+      "type_": "ADDRESSES",
+      "from_": "RU_009",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_090",
+      "type_": "ADDRESSES",
+      "from_": "RU_009",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_091",
+      "type_": "ADDRESSES",
+      "from_": "RU_010",
+      "to_": "LI_006"
+    },
+    {
+      "id_": "REL_092",
+      "type_": "ADDRESSES",
+      "from_": "RU_011",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_093",
+      "type_": "ADDRESSES",
+      "from_": "RU_011",
+      "to_": "LI_006"
+    },
+    {
+      "id_": "REL_094",
+      "type_": "ADDRESSES",
+      "from_": "RU_012",
+      "to_": "LI_006"
+    },
+    {
+      "id_": "REL_095",
+      "type_": "ADDRESSES",
+      "from_": "RU_012",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_096",
+      "type_": "ADDRESSES",
+      "from_": "RU_013",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_097",
+      "type_": "ADDRESSES",
+      "from_": "RU_013",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_098",
+      "type_": "ADDRESSES",
+      "from_": "RU_014",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_099",
+      "type_": "ADDRESSES",
+      "from_": "RU_015",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_100",
+      "type_": "ADDRESSES",
+      "from_": "RU_015",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_101",
+      "type_": "ADDRESSES",
+      "from_": "RU_016",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_102",
+      "type_": "ADDRESSES",
+      "from_": "RU_016",
+      "to_": "LI_006"
+    },
+    {
+      "id_": "REL_103",
+      "type_": "ADDRESSES",
+      "from_": "RU_017",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_104",
+      "type_": "ADDRESSES",
+      "from_": "RU_017",
+      "to_": "LI_012"
+    },
+    {
+      "id_": "REL_105",
+      "type_": "ADDRESSES",
+      "from_": "RU_018",
+      "to_": "LI_010"
+    },
+    {
+      "id_": "REL_106",
+      "type_": "ADDRESSES",
+      "from_": "RU_019",
+      "to_": "LI_010"
+    },
+    {
+      "id_": "REL_107",
+      "type_": "ADDRESSES",
+      "from_": "RU_019",
+      "to_": "LI_012"
+    },
+    {
+      "id_": "REL_108",
+      "type_": "ADDRESSES",
+      "from_": "RU_020",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_109",
+      "type_": "ADDRESSES",
+      "from_": "RU_020",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_110",
+      "type_": "ADDRESSES",
+      "from_": "RU_020",
+      "to_": "LI_009"
+    },
+    {
+      "id_": "REL_111",
+      "type_": "ADDRESSES",
+      "from_": "RU_020",
+      "to_": "LI_011"
+    },
+    {
+      "id_": "REL_112",
+      "type_": "ADDRESSES",
+      "from_": "RU_021",
+      "to_": "LI_011"
+    },
+    {
+      "id_": "REL_113",
+      "type_": "ADDRESSES",
+      "from_": "RU_022",
+      "to_": "LI_013"
+    },
+    {
+      "id_": "REL_114",
+      "type_": "ADDRESSES",
+      "from_": "RU_023",
+      "to_": "LI_014"
+    },
+    {
+      "id_": "REL_115",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_001",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_116",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_001",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_117",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_002",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_118",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_002",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_119",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_004",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_120",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_005",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_121",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_005",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_122",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_006",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_123",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_006",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_124",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_007",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_125",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_008",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_126",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_008",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_127",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_009",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_128",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_010",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_129",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_010",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_130",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_011",
+      "to_": "CC_006"
+    },
+    {
+      "id_": "REL_131",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_011",
+      "to_": "ST_002"
+    },
+    {
+      "id_": "REL_132",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_011",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_133",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_012",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_134",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_012",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_135",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_013",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_136",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_014",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_137",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_014",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_138",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_015",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_139",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_016",
+      "to_": "CC_008"
+    },
+    {
+      "id_": "REL_140",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_017",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_141",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_017",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_142",
+      "type_": "DERIVES_FROM",
+      "from_": "RU_017",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_143",
+      "type_": "APPLIED_TO",
+      "from_": "RU_003",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_144",
+      "type_": "APPLIED_TO",
+      "from_": "RU_003",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_145",
+      "type_": "APPLIED_TO",
+      "from_": "RU_003",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_146",
+      "type_": "APPLIED_TO",
+      "from_": "RU_003",
+      "to_": "MF_027"
+    },
+    {
+      "id_": "REL_147",
+      "type_": "APPLIED_TO",
+      "from_": "RU_006",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_148",
+      "type_": "APPLIED_TO",
+      "from_": "RU_006",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_149",
+      "type_": "APPLIED_TO",
+      "from_": "RU_006",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_150",
+      "type_": "APPLIED_TO",
+      "from_": "RU_006",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_151",
+      "type_": "APPLIED_TO",
+      "from_": "RU_006",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_152",
+      "type_": "APPLIED_TO",
+      "from_": "RU_007",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_153",
+      "type_": "APPLIED_TO",
+      "from_": "RU_007",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_154",
+      "type_": "APPLIED_TO",
+      "from_": "RU_007",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_155",
+      "type_": "APPLIED_TO",
+      "from_": "RU_008",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_156",
+      "type_": "APPLIED_TO",
+      "from_": "RU_008",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_157",
+      "type_": "APPLIED_TO",
+      "from_": "RU_008",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_158",
+      "type_": "APPLIED_TO",
+      "from_": "RU_009",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_159",
+      "type_": "APPLIED_TO",
+      "from_": "RU_009",
+      "to_": "MF_017"
+    },
+    {
+      "id_": "REL_160",
+      "type_": "APPLIED_TO",
+      "from_": "RU_009",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_161",
+      "type_": "APPLIED_TO",
+      "from_": "RU_010",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_162",
+      "type_": "APPLIED_TO",
+      "from_": "RU_010",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_163",
+      "type_": "APPLIED_TO",
+      "from_": "RU_011",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_164",
+      "type_": "APPLIED_TO",
+      "from_": "RU_011",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_165",
+      "type_": "APPLIED_TO",
+      "from_": "RU_011",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_166",
+      "type_": "APPLIED_TO",
+      "from_": "RU_012",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_167",
+      "type_": "APPLIED_TO",
+      "from_": "RU_012",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_168",
+      "type_": "APPLIED_TO",
+      "from_": "RU_012",
+      "to_": "MF_017"
+    },
+    {
+      "id_": "REL_169",
+      "type_": "APPLIED_TO",
+      "from_": "RU_012",
+      "to_": "MF_019"
+    },
+    {
+      "id_": "REL_170",
+      "type_": "APPLIED_TO",
+      "from_": "RU_012",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_171",
+      "type_": "APPLIED_TO",
+      "from_": "RU_013",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_172",
+      "type_": "APPLIED_TO",
+      "from_": "RU_013",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_173",
+      "type_": "APPLIED_TO",
+      "from_": "RU_013",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_174",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_175",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_176",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_017"
+    },
+    {
+      "id_": "REL_177",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_018"
+    },
+    {
+      "id_": "REL_178",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_019"
+    },
+    {
+      "id_": "REL_179",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_180",
+      "type_": "APPLIED_TO",
+      "from_": "RU_014",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_181",
+      "type_": "APPLIED_TO",
+      "from_": "RU_015",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_182",
+      "type_": "APPLIED_TO",
+      "from_": "RU_015",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_183",
+      "type_": "APPLIED_TO",
+      "from_": "RU_015",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_184",
+      "type_": "APPLIED_TO",
+      "from_": "RU_016",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_185",
+      "type_": "APPLIED_TO",
+      "from_": "RU_017",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_186",
+      "type_": "APPLIED_TO",
+      "from_": "RU_017",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_187",
+      "type_": "APPLIED_TO",
+      "from_": "RU_017",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_188",
+      "type_": "APPLIED_TO",
+      "from_": "RU_017",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_189",
+      "type_": "APPLIED_TO",
+      "from_": "RU_018",
+      "to_": "MF_023"
+    },
+    {
+      "id_": "REL_190",
+      "type_": "APPLIED_TO",
+      "from_": "RU_018",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_191",
+      "type_": "APPLIED_TO",
+      "from_": "RU_018",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_192",
+      "type_": "APPLIED_TO",
+      "from_": "RU_019",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_193",
+      "type_": "APPLIED_TO",
+      "from_": "RU_019",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_194",
+      "type_": "APPLIED_TO",
+      "from_": "RU_019",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_195",
+      "type_": "APPLIED_TO",
+      "from_": "RU_019",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_196",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_197",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_198",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_199",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_200",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_201",
+      "type_": "APPLIED_TO",
+      "from_": "RU_020",
+      "to_": "MF_022"
+    },
+    {
+      "id_": "REL_202",
+      "type_": "APPLIED_TO",
+      "from_": "RU_021",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_203",
+      "type_": "APPLIED_TO",
+      "from_": "RU_022",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_204",
+      "type_": "APPLIED_TO",
+      "from_": "RU_022",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_205",
+      "type_": "APPLIED_TO",
+      "from_": "RU_023",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_206",
+      "type_": "APPLIED_TO",
+      "from_": "RU_023",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_207",
+      "type_": "LEADS_TO",
+      "from_": "RU_003",
+      "to_": "CO_003"
+    },
+    {
+      "id_": "REL_208",
+      "type_": "LEADS_TO",
+      "from_": "RU_006",
+      "to_": "CO_004"
+    },
+    {
+      "id_": "REL_209",
+      "type_": "LEADS_TO",
+      "from_": "RU_006",
+      "to_": "CO_005"
+    },
+    {
+      "id_": "REL_210",
+      "type_": "LEADS_TO",
+      "from_": "RU_006",
+      "to_": "CO_008"
+    },
+    {
+      "id_": "REL_211",
+      "type_": "LEADS_TO",
+      "from_": "RU_007",
+      "to_": "CO_004"
+    },
+    {
+      "id_": "REL_212",
+      "type_": "LEADS_TO",
+      "from_": "RU_007",
+      "to_": "CO_005"
+    },
+    {
+      "id_": "REL_213",
+      "type_": "LEADS_TO",
+      "from_": "RU_008",
+      "to_": "CO_006"
+    },
+    {
+      "id_": "REL_214",
+      "type_": "LEADS_TO",
+      "from_": "RU_008",
+      "to_": "CO_007"
+    },
+    {
+      "id_": "REL_215",
+      "type_": "LEADS_TO",
+      "from_": "RU_009",
+      "to_": "CO_011"
+    },
+    {
+      "id_": "REL_216",
+      "type_": "LEADS_TO",
+      "from_": "RU_010",
+      "to_": "CO_007"
+    },
+    {
+      "id_": "REL_217",
+      "type_": "LEADS_TO",
+      "from_": "RU_011",
+      "to_": "CO_007"
+    },
+    {
+      "id_": "REL_218",
+      "type_": "LEADS_TO",
+      "from_": "RU_011",
+      "to_": "CO_011"
+    },
+    {
+      "id_": "REL_219",
+      "type_": "LEADS_TO",
+      "from_": "RU_012",
+      "to_": "CO_011"
+    },
+    {
+      "id_": "REL_220",
+      "type_": "LEADS_TO",
+      "from_": "RU_013",
+      "to_": "CO_008"
+    },
+    {
+      "id_": "REL_221",
+      "type_": "LEADS_TO",
+      "from_": "RU_013",
+      "to_": "CO_009"
+    },
+    {
+      "id_": "REL_222",
+      "type_": "LEADS_TO",
+      "from_": "RU_013",
+      "to_": "CO_010"
+    },
+    {
+      "id_": "REL_223",
+      "type_": "LEADS_TO",
+      "from_": "RU_014",
+      "to_": "CO_010"
+    },
+    {
+      "id_": "REL_224",
+      "type_": "LEADS_TO",
+      "from_": "RU_014",
+      "to_": "CO_011"
+    },
+    {
+      "id_": "REL_225",
+      "type_": "LEADS_TO",
+      "from_": "RU_015",
+      "to_": "CO_009"
+    },
+    {
+      "id_": "REL_226",
+      "type_": "LEADS_TO",
+      "from_": "RU_015",
+      "to_": "CO_010"
+    },
+    {
+      "id_": "REL_227",
+      "type_": "LEADS_TO",
+      "from_": "RU_017",
+      "to_": "CO_008"
+    },
+    {
+      "id_": "REL_228",
+      "type_": "LEADS_TO",
+      "from_": "RU_017",
+      "to_": "CO_009"
+    },
+    {
+      "id_": "REL_229",
+      "type_": "LEADS_TO",
+      "from_": "RU_017",
+      "to_": "CO_018"
+    },
+    {
+      "id_": "REL_230",
+      "type_": "LEADS_TO",
+      "from_": "RU_018",
+      "to_": "CO_013"
+    },
+    {
+      "id_": "REL_231",
+      "type_": "LEADS_TO",
+      "from_": "RU_018",
+      "to_": "CO_021"
+    },
+    {
+      "id_": "REL_232",
+      "type_": "LEADS_TO",
+      "from_": "RU_019",
+      "to_": "CO_011"
+    },
+    {
+      "id_": "REL_233",
+      "type_": "LEADS_TO",
+      "from_": "RU_019",
+      "to_": "CO_014"
+    },
+    {
+      "id_": "REL_234",
+      "type_": "LEADS_TO",
+      "from_": "RU_019",
+      "to_": "CO_018"
+    },
+    {
+      "id_": "REL_235",
+      "type_": "LEADS_TO",
+      "from_": "RU_019",
+      "to_": "CO_021"
+    },
+    {
+      "id_": "REL_236",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_001"
+    },
+    {
+      "id_": "REL_237",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_002"
+    },
+    {
+      "id_": "REL_238",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_012"
+    },
+    {
+      "id_": "REL_239",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_014"
+    },
+    {
+      "id_": "REL_240",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_015"
+    },
+    {
+      "id_": "REL_241",
+      "type_": "LEADS_TO",
+      "from_": "RU_020",
+      "to_": "CO_016"
+    },
+    {
+      "id_": "REL_242",
+      "type_": "LEADS_TO",
+      "from_": "RU_021",
+      "to_": "CO_016"
+    },
+    {
+      "id_": "REL_243",
+      "type_": "LEADS_TO",
+      "from_": "RU_022",
+      "to_": "CO_019"
+    },
+    {
+      "id_": "REL_244",
+      "type_": "LEADS_TO",
+      "from_": "RU_022",
+      "to_": "CO_020"
+    },
+    {
+      "id_": "REL_245",
+      "type_": "LEADS_TO",
+      "from_": "RU_023",
+      "to_": "CO_017"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "count": 25,
+  "qa_pairs": [
+    {
+      "question": "What was the primary legal claim made by the petitioners in this case?",
+      "answer": "The petitioners sought a declaration that the affairs of the respondents Golden Spigot Pub Ltd. and Six Mile Pub Ltd. were being conducted in a manner oppressive to them, along with an order for the liquidation of Golden Spigot. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the outcome regarding the oppression remedy claimed by the petitioners?",
+      "answer": "The court found that there were no grounds for applying the oppression remedy, thus dismissing the petitioners' claim under s. 227 of the Business Corporations Act. [2, 8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "answer": "The court determined that the business relationship between Eddy Ng and David Wong was in substance a partnership undertaking. [2]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What remedy did the court ultimately grant to the petitioners?",
+      "answer": "The court ordered that Golden Spigot be liquidated and dissolved pursuant to s. 324 of the Business Corporations Act, appointing C.E. Craig & Associates as liquidators. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What procedural step did the parties take following the judgment on the merits?",
+      "answer": "The parties applied to settle the terms of the order flowing from the judgment and for a ruling on costs. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the respondents argue against awarding costs to the petitioners?",
+      "answer": "The respondents argued that the petitioners were not substantially successful and that the claims advanced were complex, leading to a conclusion that costs should not be awarded. [9]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court say about the complexity of the claims in relation to costs?",
+      "answer": "The court noted that while the oppression remedy claims consumed most of the hearing time, it was the just and equitable claim that ultimately succeeded, which was the sole form of substantive relief sought by the petitioners. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What rationale did the court provide for awarding costs to the petitioners despite the dismissal of the oppression remedy?",
+      "answer": "The court found that the petitioners collectively achieved substantial success by obtaining the liquidation order, which was their primary goal, thus justifying the award of costs. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's stance on the relationship between the claims of different petitioners?",
+      "answer": "The court acknowledged that while there were effectively separate groups of petitioners with overlapping yet distinct claims, the focus was on the collective goal of obtaining a liquidation order. [9]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the significance of the court's interpretation of the term 'substantial success'?",
+      "answer": "The court indicated that 'substantial success' means achieving a significant portion of one's goals in the case, rather than strictly meeting a percentage threshold, and emphasized the importance of global assessment of all matters in dispute. [46]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "Which companies were explicitly mentioned in the costs order made by the court?",
+      "answer": "The court awarded costs against all respondents, save for Golden Spigot and Six Mile, indicating that these companies should not be held liable for the costs incurred by the petitioners. [18, 21]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court conclude about the interests of Golden Spigot and Six Mile in the context of the costs order?",
+      "answer": "The court concluded that holding either Golden Spigot or Six Mile liable for costs would potentially erode the value of the petitioners' equitable interests, which would not be just. [20]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "answer": "The evidence showed that while Eddy and David initially intended to be equal partners, David quickly consolidated his position and became the owner of a greater share of the company's equity. [19]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the petitioners propose the order regarding the oppression remedy claim?",
+      "answer": "The petitioners proposed that there be no specific mention of the oppression remedy claim in the order, focusing instead on the liquidation and related provisions. [5]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the respondents submit about the nature of the dispute between the parties?",
+      "answer": "The respondents argued that the dispute was essentially between majority and minority shareholders, which was contested by the petitioners who claimed equal partnership interests. [18]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was Justice Saunders' view on the costs awarded to the petitioners?",
+      "answer": "Justice Saunders found that the petitioners should receive their costs, emphasizing that their success in obtaining a liquidation order was significant despite the dismissal of the oppression remedy claim. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "answer": "The court viewed the additional provisions as premature and stated that there was no clear necessity for such orders at that stage of the liquidation process. [7]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the outcome of the petitioners' claim for relief under s. 227 of the BCA?",
+      "answer": "The application for relief under s. 227 of the BCA was dismissed as per the court's order. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did the court interpret the actions leading to the breakdown of trust between the parties?",
+      "answer": "The court noted that the breakdown of mutual trust and confidence primarily arose from the respondents' refusal to recognize Eddy Ng's role as a partner and their lack of cooperation in realizing the value of his contributions. [17]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "answer": "The court referred to the principle that costs should generally follow the event unless there are reasons to order otherwise, as articulated in leading cases like Gold v. Gold. [11]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court determine regarding the corporate interests of Six Mile in the context of the liquidation?",
+      "answer": "The court determined that Six Mile, as a corporation, had no interest in resisting liquidation since it was merely a holding company for the shareholders' ownership interests. [19]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court conclude about the necessity of the oppression remedy in achieving liquidation?",
+      "answer": "The court concluded that while the oppression remedy was a distinct cause of action, it was not necessary for achieving the liquidation since the petitioners successfully pursued their objective through the just and equitable claim. [16]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the date of the hearing for this case?",
+      "answer": "The hearing for this case took place on June 17, 2025. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who were the liquidators appointed by the court?",
+      "answer": "C.E. Craig & Associates were appointed as liquidators for Golden Spigot. [8]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What section of the Business Corporations Act was the oppression remedy claim based on?",
+      "answer": "The oppression remedy claim was based on section 227 of the Business Corporations Act. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    }
+  ]
+}

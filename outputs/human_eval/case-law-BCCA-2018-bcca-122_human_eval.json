@@ -1,0 +1,101 @@
+{
+  "case": "case-law-BCCA-2018-bcca-122",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 2125616344350235539,
+    "eligible_questions": 30,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/case-law-BCCA-2018-bcca-122_2026-12-09_1454.json",
+      "sha256": "c6b2b8bcf1835b642577fc1ef737f886e9484930fc6be462ce2dd5e8d977155a"
+    },
+    "questions_file": {
+      "file": "outputs/questions/case-law-BCCA-2018-bcca-122_2026-12-09_1454_questions.json",
+      "sha256": "acb9b695fae172b4d329022be0b08d97a9426d8bce9763e23da2afd98e02bc54"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_baseline_run1_answers.json",
+      "sha256": "e276b6310e5b3522989cd9fe351fb3fe96b91bd8892df805f0c26a3aa27e4db9"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_k10_one_hop_run1_answers.json",
+      "sha256": "c0add7086f96bb02816edad25cf52fadffa808351ee03e9accaaf264ee1661ff"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_k10_two_hop_run1_answers.json",
+      "sha256": "33333421aa52448fdfa524361ecd75427e88a2f3b0f5e3c72e06305a14d6c942"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "007",
+      "difficulty": "general-audience",
+      "question": "What did Camarin seek through its third-party proceedings against Aon?",
+      "pgt_answer": "Camarin sought to blame Aon for any misrepresentations or non-disclosure related to the reinsurance policies and for failing to include a 'follow the settlements' clause, which was critical to their claims for coverage.",
+      "pgt_citations": [
+        "[16]"
+      ],
+      "baseline_answer": "Camarin sought to enforce coverage under the Swiss Re reinsurance policies, sought damages on that account, and issued third-party proceedings against the Aon entities blaming the latter for any misrepresentations or non-disclosure that may have occurred and for failing to include a \"follow the settlements\" clause in the policies.",
+      "one_hop_answer": "Camarin sought to enforce coverage under the Swiss Re reinsurance policies, sought damages on that account, and issued third-party proceedings against the Aon entities blaming the latter for any misrepresentations or non-disclosure that may have occurred and for failing to include a \"follow the settlements\" clause in the policies.",
+      "two_hop_answer": "Camarin sought to enforce coverage under the Swiss Re reinsurance policies, sought damages on that account, and issued third-party proceedings against the Aon entities blaming the latter for any misrepresentations or non-disclosure that may have occurred and for failing to include a \"follow the settlements\" clause in the policies."
+    },
+    {
+      "question_id": "020",
+      "difficulty": "legal-expert",
+      "question": "What was the case management judge's conclusion regarding the evidence presented by Aon?",
+      "pgt_answer": "The case management judge concluded that Aon did not demonstrate sufficient evidence of prejudice due to the delay in amending the third party notice, despite the assertion that a key witness had died.",
+      "pgt_citations": [
+        "[39]"
+      ],
+      "baseline_answer": "The case management judge found that all matters contained in the amendments were exhaustively canvassed in evidence and argument at the first trial. Additionally, the judge concluded that any prejudice to the appellants (Aon) was insufficient to justify refusing leave to amend.",
+      "one_hop_answer": "The case management judge concluded that the matters raised by the proposed amendments had already been exhaustively canvassed in earlier proceedings and that any prejudice to the appellants was insufficient to justify refusing leave to amend.",
+      "two_hop_answer": "The case management judge considered Aon's assertion of prejudice but was not persuaded that the amendments would cause sufficient prejudice to warrant refusal."
+    },
+    {
+      "question_id": "021",
+      "difficulty": "legal-expert",
+      "question": "How did the court's decision reflect on the nature of litigation as described in the ruling?",
+      "pgt_answer": "The court emphasized the evolutionary quality of litigation, indicating that there must be flexibility in ensuring that pleadings adapt to changing circumstances, which justified the amendments made by Camarin.",
+      "pgt_citations": [
+        "[23]"
+      ],
+      "baseline_answer": "The court's decision reflected that \"litigation has an evolutionary quality\" and that there must be \"some flexibility in ensuring that pleadings adapt to changing circumstances.\" The court emphasized that the general approach to amendments is \"generous and non-technical\" to permit amendments necessary to determine the real question between the parties, considering the interests of justice. Additionally, the court noted that the policy of non-intervention by the Court of Appeal derives from the need to avoid interrupting \"orderly pre-trial processes in complex cases,\" acknowledging the case management judge's power to \"adjust to evolving circumstances and even to re-visit directions when necessary.\"",
+      "one_hop_answer": "The court's decision reflected that litigation has an \"evolutionary quality\" and requires flexibility to ensure pleadings adapt to changing circumstances, thereby allowing amendments necessary to determine the real question between the parties while considering the interests of justice.",
+      "two_hop_answer": "The court's decision reflected that litigation has an \"evolutionary quality\" and requires flexibility to ensure pleadings adapt to changing circumstances, thereby allowing amendments necessary to determine the real question between the parties while considering the interests of justice."
+    },
+    {
+      "question_id": "022",
+      "difficulty": "general-audience",
+      "question": "What kind of insurance coverage was involved in the case?",
+      "pgt_answer": "The case involved a complicated liability insurance program for McMillan Bloedel Ltd., which included reinsurance policies issued by Swiss Re for the years 1993 and 1995 to 1998, covering claims totaling in excess of $25 million.",
+      "pgt_citations": [
+        "[7]"
+      ],
+      "baseline_answer": "The case involved claims totaling in excess of $25 million on policies of reinsurance issued in the years 1993 and 1995 to 1998. The reinsurance was part of a complicated liability insurance program for McMillan Bloedel Ltd. (\"MB\") and all of its subsidiary or affiliated companies, and applied to \"all operations anywhere in the world\".\n\nThe \"layers\" of the relevant insurance coverage were as follows:\n*   The \"primary\" and \"umbrella/drop-down\" layer of coverage was provided by American Home Assurance Company (\"American Home\"), part of the AIG insurance group.\n*   50% of the American Home layer was then reinsured by Camarin, a captive reinsurance company incorporated in Barbados and an indirect subsidiary of MB.\n*   The Camarin layer of reinsurance was itself wholly reinsured by Swiss Re.\n\nThe dispute also involved the absence of a \"follow the settlements\" clause in the Swiss Re reinsurance policies issued to Camarin for the years 1993 and 1995 to 1998.",
+      "one_hop_answer": "Primary and umbrella insurance coverage, reinsurance coverage, and a \"follow the settlements\" clause.",
+      "two_hop_answer": "Primary and umbrella insurance coverage, reinsurance coverage, and a \"follow the settlements\" clause."
+    },
+    {
+      "question_id": "027",
+      "difficulty": "legal-expert",
+      "question": "What did Aon claim regarding the chambers judge's handling of the amendments?",
+      "pgt_answer": "Aon claimed that the chambers judge erred by allowing amendments in a form different from that for which leave had been sought, arguing that the judge should have reviewed the proposed changes before granting approval.",
+      "pgt_citations": [
+        "[16]"
+      ],
+      "baseline_answer": "Aon claimed that the chambers judge erred in granting the amendment because:\n1.  The amended pleading raises a new cause of action long after the expiry of the applicable limitation period.\n2.  The amendments cause irreparable prejudice because of the long and unexplained delay, specifically depriving Aon of important evidence due to the death of a key witness (Mr. Russ Fountain) and faded memories of other witnesses.\n3.  The chambers judge erred in concluding that the subject matter of the amendments had been canvassed in the previous trial.\n4.  The chambers judge erred in law and principle by allowing Camarin to file the amended pleading in a form different from that for which leave had been sought, without reviewing the proposed changes to the pleading in Schedule B before granting leave.",
+      "one_hop_answer": "Aon claimed that the chambers judge erred in granting the amendment because the amended pleading raises a new cause of action long after the expiry of the applicable limitation period and because a key witness has passed away, depriving Aon of important evidence. Additionally, Aon argued that the chambers judge should have reviewed Camarin's proposed changes to the pleading in Schedule B before granting leave to make those changes.",
+      "two_hop_answer": "Aon claimed that the chambers judge erred in granting the amendment because the amended pleading raises a new cause of action long after the expiry of the applicable limitation period and because a key witness has passed away, depriving Aon of important evidence. Additionally, Aon argued that the chambers judge should have reviewed Camarin's proposed changes to the pleading in Schedule B before granting leave to make those changes."
+    }
+  ]
+}

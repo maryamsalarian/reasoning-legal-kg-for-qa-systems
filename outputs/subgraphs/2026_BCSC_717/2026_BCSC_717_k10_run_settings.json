@@ -1,0 +1,111 @@
+{
+  "script_version": "2.0.0",
+  "run_date": "2026-12-15T10:55:54-05:00",
+  "case": "2026_BCSC_717",
+  "top_k": 10,
+  "inputs": {
+    "kg_file": "outputs/kgs/2026_BCSC_717.json",
+    "kg_sha256": "cf37eb8e07625459188b95bee14915fcb8949f017b49366230ccc652d9e3d5f5",
+    "questions_file": "outputs/questions/2026_BCSC_717_2026-12-09_1533_questions.json",
+    "questions_sha256": "fd681444624b6c86db52efb29669e37fdbd47fa5eba2e522680309c7b3d3f48c"
+  },
+  "embedding": {
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "dimension": 4096,
+    "query_instruction": "Given a question about a court case, retrieve knowledge graph triples from that case that answer the question",
+    "query_template": "Instruct: {instruction}\nQuery:{question}",
+    "documents_have_instruction": false,
+    "similarity": "cosine (L2-normalized vectors)",
+    "new_embeddings_this_run": 319,
+    "cached_embeddings_total": 319
+  },
+  "linking": {
+    "ngram_lengths": "1 to full question length",
+    "stopwords": "NLTK 3.10.4 English (198 words); n-grams starting or ending with one are skipped",
+    "single_word_match": "exact whole word",
+    "multi_word_match": "rapidfuzz partial_ratio >= 85, labels at least as long as the n-gram",
+    "label_cleaning": "paragraph citations [..] and '(not independently verified)' removed",
+    "disambiguation": "largest-gap cut; keep all if <= 2 candidates or largest gap < 2.0 x average gap",
+    "linked_node_cap": null,
+    "fallback": "all triples of the KG scored when no n-gram matches"
+  },
+  "conditions": {
+    "one_hop": "one-hop triples around linked nodes (both directions, stored direction kept), ranked by cosine similarity to the question; top 10; ties by relation id",
+    "two_hop": "walk the one_hop ranking; each selected triple on a Figure 2 path brings its best-scoring path partner right after it; stop at 10 triples",
+    "two_hop_paths": "P1 Source->Rule->Conclusion, P2 Source->Rule->Fact, P3 Source->Rule->Issue, P4 Rule->Fact->Issue; Source = CitedCase, Statute or Regulation; DERIVES_FROM and ARISES_FROM read in reverse for traversal only",
+    "partner_rules": {
+      "DERIVES_FROM": [
+        {
+          "shared_node": "s",
+          "partner_relation": "LEADS_TO",
+          "path": "P1 Source->Rule->Conclusion"
+        },
+        {
+          "shared_node": "s",
+          "partner_relation": "APPLIED_TO",
+          "path": "P2 Source->Rule->Fact"
+        },
+        {
+          "shared_node": "s",
+          "partner_relation": "ADDRESSES",
+          "path": "P3 Source->Rule->Issue"
+        }
+      ],
+      "LEADS_TO": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P1 Source->Rule->Conclusion"
+        }
+      ],
+      "APPLIED_TO": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P2 Source->Rule->Fact"
+        },
+        {
+          "shared_node": "o",
+          "partner_relation": "ARISES_FROM",
+          "path": "P4 Rule->Fact->Issue"
+        }
+      ],
+      "ADDRESSES": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P3 Source->Rule->Issue"
+        }
+      ],
+      "ARISES_FROM": [
+        {
+          "shared_node": "o",
+          "partner_relation": "APPLIED_TO",
+          "path": "P4 Rule->Fact->Issue"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "nodes": 88,
+    "triples": 215,
+    "questions": 30,
+    "fallback_questions": [
+      "005"
+    ],
+    "median_linked_nodes": 13.5,
+    "median_candidates": 64.0,
+    "questions_with_fewer_than_k_candidates": [
+      "013"
+    ],
+    "two_hop_partners_by_path": {
+      "P1 Source->Rule->Conclusion": 9,
+      "P2 Source->Rule->Fact": 3,
+      "P3 Source->Rule->Issue": 12,
+      "P4 Rule->Fact->Issue": 98
+    },
+    "two_hop_triples_not_in_one_hop": 69
+  }
+}

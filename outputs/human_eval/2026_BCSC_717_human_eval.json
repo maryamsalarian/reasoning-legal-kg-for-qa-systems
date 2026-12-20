@@ -1,0 +1,101 @@
+{
+  "case": "2026_BCSC_717",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 15361203103992487984,
+    "eligible_questions": 30,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/2026_BCSC_717_2026-12-09_1533.json",
+      "sha256": "60de1d98566e6df702dd131d9b9ef82f1eb1c22a9ff48ca9fd86fb50ec7c81d2"
+    },
+    "questions_file": {
+      "file": "outputs/questions/2026_BCSC_717_2026-12-09_1533_questions.json",
+      "sha256": "fd681444624b6c86db52efb29669e37fdbd47fa5eba2e522680309c7b3d3f48c"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_baseline_run1_answers.json",
+      "sha256": "df228419a330e42797b7186951737830c2288f33d0d2aee0aba07aee3e1ce4b8"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_k10_one_hop_run1_answers.json",
+      "sha256": "1358274017887ca8dbdabb5b2fef185b84395ee0ec66bfb6a568027bb7918e70"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_k10_two_hop_run1_answers.json",
+      "sha256": "f9cc6c315daa7b628933a3f8412d32ba0625f6c49f754e491bbf72facdf61d21"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "004",
+      "difficulty": "general-audience",
+      "question": "What prompted the petitioner to file a petition regarding the property?",
+      "pgt_answer": "In or about the spring of 2021, Ms. Akalirai requested that the petitioner return the property to her. The petitioner had concerns about its ability to return the property, which prompted the petition.",
+      "pgt_citations": [
+        "[5]"
+      ],
+      "baseline_answer": "Ms. Akalirai requested that the petitioner return the property to her in or about the spring of 2021. The petitioner had concerns about its ability to return the property to Ms. Akalirai, which prompted the petition.",
+      "one_hop_answer": "Ms. Akalirai requested that the petitioner return the property to her in or about the spring of 2021.",
+      "two_hop_answer": "Ms. Akalirai requested that the petitioner return the property to her in or about the spring of 2021."
+    },
+    {
+      "question_id": "006",
+      "difficulty": "general-audience",
+      "question": "On what basis did Ms. Akalirai argue that the gift was invalid?",
+      "pgt_answer": "Ms. Akalirai submitted that the gift was invalid as being made under duress. Initially, she also pleaded undue influence or lack of mental capacity, but she relied solely on duress as invalidating the gift as of the hearing date.",
+      "pgt_citations": [
+        "[7]"
+      ],
+      "baseline_answer": "Ms. Akalirai argued that the gift was invalid on the basis of duress. Although she initially pleaded that the gift was invalid on the basis of undue influence or lack of mental capacity, she relied solely on duress as invalidating the gift by the time of the hearing.",
+      "one_hop_answer": "Ms. Akalirai argued that the gift was invalid on the basis of duress. Although she initially pleaded that the gift was invalid on the basis of undue influence or lack of mental capacity, she relied solely on duress as invalidating the gift at the hearing.",
+      "two_hop_answer": "Ms. Akalirai argued that the gift was invalid on the basis of duress. Although she initially pleaded that the gift was invalid on the basis of undue influence or lack of mental capacity, she relied solely on duress as invalidating the gift at the time of the hearing."
+    },
+    {
+      "question_id": "014",
+      "difficulty": "legal-expert",
+      "question": "What is the burden of proof concerning the defense of duress?",
+      "pgt_answer": "The burden of proving the defense of duress lies on the party asserting it, meaning Ms. Akalirai had the responsibility to prove her claim of duress.",
+      "pgt_citations": [
+        "[24]"
+      ],
+      "baseline_answer": "The burden of proving the defence of duress lies on the party asserting it.",
+      "one_hop_answer": "The burden of proving the defense of duress lies on the party asserting it.",
+      "two_hop_answer": "The burden of proving the defense of duress lies on the party asserting it."
+    },
+    {
+      "question_id": "017",
+      "difficulty": "legal-expert",
+      "question": "What did the court say about Ms. Akalirai's need for independent legal advice?",
+      "pgt_answer": "The court noted that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, and the legal documents were fully explained to her by her lawyer.",
+      "pgt_citations": [
+        "[25]"
+      ],
+      "baseline_answer": "The court found as a fact that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer. The court noted that she was specifically advised to take her time about making a decision and to get independent legal advice during a meeting at her daughter's home. Furthermore, the court stated that the legal documents were fully explained to her by her lawyer, Mr. Murtaza, and that she signed the documents knowing their full legal effect. The court concluded that she entered into the deed of gift and transfer of her own free will.",
+      "one_hop_answer": "The court found that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, which was fully explained to her by her lawyer, Mr. Murtaza. The court noted that she was advised to take her time and obtain independent legal advice, and she signed a certificate confirming the documents were thoroughly reviewed with her. The court held that this independent advice supported her voluntary consent and was a factor in determining that there was no duress.",
+      "two_hop_answer": "The court found that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, as she was specifically advised to do so at a meeting at her daughter's home. The court noted that the legal documents were fully explained to her by her lawyer, Mr. Murtaza, and that she signed a certificate of independent legal advice confirming the documents were thoroughly reviewed with her. The court held that this independent advice, combined with the fact that she entered into the deed of gift of her own free will, meant she did not appear to sign as a result of undue stress, fear, duress, improper understanding, undue influence, or false inducement."
+    },
+    {
+      "question_id": "025",
+      "difficulty": "legal-expert",
+      "question": "What aspect of Ms. Akalirai's mental health at the time of the donation was emphasized in the affidavits?",
+      "pgt_answer": "The affidavits emphasized that Ms. Akalirai was in a vulnerable mental state due to the tragic circumstances surrounding her grandson's death, affecting her ability to make informed decisions.",
+      "pgt_citations": [
+        "[11]"
+      ],
+      "baseline_answer": "Ms. Akalirai's affidavits emphasized that she was not in a \"sound mental state\" at the time of the donation. Specifically, she attributed this lack of sound mental state to the tragic murder of her grandson in January 2013, which left her in a \"vulnerable mental state\" and unable to make well-informed decisions. She further stated that between June 2016 and May 2018 she was not in a sound mental state, and that at the time of the transfer she was 86 years of age and in no position mentally or emotionally to make decisions regarding her home.",
+      "one_hop_answer": "Ms. Akalirai's mental health was emphasized as being in a \"vulnerable mental state\" and not in a \"sound mental state\" at the time of the donation, due to the tragic murder of her grandson in January 2013. She deposed that she was unable to make well-informed decisions, lacked the ability to comprehend the documents she signed, and was in no position mentally or emotionally to make decisions regarding her home.",
+      "two_hop_answer": "Ms. Akalirai's mental health was emphasized as being in a \"vulnerable mental state\" and not in a \"sound mental state\" at the time of the donation, due to the tragic murder of her grandson in January 2013. She also stated she was 86 years of age, lacked the ability to comprehend the documents she signed, and was in no position mentally or emotionally to make decisions regarding her home."
+    }
+  ]
+}

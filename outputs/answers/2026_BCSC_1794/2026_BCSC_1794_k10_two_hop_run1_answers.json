@@ -1,0 +1,759 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_1794",
+    "condition": "two_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_1794.txt",
+    "document_sha256": "140749289423271c63fc8dc71e3d660a4edfbfe77ecf4f5f4912defe1e527623",
+    "questions_file": "outputs/questions/2026_BCSC_1794_2026-12-04_0941_questions.json",
+    "questions_sha256": "fa8825bbf5a54451497b227492d07fee0282ce33a9bdaeb7745be2cb303080e3",
+    "subgraph_file": "outputs/subgraphs/2026_BCSC_1794/2026_BCSC_1794_k10_subgraph.json",
+    "subgraph_sha256": "5e9eb1b604044c565c830afac72f3f17f38c89b47ce99a263fd0e5ab089a157c",
+    "triple_list": "two_hop",
+    "started": "2026-12-15T11:22:47-05:00",
+    "updated": "2026-12-15T11:23:23-05:00",
+    "totals": {
+      "prompt_tokens": 106098,
+      "completion_tokens": 1680,
+      "cached_tokens": null,
+      "estimated_cost": 0.010862
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the main issue in the case of Morton v Union of BC Indian Chiefs?",
+      "answer": "The main issue in the case was whether the Union of BC Indian Chiefs (UBCIC) was entitled to costs on a full indemnity basis under section 7(1) of the Protection of Public Participation Act (PPPA) following the dismissal of Pat Morton's defamation claim against the UBCIC.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4378,
+        "completion_tokens": 63,
+        "cached_tokens": null,
+        "estimated_cost": 0.00044725000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_001",
+        "REL_010",
+        "REL_009",
+        "REL_008",
+        "REL_108",
+        "REL_170",
+        "REL_115",
+        "REL_193",
+        "REL_006",
+        "REL_007"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"Canadian Charter of Rights and Freedoms, section 2(b); freedom of expression.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(b); public-interest weighing.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(a); merits and valid defence requirements.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"Protection of Public Participation Act, SBC 2019, c 3.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n\nQuestion: What was the main issue in the case of Morton v Union of BC Indian Chiefs?",
+      "answered_at": "2026-12-15T11:22:49-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was the outcome of the UBCIC's application to dismiss Ms. Morton's claim?",
+      "answer": "The court granted the UBCIC's application and dismissed Ms. Morton's defamation claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4340,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043685
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_001",
+        "REL_108",
+        "REL_171",
+        "REL_008",
+        "REL_159",
+        "REL_104",
+        "REL_007",
+        "REL_211",
+        "REL_091",
+        "REL_154"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(a); merits and valid defence requirements.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"UBCIC entitled to full indemnity costs of dismissal application, costs application and proceeding. Resolves LI_012. Para 43.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n\nQuestion: What was the outcome of the UBCIC's application to dismiss Ms. Morton's claim?",
+      "answered_at": "2026-12-15T11:22:49-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What legal provision did the UBCIC rely on to seek dismissal of the claim?",
+      "answer": "The UBCIC relied on the Protection of Public Participation Act, SBC 2019, c 3 [PPPA].",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4213,
+        "completion_tokens": 29,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042564999999999997
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_154",
+        "REL_023",
+        "REL_142",
+        "REL_038",
+        "REL_130",
+        "REL_043",
+        "REL_161",
+        "REL_104",
+        "REL_211",
+        "REL_091"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"UBCIC entitled to full indemnity costs of dismissal application, costs application and proceeding. Resolves LI_012. Para 43.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n\nQuestion: What legal provision did the UBCIC rely on to seek dismissal of the claim?",
+      "answered_at": "2026-12-15T11:22:50-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What costs were awarded to the UBCIC following the dismissal of the claim?",
+      "answer": "The UBCIC was awarded costs on the application and in the proceeding, assessed as costs on a full indemnity basis.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4209,
+        "completion_tokens": 26,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004248
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_211",
+        "REL_091",
+        "REL_248",
+        "REL_124",
+        "REL_125",
+        "REL_056",
+        "REL_134",
+        "REL_038",
+        "REL_208",
+        "REL_058"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"UBCIC entitled to full indemnity costs of dismissal application, costs application and proceeding. Resolves LI_012. Para 43.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Full indemnity costs may encompass dismissal application, costs determination and proceeding. Para 43.\", \"LEADS_TO\", \"UBCIC entitled to full indemnity costs of dismissal application, costs application and proceeding. Resolves LI_012. Para 43.\")\n(\"Full indemnity costs may encompass dismissal application, costs determination and proceeding. Para 43.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"APPLIED_TO\", \"UBCIC applied under PPPA to dismiss the action. Para 3.\")\n(\"Whether SLAPP indicia are mandatory for costs discretion.\", \"ARISES_FROM\", \"UBCIC applied under PPPA to dismiss the action. Para 3.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Full indemnity costs may encompass dismissal application, costs determination and proceeding. Para 43.\", \"APPLIED_TO\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Scope and assessment basis of recoverable costs.\", \"ARISES_FROM\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n\nQuestion: What costs were awarded to the UBCIC following the dismissal of the claim?",
+      "answered_at": "2026-12-15T11:22:51-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What factors does the court consider when assessing costs under the PPPA?",
+      "answer": "The court considers the following factors when assessing costs under the Protection of Public Participation Act (PPPA):\n\n1.  Considerations which guide the exercise of discretion for costs in other civil proceedings.\n2.  Any determinations made under sections 4(2)(a) and (b) of the PPPA.\n3.  Any findings made as to the motivation of the parties.\n4.  The manner in which the parties have conducted the proceedings.\n\nAdditionally, the court may consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation (SLAPP), though it is not required to do so. The assessment must be fair and reasonable, having regard to all relevant factors, including the legislation.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4367,
+        "completion_tokens": 150,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045920000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_004",
+        "REL_009",
+        "REL_097",
+        "REL_067",
+        "REL_003",
+        "REL_007",
+        "REL_002",
+        "REL_096",
+        "REL_068",
+        "REL_008"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231; PPPA costs factors.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(b); public-interest weighing.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"ADDRESSES\", \"Whether public-interest weighing under s 4(2)(b) supports full indemnity costs.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Fortress Real Developments Inc. v Rabidoux, 2018 ONCA 686; discretionary costs factors.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231; PPPA costs factors.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"ADDRESSES\", \"Whether party motivations support presumptive costs.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(a); merits and valid defence requirements.\")\n\nQuestion: What factors does the court consider when assessing costs under the PPPA?",
+      "answered_at": "2026-12-15T11:22:53-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "How did Ms. Morton argue against the presumptive costs order?",
+      "answer": "Ms. Morton argued against the presumptive costs order based on three main positions:\n\n1.  **Assertions of Fact:** She argued that the proceeding involved serious allegations affecting her personal and professional reputation, that the Defendant did not need to identify her, her husband, or her son's business in the impugned statement, and that she raised legitimate and arguable issues regarding defamatory meaning, reputational harm, and false factual allegations.\n2.  **Assertions of Law:** She argued that the Protection of Public Participation Act (PPPA) was aimed at suppressing debate and participation, and that she was a private individual not participating in a public debate or campaign who had no opportunity to respond to the allegations.\n3.  **Alleged Financial Hardship:** She claimed that a full indemnity costs order would create significant financial hardship for her, citing that her only pensions were from Canada Pension and Old Age Pension.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4144,
+        "completion_tokens": 188,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004426000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_015",
+        "REL_127",
+        "REL_059",
+        "REL_139",
+        "REL_184",
+        "REL_040",
+        "REL_135",
+        "REL_097",
+        "REL_137",
+        "REL_057"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Scope and assessment basis of recoverable costs.\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"No explicit finding regarding Morton's motivation. Para 39.\")\n(\"Whether SLAPP indicia are mandatory for costs discretion.\", \"ARISES_FROM\", \"No explicit finding regarding Morton's motivation. Para 39.\")\n\nQuestion: How did Ms. Morton argue against the presumptive costs order?",
+      "answered_at": "2026-12-15T11:22:57-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What evidence did Ms. Morton provide to support her claim of financial hardship?",
+      "answer": "Ms. Morton provided only an unsworn statement in her reply submissions claiming that her only pensions are from Canada Pension and Old Age Pension. The court found this assertion unsupported by evidence.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4153,
+        "completion_tokens": 38,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042100000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_179",
+        "REL_035",
+        "REL_180",
+        "REL_036",
+        "REL_181",
+        "REL_037",
+        "REL_080",
+        "REL_110",
+        "REL_233",
+        "REL_234"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Morton alleged significant financial hardship. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Morton alleged significant financial hardship. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Pension assertion was unsworn and unsupported. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Pension assertion was unsworn and unsupported. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Land title and assessment showed jointly owned mortgage-free property assessed at $695,000 in 2026. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Land title and assessment showed jointly owned mortgage-free property assessed at $695,000 in 2026. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"ADDRESSES\", \"Whether financial hardship is established, assuming relevance.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"LEADS_TO\", \"Financial hardship not established; legal relevance expressly undecided. Resolves LI_006. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"LEADS_TO\", \"Presumptive full indemnity costs appropriate; no sufficient grounds for departure. Resolves LI_001. Paras 28, 42.\")\n\nQuestion: What evidence did Ms. Morton provide to support her claim of financial hardship?",
+      "answered_at": "2026-12-15T11:22:58-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What did the court find regarding the causal link between the UBCIC's statement and Ms. Morton's alleged harm?",
+      "answer": "The court found that there was no causal link between the Impugned Statement and the alleged harm to Ms. Morton's reputation. The court concluded that there was no or little evidence that Ms. Morton suffered any harm in the forms alleged (reputational harm, emotional distress, and business losses) and ultimately determined that she had incurred \"negligible (if any) harm\" as a result of the statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4251,
+        "completion_tokens": 85,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043785000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_106",
+        "REL_164",
+        "REL_159",
+        "REL_104",
+        "REL_154",
+        "REL_023",
+        "REL_163",
+        "REL_055",
+        "REL_130",
+        "REL_043"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Whether party motivations support presumptive costs.\", \"ARISES_FROM\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n\nQuestion: What did the court find regarding the causal link between the UBCIC's statement and Ms. Morton's alleged harm?",
+      "answered_at": "2026-12-15T11:22:59-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "Was Ms. Morton's son found to have suffered business losses due to the Impugned Statement?",
+      "answer": "No, Ms. Morton's son was not found to have suffered any business loss as a result of the Impugned Statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4206,
+        "completion_tokens": 27,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042465000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_022",
+        "REL_167",
+        "REL_164",
+        "REL_012",
+        "REL_153",
+        "REL_101",
+        "REL_160",
+        "REL_104",
+        "REL_016",
+        "REL_145"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Son suffered no business loss attributable to statement. Para 16.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"Son suffered no business loss attributable to statement. Para 16.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Son suffered no business loss attributable to statement. Para 16.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Morton asserted serious allegations affecting personal and professional reputation. Para 12(a).\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Morton asserted serious allegations affecting personal and professional reputation. Para 12(a).\")\n\nQuestion: Was Ms. Morton's son found to have suffered business losses due to the Impugned Statement?",
+      "answered_at": "2026-12-15T11:23:00-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What was the importance of the UBCIC's motivations in the court's decision?",
+      "answer": "The UBCIC's motivations were important because the court found that the UBCIC had a \"legal, social, or moral duty\" to communicate with the Council about its honestly held concerns regarding the dissemination of misinformation harmful to residential school survivors and their families. This motivation, combined with the UBCIC's history of activism and advocacy in the public interest, weighed in favor of the appropriateness of the presumptive costs order under the Protection of Public Participation Act.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4223,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043655000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_130",
+        "REL_023",
+        "REL_133",
+        "REL_043",
+        "REL_134",
+        "REL_096",
+        "REL_154",
+        "REL_101",
+        "REL_144",
+        "REL_055"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231; PPPA costs factors.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Whether party motivations support presumptive costs.\", \"ARISES_FROM\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n\nQuestion: What was the importance of the UBCIC's motivations in the court's decision?",
+      "answered_at": "2026-12-15T11:23:02-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What was the court's conclusion regarding the appropriateness of the presumptive costs order?",
+      "answer": "The court concluded that the presumptive costs order under s 7(1) of the Protection of Public Participation Act is appropriate and that there were no sufficient grounds to deviate from it.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4209,
+        "completion_tokens": 39,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042675000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_060",
+        "REL_091",
+        "REL_111",
+        "REL_185",
+        "REL_015",
+        "REL_127",
+        "REL_112",
+        "REL_236",
+        "REL_210",
+        "REL_186"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"ADDRESSES\", \"Whether presumptive full indemnity costs are inappropriate under s 7(1).\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"Offer explained lack of causal evidence made dismissal and full indemnity costs likely. Para 32.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"LEADS_TO\", \"Presumptive full indemnity costs appropriate; no sufficient grounds for departure. Resolves LI_001. Paras 28, 42.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"Presumptive full indemnity costs appropriate; no sufficient grounds for departure. Resolves LI_001. Paras 28, 42.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"Court found settlement rationale accurate. Para 33.\")\n\nQuestion: What was the court's conclusion regarding the appropriateness of the presumptive costs order?",
+      "answered_at": "2026-12-15T11:23:03-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "Did the court find any merit in Ms. Morton's assertions regarding the PPPA suppressing debate?",
+      "answer": "No, the court found no merit in Ms. Morton's assertions regarding the PPPA suppressing debate. The court concluded that her misunderstanding of the purpose or scope of the PPPA was irrelevant to the analysis and that her assertion that the Act was aimed at \"suppressing debate and participation\" was not persuasive.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4298,
+        "completion_tokens": 62,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043910000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_170",
+        "REL_027",
+        "REL_169",
+        "REL_108",
+        "REL_010",
+        "REL_008",
+        "REL_026",
+        "REL_009",
+        "REL_006",
+        "REL_001"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Whether misunderstanding PPPA justifies departure.\", \"ARISES_FROM\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Morton misunderstood PPPA purpose. Para 20(a).\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"Canadian Charter of Rights and Freedoms, section 2(b); freedom of expression.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(a); merits and valid defence requirements.\")\n(\"Whether misunderstanding PPPA justifies departure.\", \"ARISES_FROM\", \"Morton misunderstood PPPA purpose. Para 20(a).\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(b); public-interest weighing.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"Protection of Public Participation Act, SBC 2019, c 3.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n\nQuestion: Did the court find any merit in Ms. Morton's assertions regarding the PPPA suppressing debate?",
+      "answered_at": "2026-12-15T11:23:04-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What was included in the UBCIC's settlement offer to Ms. Morton?",
+      "answer": "The UBCIC's settlement offer included an explanation of their rationale, stating that the offer was generous because the Union was very likely to succeed in having the claim dismissed and that there was no basis for the Court to deviate from the presumption that Ms. Morton would pay full indemnity costs. The offer also noted that Ms. Morton had tendered no evidence of a causal connection between any damages suffered and the Union's letter, and that her claim would almost certainly be dismissed based on the lack of harm and the value of the Union's freedom of expression.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4338,
+        "completion_tokens": 113,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045075000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_134",
+        "REL_038",
+        "REL_142",
+        "REL_099",
+        "REL_001",
+        "REL_011",
+        "REL_159",
+        "REL_182",
+        "REL_111",
+        "REL_007"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"DERIVES_FROM\", \"Hobbs v Warner, 2021 BCCA 290; fair and reasonable discretion.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n\nQuestion: What was included in the UBCIC's settlement offer to Ms. Morton?",
+      "answered_at": "2026-12-15T11:23:07-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What did the court determine about the public interest in this case?",
+      "answer": "The court determined that there was a \"high public interest\" in protecting the Union of BC Indian Chiefs' expression, which outweighed the \"negligible (if any) harm\" that the plaintiff may have incurred as a result of the impugned statement. This conclusion was based on the fact that the letter and statement constituted participation in political decision-making and fell squarely within the core values most deserving of protection under the Charter.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4201,
+        "completion_tokens": 87,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043315000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_197",
+        "REL_048",
+        "REL_189",
+        "REL_113",
+        "REL_084",
+        "REL_117",
+        "REL_237",
+        "REL_239",
+        "REL_118",
+        "REL_168"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Public interest outweighing harm supports presumptive costs. Paras 36–38.\", \"APPLIED_TO\", \"High public interest in protecting expression outweighed negligible harm. Para 36.\")\n(\"Whether public-interest weighing under s 4(2)(b) supports full indemnity costs.\", \"ARISES_FROM\", \"High public interest in protecting expression outweighed negligible harm. Para 36.\")\n(\"Under s 4(2)(b), harm must be sufficiently serious that public interest in continuing outweighs protection of expression.\", \"APPLIED_TO\", \"High public interest in protecting expression outweighed negligible harm. Para 36.\")\n(\"Under s 4(2)(b), harm must be sufficiently serious that public interest in continuing outweighs protection of expression.\", \"DERIVES_FROM\", \"PPPA section 4(2)(b); public-interest weighing.\")\n(\"Public interest outweighing harm supports presumptive costs. Paras 36–38.\", \"ADDRESSES\", \"Whether public-interest weighing under s 4(2)(b) supports full indemnity costs.\")\n(\"Public interest outweighing harm supports presumptive costs. Paras 36–38.\", \"DERIVES_FROM\", \"PPPA section 4(2)(b); public-interest weighing.\")\n(\"Under s 4(2)(b), harm must be sufficiently serious that public interest in continuing outweighs protection of expression.\", \"LEADS_TO\", \"High public interest and negligible harm support full indemnity costs. Resolves LI_009. Paras 36–38.\")\n(\"Public interest outweighing harm supports presumptive costs. Paras 36–38.\", \"LEADS_TO\", \"High public interest and negligible harm support full indemnity costs. Resolves LI_009. Paras 36–38.\")\n(\"Public interest outweighing harm supports presumptive costs. Paras 36–38.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"High public interest in protecting expression outweighed negligible harm. Para 36.\")\n\nQuestion: What did the court determine about the public interest in this case?",
+      "answered_at": "2026-12-15T11:23:08-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "How did the court view Ms. Morton's participation in public debate regarding residential schools?",
+      "answer": "The court viewed Ms. Morton's assertion that she was not participating in public debate or campaign as disingenuous and not credible. The court found that she had publicly expressed her views regarding residential schools through Facebook posts, the distribution of a book (including to a local school), and public comments at a meeting, which placed her within the context of an ongoing national dialogue on the issue.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4286,
+        "completion_tokens": 78,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004403
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_010",
+        "REL_174",
+        "REL_030",
+        "REL_170",
+        "REL_027",
+        "REL_159",
+        "REL_104",
+        "REL_193",
+        "REL_115",
+        "REL_160"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"Canadian Charter of Rights and Freedoms, section 2(b); freedom of expression.\")\n(\"Actual public expression may contradict claimed nonparticipation. Paras 22–24.\", \"APPLIED_TO\", \"Morton publicly expressed views through Facebook, book distribution including to a school, and April 2 meeting comments. Para 22.\")\n(\"Whether asserted private status and nonparticipation justify departure.\", \"ARISES_FROM\", \"Morton publicly expressed views through Facebook, book distribution including to a school, and April 2 meeting comments. Para 22.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Whether misunderstanding PPPA justifies departure.\", \"ARISES_FROM\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n\nQuestion: How did the court view Ms. Morton's participation in public debate regarding residential schools?",
+      "answered_at": "2026-12-15T11:23:10-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What did the court conclude about the validity of the UBCIC's defenses?",
+      "answer": "The court concluded that the UBCIC had valid defences of justification, fair comment, and qualified privilege.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4235,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042695000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_130",
+        "REL_023",
+        "REL_161",
+        "REL_043",
+        "REL_154",
+        "REL_101",
+        "REL_163",
+        "REL_104",
+        "REL_133",
+        "REL_096"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231; PPPA costs factors.\")\n\nQuestion: What did the court conclude about the validity of the UBCIC's defenses?",
+      "answered_at": "2026-12-15T11:23:11-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What was the nature of the statement made by UBCIC that led to the defamation claim?",
+      "answer": "The statement was a letter sent by the Union of BC Indian Chiefs (UBCIC) to Quesnel's mayor and council on April 2, 2024, which protested Pat Morton's purchase and distribution of a book that the UBCIC denounced as promoting residential school denialism.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4265,
+        "completion_tokens": 62,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004358
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_163",
+        "REL_104",
+        "REL_161",
+        "REL_023",
+        "REL_159",
+        "REL_011",
+        "REL_154",
+        "REL_043",
+        "REL_130",
+        "REL_092"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n\nQuestion: What was the nature of the statement made by UBCIC that led to the defamation claim?",
+      "answered_at": "2026-12-15T11:23:12-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "How did the court evaluate Ms. Morton's arguments regarding her reputational harm?",
+      "answer": "The court evaluated Ms. Morton's arguments regarding her reputational harm by finding that no causal link existed between the Impugned Statement and the alleged harm. The court concluded there was no or little evidence that Ms. Morton suffered any harm in the forms alleged, ultimately determining she had incurred \"negligible (if any) harm\" as a result of the statement. Consequently, the court rejected her assertion that the proceeding involved serious allegations affecting her personal and professional reputation.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4201,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043435000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_164",
+        "REL_012",
+        "REL_145",
+        "REL_016",
+        "REL_160",
+        "REL_104",
+        "REL_147",
+        "REL_018",
+        "REL_174",
+        "REL_030"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Morton asserted serious allegations affecting personal and professional reputation. Para 12(a).\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Morton asserted serious allegations affecting personal and professional reputation. Para 12(a).\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"Morton sued for defamation alleging reputational harm, emotional distress and business losses. Para 2.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Morton asserted legitimate arguable defamation issues. Para 12(c).\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Morton asserted legitimate arguable defamation issues. Para 12(c).\")\n(\"Actual public expression may contradict claimed nonparticipation. Paras 22–24.\", \"APPLIED_TO\", \"Morton publicly expressed views through Facebook, book distribution including to a school, and April 2 meeting comments. Para 22.\")\n(\"Whether asserted private status and nonparticipation justify departure.\", \"ARISES_FROM\", \"Morton publicly expressed views through Facebook, book distribution including to a school, and April 2 meeting comments. Para 22.\")\n\nQuestion: How did the court evaluate Ms. Morton's arguments regarding her reputational harm?",
+      "answered_at": "2026-12-15T11:23:14-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "What was the role of the Dismissal Reasons in the court's judgment on costs?",
+      "answer": "The Dismissal Reasons were read in conjunction with the costs judgment, and the court adopted the defined terms from the Dismissal Reasons. Additionally, the legal and factual findings made in the Dismissal Reasons informed the court's assessment of whether the presumptive full indemnity costs order was appropriate.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4210,
+        "completion_tokens": 61,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043015
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_126",
+        "REL_091",
+        "REL_127",
+        "REL_015",
+        "REL_208",
+        "REL_058",
+        "REL_060",
+        "REL_211",
+        "REL_061",
+        "REL_210"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"APPLIED_TO\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Full indemnity costs may encompass dismissal application, costs determination and proceeding. Para 43.\", \"APPLIED_TO\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Scope and assessment basis of recoverable costs.\", \"ARISES_FROM\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"ADDRESSES\", \"Whether presumptive full indemnity costs are inappropriate under s 7(1).\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"UBCIC entitled to full indemnity costs of dismissal application, costs application and proceeding. Resolves LI_012. Para 43.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"ADDRESSES\", \"Scope and assessment basis of recoverable costs.\")\n(\"Successful dismissal applicant presumptively receives full indemnity costs unless inappropriate. Para 6.\", \"LEADS_TO\", \"Presumptive full indemnity costs appropriate; no sufficient grounds for departure. Resolves LI_001. Paras 28, 42.\")\n\nQuestion: What was the role of the Dismissal Reasons in the court's judgment on costs?",
+      "answered_at": "2026-12-15T11:23:15-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What did the court say about the necessity of naming Ms. Morton in the UBCIC's statement?",
+      "answer": "The court concluded that naming Ms. Morton was necessary because the UBCIC's letter was specifically written in response to what the UBCIC perceived as the Council's promotion of the book, and the fact that Ms. Morton is the mayor's wife tied her to the Council, making that relationship \"directly relevant to the view that Council promoted the book.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4362,
+        "completion_tokens": 73,
+        "cached_tokens": null,
+        "estimated_cost": 0.00044715000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_108",
+        "REL_170",
+        "REL_001",
+        "REL_159",
+        "REL_011",
+        "REL_163",
+        "REL_104",
+        "REL_193",
+        "REL_115",
+        "REL_008"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Morton asserted private status and lack of public debate participation. Para 20(b).\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"APPLIED_TO\", \"UBCIC had legal, social or moral duty to communicate honestly held concerns. Para 40.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"APPLIED_TO\", \"UBCIC sent a letter to Quesnel mayor and council on April 2, 2024 protesting Morton's purchase and distribution of a book UBCIC characterized as promoting residential school denialism. Para 1.\")\n(\"Political decision-making expression engages core Charter s 2(b) values. Para 37.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"REFERENCES\", \"PPPA section 4(2)(a); merits and valid defence requirements.\")\n\nQuestion: What did the court say about the necessity of naming Ms. Morton in the UBCIC's statement?",
+      "answered_at": "2026-12-15T11:23:17-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court conclude about the significance of Ms. Morton's failure to respond to the settlement offer?",
+      "answer": "The court concluded that the UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond \"militate against deviating from the presumptive costs award.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4140,
+        "completion_tokens": 37,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004195500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_040",
+        "REL_135",
+        "REL_184",
+        "REL_111",
+        "REL_032",
+        "REL_176",
+        "REL_042",
+        "REL_186",
+        "REL_033",
+        "REL_177"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"Morton did not respond to settlement offer. Para 31.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Whether alleged lack of opportunity to respond justifies departure.\", \"ARISES_FROM\", \"Morton asserted no opportunity to respond. Paras 20, 25.\")\n(\"Procedural opportunities may undermine assertion of no opportunity to respond. Para 25.\", \"APPLIED_TO\", \"Morton asserted no opportunity to respond. Paras 20, 25.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"Court found settlement rationale accurate. Para 33.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"Court found settlement rationale accurate. Para 33.\")\n(\"Whether alleged lack of opportunity to respond justifies departure.\", \"ARISES_FROM\", \"Morton commenced action, responded to dismissal and could oppose costs. Para 25.\")\n(\"Procedural opportunities may undermine assertion of no opportunity to respond. Para 25.\", \"APPLIED_TO\", \"Morton commenced action, responded to dismissal and could oppose costs. Para 25.\")\n\nQuestion: What did the court conclude about the significance of Ms. Morton's failure to respond to the settlement offer?",
+      "answered_at": "2026-12-15T11:23:18-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What was the date of the judgment in the case?",
+      "answer": "September 22, 2026",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4298,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043145000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_001",
+        "REL_104",
+        "REL_223",
+        "REL_108",
+        "REL_171",
+        "REL_101",
+        "REL_154",
+        "REL_106",
+        "REL_167",
+        "REL_100"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Morton v Union of BC Indian Chiefs, 2026 BCSC 1794; Justice Ahmad, September 22, 2026; costs under PPPA s 7(1).\", \"CITES\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Justification, fair comment and qualified privilege are recognized defamation defences found valid here. Para 17.\", \"LEADS_TO\", \"Valid defences supported dismissal; no prima facie defamation finding made or necessary. Resolves LI_008. Paras 17–19, 35.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Misunderstanding PPPA does not alter applicability or justify departure here. Paras 21–24.\", \"APPLIED_TO\", \"Court granted dismissal April 30, 2026 in 2026 BCSC 788. Para 3.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"DERIVES_FROM\", \"Morton v Union of BC Indian Chiefs, 2026 BCSC 788; underlying dismissal judgment.\")\n(\"Absence of causally connected harm is relevant to public weighing and costs. Paras 14, 32–38.\", \"APPLIED_TO\", \"Son suffered no business loss attributable to statement. Para 16.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n\nQuestion: What was the date of the judgment in the case?",
+      "answered_at": "2026-12-15T11:23:18-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "Who were the parties involved in the case?",
+      "answer": "The parties involved in the case were Pat Morton (Plaintiff) and the Union of BC Indian Chiefs (Defendant).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4179,
+        "completion_tokens": 26,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004218
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_152",
+        "REL_021",
+        "REL_146",
+        "REL_017",
+        "REL_139",
+        "REL_059",
+        "REL_150",
+        "REL_101",
+        "REL_209",
+        "REL_015"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Naming Morton and husband was necessary given relationship to council. Para 15.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Naming Morton and husband was necessary given relationship to council. Para 15.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Morton asserted identifying herself, husband and son's business was unnecessary. Para 12(b).\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"Morton asserted identifying herself, husband and son's business was unnecessary. Para 12(b).\")\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Scope and assessment basis of recoverable costs.\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"Morton is married to the mayor of Quesnel. Paras 1, 15.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Full indemnity costs may encompass dismissal application, costs determination and proceeding. Para 43.\", \"APPLIED_TO\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n(\"Whether presumptive full indemnity costs are inappropriate under s 7(1).\", \"ARISES_FROM\", \"Both parties filed costs submissions after Morton was given opportunity to oppose costs. Paras 4–5.\")\n\nQuestion: Who were the parties involved in the case?",
+      "answered_at": "2026-12-15T11:23:19-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What did the court state regarding the burden of proof for financial hardship?",
+      "answer": "The court stated that Ms. Morton failed to prove any \"financial hardship\" because she provided no evidence to support her unsworn assertion regarding her pensions, and land title and assessment reports indicated she jointly owned property free and clear of mortgages with a 2026 assessed value of $695,000.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4152,
+        "completion_tokens": 67,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042525
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_080",
+        "REL_110",
+        "REL_179",
+        "REL_035",
+        "REL_181",
+        "REL_037",
+        "REL_180",
+        "REL_036",
+        "REL_234",
+        "REL_233"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"ADDRESSES\", \"Whether financial hardship is established, assuming relevance.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"DERIVES_FROM\", \"PPPA section 7(1); presumptive full indemnity costs.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Morton alleged significant financial hardship. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Morton alleged significant financial hardship. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Land title and assessment showed jointly owned mortgage-free property assessed at $695,000 in 2026. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Land title and assessment showed jointly owned mortgage-free property assessed at $695,000 in 2026. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"APPLIED_TO\", \"Pension assertion was unsworn and unsupported. Para 27.\")\n(\"Whether financial hardship is established, assuming relevance.\", \"ARISES_FROM\", \"Pension assertion was unsworn and unsupported. Para 27.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"LEADS_TO\", \"Presumptive full indemnity costs appropriate; no sufficient grounds for departure. Resolves LI_001. Paras 28, 42.\")\n(\"Financial hardship requires evidence, assuming legal relevance; relevance not decided. Para 27.\", \"LEADS_TO\", \"Financial hardship not established; legal relevance expressly undecided. Resolves LI_006. Para 27.\")\n\nQuestion: What did the court state regarding the burden of proof for financial hardship?",
+      "answered_at": "2026-12-15T11:23:20-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What was the court's view on the UBCIC's offer to settle?",
+      "answer": "The court viewed the UBCIC's offer to settle as a factor that militates against deviating from the presumptive costs award. The court noted that the UBCIC made a reasonable attempt to resolve the matter by offering $20,000 (roughly half of their legal costs and disbursements) on December 8, 2025, and that Ms. Morton failed to respond to this offer. The court found that this failure to respond, combined with the UBCIC's attempt to resolve the matter, supported the appropriateness of the presumptive full indemnity costs order.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4240,
+        "completion_tokens": 126,
+        "cached_tokens": null,
+        "estimated_cost": 0.00044290000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_142",
+        "REL_038",
+        "REL_134",
+        "REL_096",
+        "REL_182",
+        "REL_111",
+        "REL_154",
+        "REL_023",
+        "REL_130",
+        "REL_043"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Discretion must be fair and reasonable considering all relevant factors and legislation. Para 9.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Whether settlement offer and failure to respond support presumptive costs.\", \"ARISES_FROM\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Relevant factors include ordinary civil costs considerations, s 4 determinations, motivation and litigation conduct. Para 7.\", \"DERIVES_FROM\", \"CreateAbundance International Institute Inc. v Direct News Pvt Ltd., 2026 BCSC 231; PPPA costs factors.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"APPLIED_TO\", \"UBCIC offered $20,000 settlement December 8, 2025. Para 30.\")\n(\"Reasonable settlement attempt and failure to respond may support presumptive costs. Paras 30–34.\", \"DERIVES_FROM\", \"Mawhinney v Stewart, 2023 BCCA 484; individualized costs assessment.\")\n(\"Repeating previously rejected assertions does not establish inappropriateness in this case. Paras 10–19.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Whether factual assertions concerning harm, identification and legitimacy justify departure.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"Individualized assessment informed by circumstances and factual and legal findings. Para 7.\", \"APPLIED_TO\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n(\"How merits findings under s 4(2)(a) affect costs discretion.\", \"ARISES_FROM\", \"UBCIC had valid defences of justification, fair comment and qualified privilege. Para 17.\")\n\nQuestion: What was the court's view on the UBCIC's offer to settle?",
+      "answered_at": "2026-12-15T11:23:23-05:00"
+    }
+  ]
+}

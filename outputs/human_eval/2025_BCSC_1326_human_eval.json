@@ -1,0 +1,101 @@
+{
+  "case": "2025_BCSC_1326",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 8828316350221886544,
+    "eligible_questions": 25,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/2025_BCSC_1326_2026-12-03_2159.json",
+      "sha256": "96a94c9493cc2f2fea6df65275ba0a095cbfa6100235df516028a8fba6ddce43"
+    },
+    "questions_file": {
+      "file": "outputs/questions/2025_BCSC_1326_2026-12-03_2159_questions.json",
+      "sha256": "1a9197e5a590ee26793abda2123324b0b16e5bf1189d06c8d92d4ec11c8804bc"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_baseline_run1_answers.json",
+      "sha256": "fd5bf5565d238b40052d5bfa19126d6e84807bbb9b368b18c9433c6a91c754ef"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_k10_one_hop_run1_answers.json",
+      "sha256": "d8fa04adfa2595829fbc0df391ae2bc2df343d205006f87bf5cfe22af0405acd"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_k10_two_hop_run1_answers.json",
+      "sha256": "b4e184e539bba52a268cd1e149dc2a22672f3d3718250c6f451a5171374271d4"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "003",
+      "difficulty": "general-audience",
+      "question": "What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "pgt_answer": "The court determined that the business relationship between Eddy Ng and David Wong was in substance a partnership undertaking.",
+      "pgt_citations": [
+        "[2]"
+      ],
+      "baseline_answer": "The relationship between Eddy Ng and David Wong was found to be a partnership undertaking.",
+      "one_hop_answer": "Based on the case document and knowledge graph triples, the relationship found between Eddy Ng and David Wong was that their business dealings (specifically the acquisition of the shares of Six Mile through Golden Spigot) were in substance a **partnership undertaking**. The court also found that there had been a **breakdown of the mutual trust and confidence** on which that venture had been founded.",
+      "two_hop_answer": "The relationship found between Eddy Ng and David Wong was that their acquisition of the shares of Six Mile Pub Ltd. through their company Golden Spigot was in substance a partnership undertaking."
+    },
+    {
+      "question_id": "009",
+      "difficulty": "legal-expert",
+      "question": "What was the court's stance on the relationship between the claims of different petitioners?",
+      "pgt_answer": "The court acknowledged that while there were effectively separate groups of petitioners with overlapping yet distinct claims, the focus was on the collective goal of obtaining a liquidation order.",
+      "pgt_citations": [
+        "[9]"
+      ],
+      "baseline_answer": "The court found that there were effectively separate groups of petitioners—Ms. Ng (both as director of Eddy Ng Management and in her own capacity), the beneficiaries of the estate of Eddy Ng, and the beneficiaries of the estate of Wei Ying Lee—whose claims against the respondents overlapped, yet were distinct.",
+      "one_hop_answer": "The court found that while there were effectively separate groups of petitioners whose claims overlapped yet were distinct, the petitioners collectively substantially succeeded because they shared a common substantive objective: obtaining a liquidation order. The court determined that the declaration of oppressive conduct was a distinct cause of action but had no import beyond providing one of two available avenues to achieve that liquidation, and the petitioners would have been indifferent to which avenue was used. Therefore, the court assessed their success globally rather than treating the distinct claims as defeating overall success.",
+      "two_hop_answer": "The court found that while there were effectively separate groups of petitioners whose claims overlapped yet were distinct, the petitioners collectively substantially carried the day because they shared a common substantive objective: obtaining a liquidation order. The court assessed their success globally rather than by counting distinct claims or issues, noting that the declaration of oppressive conduct was a distinct cause of action but would have had no import beyond providing one of two available avenues to achieving liquidation, to which the petitioners were indifferent."
+    },
+    {
+      "question_id": "013",
+      "difficulty": "general-audience",
+      "question": "What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "pgt_answer": "The evidence showed that while Eddy and David initially intended to be equal partners, David quickly consolidated his position and became the owner of a greater share of the company's equity.",
+      "pgt_citations": [
+        "[19]"
+      ],
+      "baseline_answer": "The court stated that while David and Eddy \"appear first to have intended to be equal partners,\" David \"quickly became owner of a greater share of the company's equity, and then consolidated his position through purchasing shares of other minority owners.\"",
+      "one_hop_answer": "The court stated that while Eddy Ng and David Wong initially appeared to intend to be equal partners, David quickly became the owner of a greater share of the company's equity and then consolidated his position by purchasing shares of other minority owners.",
+      "two_hop_answer": "The court stated that while Eddy Ng and David Wong initially appeared to intend to be equal partners, David quickly became the owner of a greater share of the company's equity and then consolidated his position by purchasing shares of other minority owners."
+    },
+    {
+      "question_id": "017",
+      "difficulty": "legal-expert",
+      "question": "What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "pgt_answer": "The court viewed the additional provisions as premature and stated that there was no clear necessity for such orders at that stage of the liquidation process.",
+      "pgt_citations": [
+        "[7]"
+      ],
+      "baseline_answer": "The court concluded that the additional provisions sought by the petitioners were premature. The court noted that section 325 of the Business Corporations Act provides a mechanism for interested parties to apply for such orders and stated that it was far from clear at that point that such orders would be necessary to conduct the liquidation in an orderly manner or to value the corporate assets. The court found that there was nothing in the circumstances of the case at that stage to justify short-circuiting the statutory process.",
+      "one_hop_answer": "The court viewed the additional provisions requested by the petitioners as premature. The judge concluded that the necessity of such orders was far from clear at that stage and that there was nothing in the circumstances to justify short-circuiting the statutory process provided by BCA s. 325 for interested parties to apply for such orders later.",
+      "two_hop_answer": "The court concluded that the additional provisions requested by the petitioners were premature. The judge determined that it was far from clear at that stage that such orders (directing the surrender of property, preparation of financial statements, investigation of affairs, and authority to commence legal proceedings) would be necessary to conduct the liquidation in an orderly manner or to value corporate assets. Consequently, the court held that there was nothing in the circumstances to justify short-circuiting the statutory process provided by BCA s. 325, which allows interested parties to apply for such orders later if needed."
+    },
+    {
+      "question_id": "020",
+      "difficulty": "legal-expert",
+      "question": "What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "pgt_answer": "The court referred to the principle that costs should generally follow the event unless there are reasons to order otherwise, as articulated in leading cases like Gold v. Gold.",
+      "pgt_citations": [
+        "[11]"
+      ],
+      "baseline_answer": "The court referenced the \"substantial success\" standard, specifically citing the principles established in *Gold v. Gold* and *Fotheringham v. Fotheringham*. The court noted that under the former Supreme Court Rules, costs followed the event based on whether a party achieved \"substantial success,\" which was described as being \"about 75% or better\" when looking at all disputed matters globally. Although the new Supreme Court Civil Rules use the term \"successful\" rather than \"substantial success,\" the court applied the *Gold* principle to determine that the petitioners substantially carried the day and were entitled to costs.",
+      "one_hop_answer": "The court referenced the \"substantial success\" standard, as established in *Gold v. Gold* and *Fotheringham v. Fotheringham*, which involves a four-step inquiry: identifying the matters in dispute, assessing their weight or importance, making a global determination of which party substantially succeeded overall, and considering whether there are reasons to depart from the ordinary order of costs. The court also noted that under the current Supreme Court Civil Rules (Rule 14-1(9)), the standard is simply \"success,\" but the principles from *Fotheringham* may still be applicable in cases with multiple causes of action.",
+      "two_hop_answer": "The court referenced the \"substantial success\" standard, as established in *Gold v. Gold* and *Fotheringham v. Fotheringham*, which involves a four-step inquiry: identifying the matters in dispute, assessing their weight or importance, making a global determination of which party substantially succeeded, and considering whether there are reasons to depart from the ordinary order of costs. The court also noted that under the current Supreme Court Civil Rules, the standard is simply \"success,\" but the principles from *Fotheringham* may still be applicable in cases with multiple causes of action."
+    }
+  ]
+}

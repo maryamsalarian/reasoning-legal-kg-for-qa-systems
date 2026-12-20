@@ -1,0 +1,574 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_232",
+    "condition": "baseline",
+    "run": 1,
+    "top_k": null,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_232.txt",
+    "document_sha256": "0c1735867f344d4b4f8b9869251847f47b21834f414aa4d11e9b718a6de25788",
+    "questions_file": "outputs/questions/2026_BCSC_232_2026-12-09_1525_questions.json",
+    "questions_sha256": "b783ae2f2ac300e7de4ff98c51976129c4b8bc9731677b560ab565934f692164",
+    "subgraph_file": null,
+    "subgraph_sha256": null,
+    "triple_list": null,
+    "started": "2026-12-15T11:23:23-05:00",
+    "updated": "2026-12-15T11:24:22-05:00",
+    "totals": {
+      "prompt_tokens": 107671,
+      "completion_tokens": 2884,
+      "cached_tokens": null,
+      "estimated_cost": 0.0112
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What is the citation for the case Eyles v. Eyles?",
+      "answer": "2026 BCSC 232",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3588,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036045
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the citation for the case Eyles v. Eyles?",
+      "answered_at": "2026-12-15T11:23:23-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "Who are the parties involved in the Eyles v. Eyles case?",
+      "answer": "The parties involved in the Eyles v. Eyles case are:\n\n*   **Claimant:** Kenneth Wayne Eyles\n*   **Respondent:** Kathleen Marie Eyles\n*   **Respondent by Way of Counterclaim:** Brennan Arthur Stuart Eyles",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 54,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036700000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who are the parties involved in the Eyles v. Eyles case?",
+      "answered_at": "2026-12-15T11:23:24-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What was the date of the judgment in the Eyles v. Eyles case?",
+      "answer": "January 29, 2026",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036075
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the date of the judgment in the Eyles v. Eyles case?",
+      "answered_at": "2026-12-15T11:23:25-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What is the basis for the claimant's application for a litigation guardian?",
+      "answer": "The basis for the claimant's application is that the claimant is cognitively impaired and unable to act for himself or herself. This is confirmed by Dr. McShane in her letter of June 20, 2025, and stated by the claimant's former counsel, Mr. Russell Tretiak, in a Certificate of Fitness filed July 18, 2025. Both parties agree that the claimant is currently suffering from cognitive impairment and that the appointment of a litigation guardian is required.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 109,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037525000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the basis for the claimant's application for a litigation guardian?",
+      "answered_at": "2026-12-15T11:23:27-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "Who does the claimant propose as his litigation guardian?",
+      "answer": "Mr. Colin Millar",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3585,
+        "completion_tokens": 6,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003594
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who does the claimant propose as his litigation guardian?",
+      "answered_at": "2026-12-15T11:23:27-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "Why does the respondent oppose the appointment of Mr. Millar?",
+      "answer": "The respondent opposes the appointment of Mr. Millar because she believes he was party to the claimant being removed from the family home in Prince George and being transported to New Westminster where the claimant now lives with the parties' youngest son, Brennan.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3587,
+        "completion_tokens": 51,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003663500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Why does the respondent oppose the appointment of Mr. Millar?",
+      "answered_at": "2026-12-15T11:23:28-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What alternative does the respondent suggest for the litigation guardian?",
+      "answer": "The respondent suggests that the matter could be stood down and the Public Guardian and Trustee further consulted with respect to their participation, in the event that the court concluded that neither of the parties put forward by the respective litigants was an appropriate litigation guardian.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3585,
+        "completion_tokens": 52,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003663
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What alternative does the respondent suggest for the litigation guardian?",
+      "answered_at": "2026-12-15T11:23:30-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What stipulation does the Public Guardian and Trustee have regarding acting as litigation guardian?",
+      "answer": "The Public Guardian and Trustee is not willing to act as litigation guardian and takes the position that they cannot be ordered to do so.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 28,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003633
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What stipulation does the Public Guardian and Trustee have regarding acting as litigation guardian?",
+      "answered_at": "2026-12-15T11:23:31-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What criteria must be met for the appointment of a litigation guardian?",
+      "answer": "Based on the case document, the appointment of a litigation guardian must meet the following criteria established in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38:\n\n1.  **Incapacity:** The evidence must establish that the incompetent person is unable to act for himself or herself.\n2.  **Verified Mental Condition:** Evidence should be verified under oath as to the incompetent's mental condition and their inability to act as plaintiff.\n3.  **Qualification, Preparation, and Indifference:** The evidence must demonstrate that the litigation guardian is both qualified and prepared to act, and is indifferent as to the outcome of the proceeding. This includes:\n    *   Not possessing a conflict of interest vis-à-vis the interest of the disabled person.\n    *   Being capable of providing a neutral, unbiased assessment of the legal situation.\n    *   Being in a position to offer an unclouded opinion as to the appropriate course of action.\n    *   Having no interest in the outcome of the proceedings.\n4.  **Support for Claims:** The applicant should provide evidence to support the claims being made.\n5.  **Consents:** The applicant should obtain the consents of next of kin or explain their absence.\n6.  **Challenge to Representative Status:** The court must consider whether a personal representative, or a power of attorney, is having their status challenged in the proceeding.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3587,
+        "completion_tokens": 302,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040400000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What criteria must be met for the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:23:37-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What is the significance of the Gronnerud case in relation to litigation guardians?",
+      "answer": "The Gronnerud case is significant because it is the seminal case involving the appointment of a litigation guardian. It established that there are six criteria to be considered when appointing a litigation guardian:\n\n1.  The evidence must establish that the incompetent is unable to act for himself or herself.\n2.  Evidence should be verified under oath as to the incompetent's mental condition and their inability to act as plaintiff.\n3.  The evidence must demonstrate that the litigation guardian is both qualified and prepared to act, and is indifferent as to the outcome of the proceeding (meaning they cannot possess a conflict of interest vis-à-vis the interest of the disabled person and must be capable of providing a neutral, unbiased assessment).\n4.  The applicant should provide evidence to support the claims being made.\n5.  The applicant should obtain the consents of next of kin or explain their absence.\n6.  The court is to consider whether a personal representative, or a power of attorney, is having their status challenged in the proceeding.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3590,
+        "completion_tokens": 210,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003905
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the significance of the Gronnerud case in relation to litigation guardians?",
+      "answered_at": "2026-12-15T11:23:40-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What did Brennan attest regarding the claimant's situation before moving to the Lower Mainland?",
+      "answer": "Brennan attested that when he initially brought the claimant to the Lower Mainland, the claimant was dressed in rags and was in a very sorry physical condition. He also attested that the claimant's bank accounts had been drained and his personal line of credit had been run up by the respondent, and that the claimant had been emotionally and financially abused by the respondent over the years.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3592,
+        "completion_tokens": 83,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037165000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Brennan attest regarding the claimant's situation before moving to the Lower Mainland?",
+      "answered_at": "2026-12-15T11:23:42-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What evidence did the claimant provide to support his application for Mr. Millar as litigation guardian?",
+      "answer": "The claimant provided the following evidence to support the application for Mr. Millar as litigation guardian:\n\n*   **Affidavit of Mr. Colin Millar:** Mr. Millar filed an affidavit stating that he is a retired family law lawyer with 44 years of experience who has known the family for 45 years. He attested that he has been friends with the claimant for over 45 years, though contact was limited in the past five years, it has been extensive since the claimant moved to the Lower Mainland in February 2025. He stated they have dinners together and that his wife (the respondent's sister) assists the claimant with medical appointments, dental care, surgery, and cancer specialist visits.\n*   **Affidavit of Mr. Millar regarding the move:** Mr. Millar attested in his affidavit that he was not involved in removing the claimant from Prince George.\n*   **Affidavit of Mr. Millar regarding independence:** Mr. Millar attested that his personal relationship with the claimant would not prevent him from keeping the claimant's best interests at the forefront, would not give rise to a personal interest or conflict, and that his involvement might enhance the claimant's position. He stated he is prepared to act on a pro bono basis, has no financial interest in the outcome, and possesses the skills, knowledge, and experience to provide a neutral, unbiased assessment.\n*   **Testimony of the Claimant's former counsel:** The claimant's former counsel, Mr. Russell Tretiak, filed a Certificate of Fitness on July 18, 2025, confirming the claimant is cognitively impaired.\n*   **Letter of Dr. McShane:** A letter from Dr. McShane dated June 20, 2025, confirmed the claimant is cognitively impaired.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3594,
+        "completion_tokens": 395,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041865
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What evidence did the claimant provide to support his application for Mr. Millar as litigation guardian?",
+      "answered_at": "2026-12-15T11:23:50-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "How does the court view the qualifications of Ms. McIntosh compared to Mr. Millar?",
+      "answer": "The court views Ms. McIntosh's qualifications as \"somewhat sparse\" and, on an objective view, \"inferior to the skills and background of Mr. Millar.\" The court notes that while there is hearsay evidence suggesting Ms. McIntosh is an elder of a First Nation, serves as chancellor at the University of Northern British Columbia, and is deeply respected, this information does not appear in any of the affidavits, including her own. In contrast, Mr. Millar is described as a retired family law lawyer with 44 years of experience who has appeared at all levels of court, including the Supreme Court of Canada.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3593,
+        "completion_tokens": 131,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003789500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How does the court view the qualifications of Ms. McIntosh compared to Mr. Millar?",
+      "answered_at": "2026-12-15T11:23:52-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What did the court decide regarding the appointment of a litigation guardian?",
+      "answer": "The court decided to approve the appointment of Mr. Colin Millar as the litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3587,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036215000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court decide regarding the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:23:53-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What does the term 'indifference' mean in the context of appointing a litigation guardian?",
+      "answer": "In the context of appointing a litigation guardian, the term \"indifference\" means that the litigation guardian:\n\n1.  Cannot possess a conflict of interest vis-à-vis the interest of the disabled person.\n2.  Must be capable of providing a neutral, unbiased assessment of the legal situation of the dependent adult.\n3.  Must be in a position to offer an unclouded opinion as to the appropriate course of action.\n4.  Must have no interest in the outcome of the proceedings.\n5.  Must not be adverse to the person under disability where there is a \"high level of conflict between the proposed litigation guardian and a party to the proceeding.\"\n\nThis requirement is a pre-requisite for ensuring the protection of the best interests of the dependent adult.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3593,
+        "completion_tokens": 161,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038345
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What does the term 'indifference' mean in the context of appointing a litigation guardian?",
+      "answered_at": "2026-12-15T11:23:56-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What was the claimant's objection to Ms. McIntosh as a potential litigation guardian?",
+      "answer": "The claimant objected to the appointment of Ms. McIntosh on the basis that she is not independent, does not know the claimant well, and will align with the respondent in the family law proceeding. The claimant further objected on the basis that a respondent who is adverse in interest cannot bring an application to appoint a litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3592,
+        "completion_tokens": 72,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the claimant's objection to Ms. McIntosh as a potential litigation guardian?",
+      "answered_at": "2026-12-15T11:23:57-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What evidence is required to support a claim for the appointment of a litigation guardian?",
+      "answer": "Based on the case document provided, the evidence required to support a claim for the appointment of a litigation guardian includes:\n\n1.  **Evidence establishing that the incompetent is unable to act for himself or herself.**\n2.  **Evidence verified under oath as to the incompetent's mental condition and their inability to act as plaintiff.**\n3.  **Evidence demonstrating that the litigation guardian is both qualified and prepared to act, and is indifferent as to the outcome of the proceeding.**\n4.  **Evidence provided by the applicant to support the claims being made.**\n5.  **Consents of next of kin, or an explanation for their absence.**\n\nThese criteria are derived from the Supreme Court of Canada decision in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38, as referenced in paragraphs [17], [18], [19], [20], [33], [34], and [35] of the judgment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3590,
+        "completion_tokens": 211,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039065000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What evidence is required to support a claim for the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:01-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What did the respondent allege regarding the claimant's removal to the Lower Mainland?",
+      "answer": "The respondent alleged that the removal of the claimant is elder abuse, curtails the claimant's autonomy, and infringes upon her rights as a spouse and caregiver.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3591,
+        "completion_tokens": 35,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036435000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the respondent allege regarding the claimant's removal to the Lower Mainland?",
+      "answered_at": "2026-12-15T11:24:02-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court respond to the respondent's concerns about Mr. Millar?",
+      "answer": "The court responded to the respondent's concerns by noting that the respondent's objections were based on two main points: the allegation that Mr. Millar was involved in the claimant's move from Prince George to the Lower Mainland, and the fact that he is married to the respondent's sister.\n\nRegarding the move, the court observed that this allegation was denied by both Mr. Millar and the respondent's son, Brennan, in their respective affidavits.\n\nRegarding the relationship with the respondent's sister, the court noted that the deterioration of the relationship between the sister and the respondent was not explained in any substantive way in the affidavit material.\n\nUltimately, the court determined that the key criteria for appointing a litigation guardian (whether the proposed guardian is qualified, prepared to act, and indifferent to the outcome) was met by Mr. Millar. The court found that he possesses the necessary skills, knowledge, and experience, and that his personal relationship with the claimant would not prevent him from keeping the claimant's best interests at the forefront. Consequently, the court approved Mr. Millar's appointment as the litigation guardian.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3590,
+        "completion_tokens": 229,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039335
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court respond to the respondent's concerns about Mr. Millar?",
+      "answered_at": "2026-12-15T11:24:06-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What role does the Public Guardian and Trustee play in litigation guardian appointments?",
+      "answer": "The Public Guardian and Trustee cannot be ordered to act as a litigation guardian without their consent to do so. Additionally, they have stated they are not willing to act as a litigation guardian.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 39,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036475000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What role does the Public Guardian and Trustee play in litigation guardian appointments?",
+      "answered_at": "2026-12-15T11:24:07-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court say about the costs of the application?",
+      "answer": "The court stated that ordinarily costs follow the event unless there is some reason that they should not, and after receiving no submissions to the contrary, ordered that the costs of the application will go to the claimant in the cause.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3586,
+        "completion_tokens": 46,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036550000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about the costs of the application?",
+      "answered_at": "2026-12-15T11:24:08-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What is the relationship between Mr. Millar and the claimant?",
+      "answer": "Mr. Millar is a friend of the claimant and has known the family for 45 years. They have been friends for over 45 years and would often get together.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3588,
+        "completion_tokens": 39,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036465000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the relationship between Mr. Millar and the claimant?",
+      "answered_at": "2026-12-15T11:24:09-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the outcome of the hearing regarding the appointment of a litigation guardian?",
+      "answer": "The court appointed Mr. Colin Millar as the litigation guardian for the claimant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 18,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036160000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the outcome of the hearing regarding the appointment of a litigation guardian?",
+      "answered_at": "2026-12-15T11:24:10-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What did the respondent claim about the nature of her marriage with the claimant?",
+      "answer": "The respondent attests that the parties' marriage was a happy one and that she was well looked after, and she further attests that the parties loved each other.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3590,
+        "completion_tokens": 34,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036409999999999996
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the respondent claim about the nature of her marriage with the claimant?",
+      "answered_at": "2026-12-15T11:24:11-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What is the significance of the claimant's cognitive impairment in this case?",
+      "answer": "The claimant's cognitive impairment is significant because it establishes the necessity for the appointment of a litigation guardian. The court notes that both parties agree the claimant is cognitively impaired, confirmed by Dr. McShane and the claimant's former counsel, and that this impairment renders the claimant unable to act for himself or herself, satisfying the first criterion for appointing a litigation guardian under the *Gronnerud* decision.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 88,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037210000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the significance of the claimant's cognitive impairment in this case?",
+      "answered_at": "2026-12-15T11:24:12-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What did the court mention regarding the involvement of the RCMP and PGT?",
+      "answer": "The court mentioned that the material indicates both the RCMP and the PGT have been informed and involved, and neither has injected themselves into the dispute.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 30,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036340000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court mention regarding the involvement of the RCMP and PGT?",
+      "answered_at": "2026-12-15T11:24:13-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What did the court say about the suitability of the proposed litigation guardians?",
+      "answer": "The court stated that the key criteria for the appointment is whether the proposed litigation guardian is qualified, prepared to act, and indifferent to the outcome of the proceedings.\n\nRegarding Mr. Colin Millar (proposed by the claimant), the court found that he meets all the qualifications. The court noted his 44 years of experience as a family lawyer, his pro bono offer, and his assertion that his personal relationship would not prevent him from keeping the claimant's best interests at the forefront. The court observed that a retired lawyer would speak the same language as the appointed lawyer.\n\nRegarding Ms. Darlene McIntosh (proposed by the respondent), the court found her qualifications to be \"somewhat sparse\" and, on an objective view, \"inferior to the skills and background of Mr. Millar.\" While the court did not have evidence to suggest she would align with the respondent's interests, the lack of substantive evidence regarding her qualifications led the court to reject her appointment.\n\nConsequently, the court approved the appointment of Mr. Millar as the litigation guardian.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3588,
+        "completion_tokens": 220,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003918
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about the suitability of the proposed litigation guardians?",
+      "answered_at": "2026-12-15T11:24:17-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What was the general theme of the disputes between the parties in this case?",
+      "answer": "The general theme of the disputes between the parties in this case was the appointment of a litigation guardian for the claimant, who is cognitively impaired. The parties disagreed on which individual should serve in this role: the claimant proposed Mr. Colin Millar, while the respondent proposed Ms. Darlene McIntosh (or alternatively, the Public Guardian and Trustee). The respondent opposed Mr. Millar's appointment, alleging he was involved in the claimant's removal from the family home, while the claimant opposed Ms. McIntosh's appointment, arguing she was not independent and would align with the respondent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3589,
+        "completion_tokens": 123,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037735000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the general theme of the disputes between the parties in this case?",
+      "answered_at": "2026-12-15T11:24:20-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "When did the claimant and respondent separate?",
+      "answer": "February 1, 2024",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3583,
+        "completion_tokens": 10,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035979999999999996
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: When did the claimant and respondent separate?",
+      "answered_at": "2026-12-15T11:24:20-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What did Brennan assert about the claimant's wishes regarding moving?",
+      "answer": "Brennan asserted that the claimant indicated he wanted to spend Christmas in Prince George with his grandchildren, after which he would be ready to leave the Prince George area. Additionally, Brennan attests that he was advised by his brother Jason's partner, Angie, of his father's wishes to leave the respondent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3587,
+        "completion_tokens": 63,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003681500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Brennan assert about the claimant's wishes regarding moving?",
+      "answered_at": "2026-12-15T11:24:22-05:00"
+    }
+  ]
+}

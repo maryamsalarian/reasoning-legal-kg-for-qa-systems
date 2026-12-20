@@ -1,0 +1,285 @@
+{
+  "script_version": "2.0.0",
+  "run_date": "2026-12-15T12:11:04-05:00",
+  "top_k": 10,
+  "evaluation": "preliminary (automatic metrics; human annotation to follow)",
+  "cases_evaluated": 7,
+  "questions_evaluated": 220,
+  "cases_excluded": {},
+  "cases": {
+    "2025_BCSC_1326": {
+      "reference_file": "qas/2025_BCSC_1326_2026-12-03_2159.json",
+      "reference_sha256": "96a94c9493cc2f2fea6df65275ba0a095cbfa6100235df516028a8fba6ddce43",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_baseline_run1_answers.json",
+          "sha256": "fd5bf5565d238b40052d5bfa19126d6e84807bbb9b368b18c9433c6a91c754ef"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_k10_one_hop_run1_answers.json",
+          "sha256": "d8fa04adfa2595829fbc0df391ae2bc2df343d205006f87bf5cfe22af0405acd"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/2025_BCSC_1326/2025_BCSC_1326_k10_two_hop_run1_answers.json",
+          "sha256": "b4e184e539bba52a268cd1e149dc2a22672f3d3718250c6f451a5171374271d4"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 25,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "2026_BCSC_159": {
+      "reference_file": "qas/2026_BCSC_159_2026-12-09_1530.json",
+      "reference_sha256": "379952c7329ba3de4d0ecbdf9201c2045149b253805f20ad88ffeee7eb95587c",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_baseline_run1_answers.json",
+          "sha256": "d8e2f9334ca75503f6d35d776bfc47361d2517e0e921ffb30ac32aa464543b48"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_k10_one_hop_run1_answers.json",
+          "sha256": "0cd7bffe2bcd57265488e38e3e56cbf954fadaee4669d7510e19e1c0101966f3"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_k10_two_hop_run1_answers.json",
+          "sha256": "ac445a124cc0a5a057fc5ad4948c877df494f14c3e570cf01c1644fba9749cae"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 30,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "2026_BCSC_1794": {
+      "reference_file": "qas/2026_BCSC_1794_2026-12-04_0941.json",
+      "reference_sha256": "954125769f2b557a28546c315cf0c534cc2da368689f1f6b90729a9324ec129d",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_baseline_run1_answers.json",
+          "sha256": "a67510b5b5337f2df760fef00b26380056f447fac9e502bf457a90deb911db03"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_k10_one_hop_run1_answers.json",
+          "sha256": "9327381feafb591f887c5853edf52839103053fbbc3850a0cf984980cc285ebf"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_k10_two_hop_run1_answers.json",
+          "sha256": "a258c0d2e54482adf7cb05fad5f25b2e870cf6632154664ab27263e70321be65"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 25,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "2026_BCSC_232": {
+      "reference_file": "qas/2026_BCSC_232_2026-12-09_1525.json",
+      "reference_sha256": "93dd91efdcc52967111c12c7b9bdf23fac2be148a2d606e838279232af834722",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_baseline_run1_answers.json",
+          "sha256": "7e8ec4868b23b9ca4b718901dc3685db43eec7f3c628a7416190c0f12870ca88"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_k10_one_hop_run1_answers.json",
+          "sha256": "4784357d4c185689c94bb4bbebe0d46a616b70973e7b463730b1d3e2dfa4dd8d"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_k10_two_hop_run1_answers.json",
+          "sha256": "078f064c1421718527ec16aecd10cbd38fda5d945e8b4d731fdc0de23b1dba7d"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 30,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "2026_BCSC_717": {
+      "reference_file": "qas/2026_BCSC_717_2026-12-09_1533.json",
+      "reference_sha256": "60de1d98566e6df702dd131d9b9ef82f1eb1c22a9ff48ca9fd86fb50ec7c81d2",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_baseline_run1_answers.json",
+          "sha256": "df228419a330e42797b7186951737830c2288f33d0d2aee0aba07aee3e1ce4b8"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_k10_one_hop_run1_answers.json",
+          "sha256": "1358274017887ca8dbdabb5b2fef185b84395ee0ec66bfb6a568027bb7918e70"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/2026_BCSC_717/2026_BCSC_717_k10_two_hop_run1_answers.json",
+          "sha256": "f9cc6c315daa7b628933a3f8412d32ba0625f6c49f754e491bbf72facdf61d21"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 30,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "case-law-BCCA-2010-bcca-457": {
+      "reference_file": "qas/case-law-BCCA-2010-bcca-457_2026-12-09_1511.json",
+      "reference_sha256": "474ff0ae65faec536e1fe7efe7e65126375b78a5eaf5ef807f9696f9a86515b7",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_baseline_run1_answers.json",
+          "sha256": "c53d146af5339eb5939c681c6242204c8bf23c560676879937998310717c845b"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_k10_one_hop_run1_answers.json",
+          "sha256": "14eb8efb0fb879f78df32ac645dfb7e962444989201804ac9a74baf6ae10cc18"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_k10_two_hop_run1_answers.json",
+          "sha256": "5e5699237ad93f5b393faaf2117e536e8bfd7b0969d001d7e08af5af85920e91"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 50,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    },
+    "case-law-BCCA-2018-bcca-122": {
+      "reference_file": "qas/case-law-BCCA-2018-bcca-122_2026-12-09_1454.json",
+      "reference_sha256": "c6b2b8bcf1835b642577fc1ef737f886e9484930fc6be462ce2dd5e8d977155a",
+      "answer_files": {
+        "baseline_run1": {
+          "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_baseline_run1_answers.json",
+          "sha256": "e276b6310e5b3522989cd9fe351fb3fe96b91bd8892df805f0c26a3aa27e4db9"
+        },
+        "one_hop_run1": {
+          "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_k10_one_hop_run1_answers.json",
+          "sha256": "c0add7086f96bb02816edad25cf52fadffa808351ee03e9accaaf264ee1661ff"
+        },
+        "two_hop_run1": {
+          "file": "outputs/answers/case-law-BCCA-2018-bcca-122/case-law-BCCA-2018-bcca-122_k10_two_hop_run1_answers.json",
+          "sha256": "33333421aa52448fdfa524361ecd75427e88a2f3b0f5e3c72e06305a14d6c942"
+        }
+      },
+      "runs": {
+        "baseline": [
+          1
+        ],
+        "one_hop": [
+          1
+        ],
+        "two_hop": [
+          1
+        ]
+      },
+      "questions_evaluated": 30,
+      "unmatched_questions": [],
+      "questions_missing_in_some_run": [],
+      "other_difficulty_labels": []
+    }
+  },
+  "matching": "by question text (whitespace collapsed); unmatched questions skipped; only questions answered in every run of every condition kept",
+  "reference_cleaning": "paragraph citations such as [1] or [3, 4] removed",
+  "token_scores": "SQuAD-style: lowercase, punctuation and articles removed; precision, recall, F1",
+  "embedding_similarity": {
+    "provider": "DeepInfra",
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "instruction": null,
+    "similarity": "cosine (L2-normalized vectors)",
+    "new_embeddings_this_run": 730
+  },
+  "bertscore": {
+    "model": "roberta-large",
+    "package_version": "0.3.13",
+    "lang": "en",
+    "rescale_with_baseline": true,
+    "idf": false,
+    "new_pairs_scored_this_run": 516
+  },
+  "not_sufficient_flag": "\\b(not sufficient|insufficient)\\b",
+  "analysis": {
+    "unit": "question (every question counts equally in pooled results)",
+    "repeated_runs": "metrics averaged per question over the runs of its condition",
+    "groups": [
+      "overall",
+      "general-audience",
+      "legal-expert"
+    ],
+    "intervals": "95% percentile bootstrap, 10,000 resamples, questions re-drawn within each case (stratified), seed 0",
+    "primary_metric": "bertscore_f1",
+    "primary_tests": "9 tests (one_hop vs baseline, two_hop vs baseline, two_hop vs one_hop; overall, general-audience, legal-expert), all cases pooled",
+    "test": "paired sign-flip permutation test of the mean difference, two-sided, 10,000 permutations, seed 0",
+    "multiple_comparisons": "Holm across the primary tests, alpha 0.05",
+    "supporting_metrics": [
+      "bertscore_precision",
+      "bertscore_recall",
+      "f1",
+      "precision",
+      "recall",
+      "embedding_similarity"
+    ],
+    "supporting_and_per_case": "means and intervals only, no tests",
+    "limitation": "questions of the same case share a document and are not fully independent; the tests do not model this"
+  }
+}

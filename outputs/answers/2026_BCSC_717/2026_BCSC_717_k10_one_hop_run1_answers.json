@@ -1,0 +1,902 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_717",
+    "condition": "one_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_717.txt",
+    "document_sha256": "054e0ecb5df6f5402ad7506e48c3ac5c996812378a959d85673e076799b71efb",
+    "questions_file": "outputs/questions/2026_BCSC_717_2026-12-09_1533_questions.json",
+    "questions_sha256": "fd681444624b6c86db52efb29669e37fdbd47fa5eba2e522680309c7b3d3f48c",
+    "subgraph_file": "outputs/subgraphs/2026_BCSC_717/2026_BCSC_717_k10_subgraph.json",
+    "subgraph_sha256": "d9205ce25c0c21800c84abfa12c6dcde32ebe0ab5031bfa3c42cd308a9107297",
+    "triple_list": "one_hop",
+    "started": "2026-12-15T11:26:46-05:00",
+    "updated": "2026-12-15T11:27:27-05:00",
+    "totals": {
+      "prompt_tokens": 137282,
+      "completion_tokens": 2020,
+      "cached_tokens": null,
+      "estimated_cost": 0.014031
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the date on which the transfer of the property was registered?",
+      "answer": "May 24, 2018",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4509,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045255
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL10",
+        "REL129",
+        "REL123",
+        "REL16",
+        "REL9",
+        "REL128",
+        "REL12",
+        "REL11",
+        "REL130",
+        "REL8"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"The petitioner has paid all property expenses since transfer. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner is a registered charity and registered society under the Societies Act. (para. 2)\")\n\nQuestion: What was the date on which the transfer of the property was registered?",
+      "answered_at": "2026-12-15T11:26:47-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was Ms. Akalirai's relationship with the property after the transfer?",
+      "answer": "Ms. Akalirai continued to reside in the property and is entitled to do so until her death.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4627,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046615000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL73",
+        "REL9",
+        "REL15",
+        "REL128",
+        "REL10",
+        "REL129",
+        "REL122",
+        "REL12",
+        "REL130",
+        "REL123"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"The petitioner has paid all property expenses since transfer. (para. 2)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n\nQuestion: What was Ms. Akalirai's relationship with the property after the transfer?",
+      "answered_at": "2026-12-15T11:26:48-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What amount was the charitable donation receipt issued to Ms. Akalirai?",
+      "answer": "$1,625,000",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4687,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047035
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL9",
+        "REL7",
+        "REL15",
+        "REL135",
+        "REL18",
+        "REL8",
+        "REL1",
+        "REL122",
+        "REL13",
+        "REL12"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"REFERENCES\", \"Income Tax Act, Canada: referenced through Doukhobor concerning potential tax consequences of returning charitable donations. (para. 19)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Irrevocability protects charitable administration, beneficiaries and tax compliance. (para. 19)\", \"APPLIED_TO\", \"A charitable donation receipt for $1,625,000 was issued on February 12, 2019. (para. 3)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"A charitable donation receipt for $1,625,000 was issued on February 12, 2019. (para. 3)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner is a registered charity and registered society under the Societies Act. (para. 2)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The Province participated pursuant to its parens patriae responsibility for charitable activities. (para. 6)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n\nQuestion: What amount was the charitable donation receipt issued to Ms. Akalirai?",
+      "answered_at": "2026-12-15T11:26:48-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What prompted the petitioner to file a petition regarding the property?",
+      "answer": "Ms. Akalirai requested that the petitioner return the property to her in or about the spring of 2021.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4505,
+        "completion_tokens": 28,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045470000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL12",
+        "REL73",
+        "REL75",
+        "REL11",
+        "REL8",
+        "REL130",
+        "REL21",
+        "REL10",
+        "REL17",
+        "REL9"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner is a registered charity and registered society under the Societies Act. (para. 2)\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"APPLIED_TO\", \"The petitioner has paid all property expenses since transfer. (para. 2)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The property transfer was registered on May 24, 2018. (para. 2)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The petitioner has paid all property expenses since transfer. (para. 2)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n\nQuestion: What prompted the petitioner to file a petition regarding the property?",
+      "answered_at": "2026-12-15T11:26:49-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "Who are the respondents to the petition?",
+      "answer": "Nasib Kaur Akalirai and His Majesty the King in Right of the Province of British Columbia as represented by the Attorney General of British Columbia.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4554,
+        "completion_tokens": 33,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046035000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL8",
+        "REL72",
+        "REL12",
+        "REL24",
+        "REL9",
+        "REL6",
+        "REL73",
+        "REL136",
+        "REL21",
+        "REL134"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner is a registered charity and registered society under the Societies Act. (para. 2)\")\n(\"Whether costs should be ordered when neither petitioner nor Province seeks them. (para. 28)\", \"ARISES_FROM\", \"Neither the petitioner nor the Province sought costs. (para. 28)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"REFERENCES\", \"Societies Act, British Columbia: registration of petitioner as a society. (para. 2)\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Irrevocability protects charitable administration, beneficiaries and tax compliance. (para. 19)\", \"APPLIED_TO\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Irrevocability protects charitable administration, beneficiaries and tax compliance. (para. 19)\", \"APPLIED_TO\", \"The petitioner is a registered charity and registered society under the Societies Act. (para. 2)\")\n\nQuestion: Who are the respondents to the petition?",
+      "answered_at": "2026-12-15T11:26:50-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "On what basis did Ms. Akalirai argue that the gift was invalid?",
+      "answer": "Ms. Akalirai argued that the gift was invalid on the basis of duress. Although she initially pleaded that the gift was invalid on the basis of undue influence or lack of mental capacity, she relied solely on duress as invalidating the gift at the hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4598,
+        "completion_tokens": 56,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046820000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL9",
+        "REL122",
+        "REL15",
+        "REL70",
+        "REL12",
+        "REL14",
+        "REL71",
+        "REL11",
+        "REL73",
+        "REL92"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor, her husband and daughter had longstanding temple associations providing motivation to donate. (para. 17)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"ADDRESSES\", \"Whether the charitable gift and transfer were legally valid. (para. 8)\")\n\nQuestion: On what basis did Ms. Akalirai argue that the gift was invalid?",
+      "answered_at": "2026-12-15T11:26:51-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What was the key issue the court had to determine in this case?",
+      "answer": "Whether the gift of the property to the petitioner was legal and valid.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4479,
+        "completion_tokens": 15,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045015000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL31",
+        "REL59",
+        "REL60",
+        "REL32",
+        "REL176",
+        "REL173",
+        "REL44",
+        "REL62",
+        "REL174",
+        "REL170"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n\nQuestion: What was the key issue the court had to determine in this case?",
+      "answered_at": "2026-12-15T11:26:51-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What did Ms. Akalirai allege about her mental state at the time of the transfer?",
+      "answer": "Ms. Akalirai alleged that she was not in a sound mental state at the time of the transfer due to the loss of her grandson, was in a vulnerable mental state, was unable to make well-informed decisions, was 86 years of age, and was not in a position mentally or emotionally to make any decisions regarding her home.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4785,
+        "completion_tokens": 72,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004893
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL9",
+        "REL26",
+        "REL14",
+        "REL22",
+        "REL3",
+        "REL2",
+        "REL4",
+        "REL5",
+        "REL73",
+        "REL102"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor stated she was 86 at transfer. (para. 11)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"R.P. v. British Columbia (Director of Child, Family and Community Services), 2015 BCSC 2302, para. 15: unlawful or illegal threats in establishing duress.\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"B.P.P.C. v. G.M.M., 2004 BCSC 540, para. 30: unlawful threats as a basis for duress.\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Stein v. Schommer, 2006 BCSC 1551, para. 15: burden of proving duress.\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)\", \"ADDRESSES\", \"Whether the charitable gift and transfer were legally valid. (para. 8)\")\n\nQuestion: What did Ms. Akalirai allege about her mental state at the time of the transfer?",
+      "answered_at": "2026-12-15T11:26:53-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What did Gurnam Sandhu's spouse state regarding her involvement in her mother's financial affairs?",
+      "answer": "She and Gurnam Sandhu had no involvement in her mother's financial or legal affairs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4597,
+        "completion_tokens": 20,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004627000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL30",
+        "REL24",
+        "REL37",
+        "REL46",
+        "REL34",
+        "REL23",
+        "REL65",
+        "REL57",
+        "REL160",
+        "REL172"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"Gurnam Sandhu died in August 2023 and provided no responding affidavit. (para. 12)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Gurvinder Sandhu stated the donation was her mother's independent decision. (para. 12)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n\nQuestion: What did Gurnam Sandhu's spouse state regarding her involvement in her mother's financial affairs?",
+      "answered_at": "2026-12-15T11:26:53-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What did Mehar Singh Sandhu assert in his affidavits about Ms. Akalirai's decision to donate her residence?",
+      "answer": "Mehar Singh Sandhu asserted in his affidavits that:\n*   Ms. Akalirai initially approached him and told him she wanted to donate her residence to the petitioner.\n*   A week later, she called him and told him she wanted to proceed with the donation.\n*   He visited her at her daughter's house where he told her to think it over and to obtain independent legal advice before making such a gift.\n*   She told him she did not need advice.\n*   He told the daughter and son-in-law to make sure Ms. Akalirai got legal advice before making the gift.\n*   He was not present when the transfer documents were executed, nor for any meetings between Ms. Akalirai and her lawyer.\n*   The respondent approached him about the property and he repeatedly told her to think about it and to obtain independent legal advice.\n*   Gurnam Sandhu did not have a close affiliation with the petitioner and had no affiliation whatsoever with the petitioner.\n*   The meeting at the house was not \"an ambush\" but was prompted by Ms. Akalirai contacting him to proceed with the donation.\n*   No one else was at the home when he met with Ms. Akalirai.\n*   Ms. Akalirai never raised any concerns with him about being pressured by her son-in-law.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4576,
+        "completion_tokens": 290,
+        "cached_tokens": null,
+        "estimated_cost": 0.0005011
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL38",
+        "REL30",
+        "REL37",
+        "REL32",
+        "REL9",
+        "REL73",
+        "REL60",
+        "REL49",
+        "REL58",
+        "REL39"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Mehar Singh Sandhu was a director of the petitioner and met the donor to discuss the gift. (para. 13)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"Gurnam Sandhu died in August 2023 and provided no responding affidavit. (para. 12)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Gurvinder Sandhu stated the donation was her mother's independent decision. (para. 12)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar was absent from execution and legal consultations. (para. 13)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"Mehar stated the donor never raised concerns about pressure from her son-in-law. (para. 14)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Mehar stated the donor initiated discussions and confirmed her intention to proceed. (paras. 13–14)\")\n\nQuestion: What did Mehar Singh Sandhu assert in his affidavits about Ms. Akalirai's decision to donate her residence?",
+      "answered_at": "2026-12-15T11:26:58-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What did the court find about the nature of the meeting at Ms. Akalirai's daughter's home?",
+      "answer": "The court found that the meeting at Ms. Akalirai's daughter's home was not an ambush or coercively arranged, but rather was set up by Ms. Akalirai herself. During the meeting, she was advised to take her time and obtain independent legal advice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4575,
+        "completion_tokens": 58,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004662000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL43",
+        "REL36",
+        "REL27",
+        "REL41",
+        "REL44",
+        "REL150",
+        "REL32",
+        "REL9",
+        "REL154",
+        "REL34"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found the donor arranged the meeting and it was not coercively arranged. (para. 18(b))\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor characterized the meeting at her daughter's home as coercive; the court rejected this characterization. (paras. 9, 18)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor characterized the meeting at her daughter's home as coercive; the court rejected this characterization. (paras. 9, 18)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found Gurnam had no affiliation with the petitioner, attended a different temple and had no apparent motive to pressure the donor. (para. 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"APPLIED_TO\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"APPLIED_TO\", \"The court found the donor arranged the meeting and it was not coercively arranged. (para. 18(b))\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n\nQuestion: What did the court find about the nature of the meeting at Ms. Akalirai's daughter's home?",
+      "answered_at": "2026-12-15T11:26:59-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What was the conclusion of the court regarding the validity of the gift?",
+      "answer": "The court concluded that the gift is valid.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4505,
+        "completion_tokens": 10,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045200000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL213",
+        "REL187",
+        "REL71",
+        "REL70",
+        "REL186",
+        "REL92",
+        "REL122",
+        "REL120",
+        "REL214",
+        "REL94"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"LEADS_TO\", \"The charitable gift and transfer are legally valid. (para. 27)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor, her husband and daughter had longstanding temple associations providing motivation to donate. (para. 17)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"ADDRESSES\", \"Whether the charitable gift and transfer were legally valid. (para. 8)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"ADDRESSES\", \"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"ADDRESSES\", \"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\")\n\nQuestion: What was the conclusion of the court regarding the validity of the gift?",
+      "answered_at": "2026-12-15T11:27:00-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What does the law say about the retraction of gifts?",
+      "answer": "The law states that gifts are non-refundable and irrevocable. A person who has made a gift cannot retract it, nor dictate to the trustee how the property is to be used. A donor cannot qualify, retract, or alter the terms of a gift after it is complete. A donor can only retain the power to change the terms of a gift or give directions regarding the further use of the funds by reserving the right to do so at the time the gift is made.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4615,
+        "completion_tokens": 100,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047650000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 8,
+      "triple_ids": [
+        "REL91",
+        "REL76",
+        "REL77",
+        "REL78",
+        "REL79",
+        "REL1",
+        "REL80",
+        "REL58"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"A donor cannot alter completed gift terms or dictate use unless authority was reserved when the gift was made. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Irrevocability protects charitable administration, beneficiaries and tax compliance. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"Mehar stated the donor never raised concerns about pressure from her son-in-law. (para. 14)\")\n\nQuestion: What does the law say about the retraction of gifts?",
+      "answered_at": "2026-12-15T11:27:02-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What is the burden of proof concerning the defense of duress?",
+      "answer": "The burden of proving the defense of duress lies on the party asserting it.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4495,
+        "completion_tokens": 17,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045205
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL116",
+        "REL89",
+        "REL115",
+        "REL171",
+        "REL174",
+        "REL176",
+        "REL177",
+        "REL173",
+        "REL207",
+        "REL209"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"ADDRESSES\", \"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"DERIVES_FROM\", \"Stein v. Schommer, 2006 BCSC 1551, para. 15: burden of proving duress.\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"ADDRESSES\", \"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"LEADS_TO\", \"The donor failed to establish duress invalidating the deed or transfer. (para. 25)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"LEADS_TO\", \"The charitable gift and transfer are legally valid. (para. 27)\")\n\nQuestion: What is the burden of proof concerning the defense of duress?",
+      "answered_at": "2026-12-15T11:27:02-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What is required for a claim of duress to be valid?",
+      "answer": "For a claim of duress to be valid, the pressure must amount to compulsion and must be illegitimate. Ordinary commercial pressure is not enough. Additionally, the person alleged to be coerced must have protested, had an alternative course open to them (such as an adequate legal remedy), received independent advice, and taken steps to cancel the contract as soon as the duress ceased.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4592,
+        "completion_tokens": 78,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004709
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL83",
+        "REL82",
+        "REL106",
+        "REL105",
+        "REL81",
+        "REL201",
+        "REL142",
+        "REL145",
+        "REL104",
+        "REL84"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"DERIVES_FROM\", \"R.P. v. British Columbia (Director of Child, Family and Community Services), 2015 BCSC 2302, para. 15: unlawful or illegal threats in establishing duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"DERIVES_FROM\", \"B.P.P.C. v. G.M.M., 2004 BCSC 540, para. 30: unlawful threats as a basis for duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"ADDRESSES\", \"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"ADDRESSES\", \"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\")\n(\"Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"LEADS_TO\", \"No unlawful threat, illegitimate pressure, physical compulsion or coercion was established. (para. 25)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"APPLIED_TO\", \"The donor characterized the meeting at her daughter's home as coercive; the court rejected this characterization. (paras. 9, 18)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"APPLIED_TO\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n(\"Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)\", \"ADDRESSES\", \"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\")\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n\nQuestion: What is required for a claim of duress to be valid?",
+      "answered_at": "2026-12-15T11:27:04-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What factors are considered in determining whether there has been compulsion in a duress claim?",
+      "answer": "Based on the case document and knowledge graph, the factors considered in determining whether there has been compulsion are:\n\n1.  Whether the person alleged to be coerced protested.\n2.  Whether the person had an alternative course open to them, such as an adequate legal remedy.\n3.  Whether the person received independent advice.\n4.  Whether the person took steps to cancel (\"avoid\") the contract as soon as the duress ceased.\n\nThese factors are derived from *Gorup-Paule v Palmatier, 2024 BCSC 353*, as cited in paragraphs [23] and [144]-[145] of the judgment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4685,
+        "completion_tokens": 147,
+        "cached_tokens": null,
+        "estimated_cost": 0.00049055
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL84",
+        "REL88",
+        "REL106",
+        "REL85",
+        "REL86",
+        "REL114",
+        "REL4",
+        "REL81",
+        "REL201",
+        "REL104"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Prompt attempts to avoid a transaction after duress ceases are relevant to compulsion. (para. 23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"ADDRESSES\", \"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\")\n(\"Protest is a relevant factor in determining compulsion. (para. 23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Availability of an alternative course or adequate legal remedy is relevant to compulsion. (para. 23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Prompt attempts to avoid a transaction after duress ceases are relevant to compulsion. (para. 23)\", \"ADDRESSES\", \"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)\", \"DERIVES_FROM\", \"Gorup-Paule v. Palmatier, 2024 BCSC 353, paras. 144–145: compulsion, illegitimate pressure and factors for assessing duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"LEADS_TO\", \"No unlawful threat, illegitimate pressure, physical compulsion or coercion was established. (para. 25)\")\n(\"Duress can invalidate consent where coercion prevents voluntary agreement. (paras. 22–23)\", \"ADDRESSES\", \"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\")\n\nQuestion: What factors are considered in determining whether there has been compulsion in a duress claim?",
+      "answered_at": "2026-12-15T11:27:06-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What did the court say about Ms. Akalirai's need for independent legal advice?",
+      "answer": "The court found that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, which was fully explained to her by her lawyer, Mr. Murtaza. The court noted that she was advised to take her time and obtain independent legal advice, and she signed a certificate confirming the documents were thoroughly reviewed with her. The court held that this independent advice supported her voluntary consent and was a factor in determining that there was no duress.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4542,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046845000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL170",
+        "REL49",
+        "REL48",
+        "REL161",
+        "REL47",
+        "REL162",
+        "REL160",
+        "REL46",
+        "REL163",
+        "REL55"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar was absent from execution and legal consultations. (para. 13)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar stated he encouraged careful consideration and independent legal advice. (paras. 13–14)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Gurvinder and Gurnam provided transportation but remained outside the private legal consultation. (para. 12)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder and Gurnam provided transportation but remained outside the private legal consultation. (para. 12)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Mehar was absent from execution and legal consultations. (para. 13)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n\nQuestion: What did the court say about Ms. Akalirai's need for independent legal advice?",
+      "answered_at": "2026-12-15T11:27:08-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What was the role of Gurnam Sandhu in relation to Ms. Akalirai's decision to donate her property?",
+      "answer": "Based on the court's findings, Gurnam Sandhu had **no involvement** in Ms. Akalirai's decision to donate her property. The court rejected Ms. Akalirai's allegations that he pressured her, facilitated the transaction, or was affiliated with the petitioner. Instead, the court found that:\n\n*   It was **Ms. Akalirai** who initially approached the petitioner about the donation.\n*   The meeting at her daughter's home was set up by **Ms. Akalirai**, not an ambush by Gurnam Sandhu.\n*   **Gurvinder Sandhu** (Gurnam's spouse and Ms. Akalirai's daughter) confirmed that the transfer was her mother's independent decision and that Gurnam Sandhu had no association with the petitioner or the temple.\n*   The court concluded that Gurnam Sandhu had no reason to pressure Ms. Akalirai to donate her property to the petitioner, as he attended a different temple and had no affiliation with the petitioner.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4610,
+        "completion_tokens": 218,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004937
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL30",
+        "REL24",
+        "REL34",
+        "REL23",
+        "REL65",
+        "REL37",
+        "REL64",
+        "REL38",
+        "REL57",
+        "REL9"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"Gurnam Sandhu died in August 2023 and provided no responding affidavit. (para. 12)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Gurvinder Sandhu stated the donation was her mother's independent decision. (para. 12)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Mehar Singh Sandhu was a director of the petitioner and met the donor to discuss the gift. (para. 13)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n\nQuestion: What was the role of Gurnam Sandhu in relation to Ms. Akalirai's decision to donate her property?",
+      "answered_at": "2026-12-15T11:27:12-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court view Ms. Akalirai's regret about the donation?",
+      "answer": "The court viewed Ms. Akalirai's regret as insufficient to invalidate the gift.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4476,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045045
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL187",
+        "REL70",
+        "REL71",
+        "REL213",
+        "REL186",
+        "REL215",
+        "REL120",
+        "REL91",
+        "REL69",
+        "REL121"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor, her husband and daughter had longstanding temple associations providing motivation to donate. (para. 17)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"LEADS_TO\", \"The charitable gift and transfer are legally valid. (para. 27)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"LEADS_TO\", \"Subsequent regret is insufficient to invalidate the gift. (para. 25)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"ADDRESSES\", \"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"ADDRESSES\", \"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\")\n\nQuestion: How did the court view Ms. Akalirai's regret about the donation?",
+      "answered_at": "2026-12-15T11:27:12-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What was the significance of the certificate of independent legal advice?",
+      "answer": "The certificate of independent legal advice was significant because it served as evidence that the donor obtained independent legal advice before executing the deed of gift and transfer, which is a relevant factor in assessing whether there was compulsion or whether consent was voluntary. Specifically, the lawyer, Mr. Murtaza, certified that he reviewed the documents with the donor, advised her of their legal effects, and that she did not appear to sign as a result of undue stress, fear, duress, improper understanding, undue influence, or false inducement. The donor signed the certificate confirming the documents were thoroughly reviewed. The court relied on this certificate to find that the gift was made of the donor's free will and was valid.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4551,
+        "completion_tokens": 142,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047640000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL163",
+        "REL50",
+        "REL165",
+        "REL52",
+        "REL55",
+        "REL164",
+        "REL168",
+        "REL53",
+        "REL113",
+        "REL51"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The certificate recorded no apparent duress, fear, undue stress, misunderstanding, undue influence or improper inducement. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The certificate recorded no apparent duress, fear, undue stress, misunderstanding, undue influence or improper inducement. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Murtaza certified that he reviewed the deed and Form A transfer and explained their legal consequences. (para. 15)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The donor signed the certificate acknowledging comprehensive review. (para. 15)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"ADDRESSES\", \"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Murtaza certified that he reviewed the deed and Form A transfer and explained their legal consequences. (para. 15)\")\n\nQuestion: What was the significance of the certificate of independent legal advice?",
+      "answered_at": "2026-12-15T11:27:15-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court conclude about the acts of third parties constituting duress?",
+      "answer": "The court concluded that the acts of a third party (specifically Gurnam Sandhu) do not constitute duress invalidating the gift. The court found that Gurnam Sandhu had no affiliation with the petitioner, attended a different temple, and had no apparent motive to pressure the donor. Furthermore, the court noted that the donor failed to identify any case law establishing that third-party conduct can constitute duress in these circumstances.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4583,
+        "completion_tokens": 88,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004715
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL68",
+        "REL67",
+        "REL66",
+        "REL201",
+        "REL64",
+        "REL65",
+        "REL143",
+        "REL82",
+        "REL83",
+        "REL145"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor identified no authority establishing third-party duress in the circumstances. (para. 26)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The court found Gurnam had no affiliation with the petitioner, attended a different temple and had no apparent motive to pressure the donor. (para. 17)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"LEADS_TO\", \"No unlawful threat, illegitimate pressure, physical compulsion or coercion was established. (para. 25)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"APPLIED_TO\", \"The court found Gurnam had no affiliation with the petitioner, attended a different temple and had no apparent motive to pressure the donor. (para. 17)\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"DERIVES_FROM\", \"B.P.P.C. v. G.M.M., 2004 BCSC 540, para. 30: unlawful threats as a basis for duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"DERIVES_FROM\", \"R.P. v. British Columbia (Director of Child, Family and Community Services), 2015 BCSC 2302, para. 15: unlawful or illegal threats in establishing duress.\")\n(\"Duress ordinarily involves a threat of unlawful or illegal conduct intended to compel a transaction. (para. 22)\", \"APPLIED_TO\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n\nQuestion: What did the court conclude about the acts of third parties constituting duress?",
+      "answered_at": "2026-12-15T11:27:17-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What is the implication of the ruling regarding the return of gifts?",
+      "answer": "The ruling implies that a completed gift is generally irrevocable and non-refundable, and subsequent regret by the donor is insufficient to invalidate a voluntarily completed gift or provide a legal basis for returning the property.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4533,
+        "completion_tokens": 44,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004599
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL186",
+        "REL125",
+        "REL214",
+        "REL124",
+        "REL69",
+        "REL189",
+        "REL21",
+        "REL20",
+        "REL91",
+        "REL193"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"APPLIED_TO\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The petitioner sought declarations concerning its legal ability to return the property. (para. 5)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n\nQuestion: What is the implication of the ruling regarding the return of gifts?",
+      "answered_at": "2026-12-15T11:27:18-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the court's decision regarding costs in this case?",
+      "answer": "There will be no order as to costs because neither the petitioner nor the Province sought costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4537,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045655
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL72",
+        "REL60",
+        "REL170",
+        "REL5",
+        "REL32",
+        "REL187",
+        "REL59",
+        "REL44",
+        "REL55",
+        "REL63"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether costs should be ordered when neither petitioner nor Province seeks them. (para. 28)\", \"ARISES_FROM\", \"Neither the petitioner nor the Province sought costs. (para. 28)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Stein v. Schommer, 2006 BCSC 1551, para. 15: burden of proving duress.\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n\nQuestion: What was the court's decision regarding costs in this case?",
+      "answered_at": "2026-12-15T11:27:18-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What legal principle regarding donor directions was referenced in the judgment?",
+      "answer": "The legal principle referenced is that donor directions must originate at the time the gift is completed, and a donor cannot alter the terms of a gift or dictate its use after it has been perfected unless they reserved the authority to do so at the time the gift was made.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4550,
+        "completion_tokens": 54,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046310000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL79",
+        "REL196",
+        "REL133",
+        "REL195",
+        "REL132",
+        "REL99",
+        "REL100",
+        "REL191",
+        "REL55",
+        "REL168"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"LEADS_TO\", \"The gift was valid notwithstanding the reserved lifetime residential entitlement; no independent revocation power was established. (paras. 4, 19–20, 27)\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"APPLIED_TO\", \"The donor requested return of the property in spring 2021. (para. 5)\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"APPLIED_TO\", \"The donor retained a lifetime right to reside in the property. (para. 4)\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"ADDRESSES\", \"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\")\n(\"Donor directions must originate at completion unless authority for subsequent directions is reserved. (para. 19)\", \"ADDRESSES\", \"Whether the reserved lifetime residential entitlement permits revocation or alteration; implicit subsidiary issue. (paras. 4, 19–20)\")\n(\"A donor cannot alter completed gift terms or dictate use unless authority was reserved when the gift was made. (para. 19)\", \"LEADS_TO\", \"The gift is generally irrevocable and asserted duress provides no legal basis for return. (paras. 19–20, 25–27)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n\nQuestion: What legal principle regarding donor directions was referenced in the judgment?",
+      "answered_at": "2026-12-15T11:27:20-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What aspect of Ms. Akalirai's mental health at the time of the donation was emphasized in the affidavits?",
+      "answer": "Ms. Akalirai's mental health was emphasized as being in a \"vulnerable mental state\" and not in a \"sound mental state\" at the time of the donation, due to the tragic murder of her grandson in January 2013. She deposed that she was unable to make well-informed decisions, lacked the ability to comprehend the documents she signed, and was in no position mentally or emotionally to make decisions regarding her home.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4576,
+        "completion_tokens": 93,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047155000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL14",
+        "REL9",
+        "REL37",
+        "REL22",
+        "REL63",
+        "REL54",
+        "REL167",
+        "REL187",
+        "REL15",
+        "REL158"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)\")\n(\"Whether the charitable gift and transfer were legally valid. (para. 8)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"Gurvinder Sandhu stated the donation was her mother's independent decision. (para. 12)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor initially pleaded duress, undue influence and lack of mental capacity but relied solely on duress at the hearing. (para. 7)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor was encouraged to take time and obtain independent legal advice. (para. 18(c))\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found the donor was encouraged to take time and obtain independent legal advice. (para. 18(c))\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Whether a completed charitable gift can be revoked or recovered. (paras. 19–20)\", \"ARISES_FROM\", \"On May 10, 2018, Nasib Kaur Akalirai executed a deed of gift transferring her interest in 2085 East 41st Avenue, Vancouver, to the petitioner. (para. 2)\")\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n\nQuestion: What aspect of Ms. Akalirai's mental health at the time of the donation was emphasized in the affidavits?",
+      "answered_at": "2026-12-15T11:27:21-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What did the court conclude about the credibility of the affidavits presented?",
+      "answer": "The court preferred the evidence of Mehar Singh Sandhu and Gurvinder Sandhu over that of Ms. Akalirai, finding obvious contradictions or inconsistencies in Ms. Akalirai's evidence and rejecting her allegations that she was pressured by Gurnam Sandhu.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4513,
+        "completion_tokens": 57,
+        "cached_tokens": null,
+        "estimated_cost": 0.00045985000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL31",
+        "REL59",
+        "REL172",
+        "REL24",
+        "REL173",
+        "REL32",
+        "REL174",
+        "REL34",
+        "REL65",
+        "REL60"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court identified contradictions in the evidence. (para. 16)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"The party asserting duress bears the burden of proving it. (paras. 21, 24)\", \"APPLIED_TO\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n\nQuestion: What did the court conclude about the credibility of the affidavits presented?",
+      "answered_at": "2026-12-15T11:27:22-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What did Ms. Akalirai claim about her understanding of the documents she signed?",
+      "answer": "Ms. Akalirai claimed that she was \"oblivious to the implications of the transfer\" and lacked the ability to comprehend the contents of the documents she signed. She also stated that she did not understand the documents she signed and that neither her representative nor Mr. Sandhu explained the documents to her.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4595,
+        "completion_tokens": 64,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046910000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL28",
+        "REL45",
+        "REL56",
+        "REL159",
+        "REL51",
+        "REL49",
+        "REL52",
+        "REL50",
+        "REL46",
+        "REL183"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged she did not understand the documents; the court found her lawyer fully explained them. (paras. 9, 11, 18)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The donor alleged she did not understand the documents; the court found her lawyer fully explained them. (paras. 9, 11, 18)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found Murtaza fully explained the documents. (para. 18(e))\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The donor alleged she did not understand the documents; the court found her lawyer fully explained them. (paras. 9, 11, 18)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Murtaza certified that he reviewed the deed and Form A transfer and explained their legal consequences. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar was absent from execution and legal consultations. (para. 13)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The certificate recorded no apparent duress, fear, undue stress, misunderstanding, undue influence or improper inducement. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"A voluntary transaction undertaken with knowledge of its consequences is not invalidated by duress absent sufficient coercion. (para. 25)\", \"APPLIED_TO\", \"The court found Murtaza fully explained the documents. (para. 18(e))\")\n\nQuestion: What did Ms. Akalirai claim about her understanding of the documents she signed?",
+      "answered_at": "2026-12-15T11:27:24-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What implications arise from the court's statement regarding the nature of gifts?",
+      "answer": "The implications are that gifts are non-refundable and irrevocable, meaning a donor cannot retract the gift, dictate how the property is used, or alter the terms of the gift after it has been perfected, unless they reserved the right to do so at the time the gift was made.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4682,
+        "completion_tokens": 61,
+        "cached_tokens": null,
+        "estimated_cost": 0.00047735
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL187",
+        "REL76",
+        "REL71",
+        "REL91",
+        "REL70",
+        "REL1",
+        "REL77",
+        "REL78",
+        "REL62",
+        "REL184"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"APPLIED_TO\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"A completed gift is generally irrevocable and non-refundable. (paras. 19–20)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor pursued the donation, understood its legal consequences and executed voluntarily. (para. 25)\")\n(\"Subsequent regret is insufficient to invalidate a voluntarily completed gift. (para. 25)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Whether subsequent regret provides a basis for invalidating or recovering a gift. (para. 25)\", \"ARISES_FROM\", \"The court found the donor, her husband and daughter had longstanding temple associations providing motivation to donate. (para. 17)\")\n(\"Satguru Ram Singh Satsang Charitable Foundation v. Akalirai, 2026 BCSC 717, Supreme Court of British Columbia, Justice Giaschi, March 31, 2026, Vancouver Registry, Docket S226198.\", \"CITES\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"A donor cannot alter completed gift terms or dictate use unless authority was reserved when the gift was made. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Completion divests the donor of donated property subject to original conditions or reserved rights. (para. 19)\", \"DERIVES_FROM\", \"Doukhobor Heritage Retreat Society #1999 v. Vancouver Foundation, 2020 BCCA 80, paras. 55–58: irrevocability of completed gifts and restrictions on donor control.\")\n(\"Whether the donor discharged her burden of proving duress. (paras. 21, 24–25)\", \"ARISES_FROM\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n(\"A voluntary transaction undertaken with knowledge of its consequences is not invalidated by duress absent sufficient coercion. (para. 25)\", \"APPLIED_TO\", \"The court found no unlawful or illegitimate threat, physical compulsion or coercion causing the gift. (para. 25)\")\n\nQuestion: What implications arise from the court's statement regarding the nature of gifts?",
+      "answered_at": "2026-12-15T11:27:25-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "What did the court say about Ms. Akalirai's allegations of undue influence?",
+      "answer": "The court noted that while Ms. Akalirai initially pleaded that the gift was invalid on the basis of undue influence (along with lack of mental capacity), she relied solely on duress as invalidating the gift by the time of the hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4578,
+        "completion_tokens": 51,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046545
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL32",
+        "REL44",
+        "REL23",
+        "REL41",
+        "REL33",
+        "REL34",
+        "REL24",
+        "REL150",
+        "REL64",
+        "REL28"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The court found Gurnam had no affiliation with the petitioner, attended a different temple and had no apparent motive to pressure the donor. (para. 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether alleged pressure amounted to illegitimate compulsion overcoming free will. (paras. 22–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged Gurnam Sandhu was affiliated with the petitioner and facilitated the transaction; the court rejected these allegations. (paras. 9, 12–18)\")\n(\"Pressure must amount to compulsion and be illegitimate; ordinary persuasion or commercial pressure is insufficient. (para. 23)\", \"APPLIED_TO\", \"The court preferred Mehar and Gurvinder's evidence. (para. 17)\")\n(\"Whether third-party conduct can constitute duress invalidating a gift. (para. 26)\", \"ARISES_FROM\", \"The donor alleged repeated pressure from Gurnam Sandhu in April 2018; the court rejected this allegation. (paras. 9, 17)\")\n(\"Whether alleged pressure invalidated the gift through duress. (paras. 21–25)\", \"ARISES_FROM\", \"The donor alleged she did not understand the documents; the court found her lawyer fully explained them. (paras. 9, 11, 18)\")\n\nQuestion: What did the court say about Ms. Akalirai's allegations of undue influence?",
+      "answered_at": "2026-12-15T11:27:26-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What did the court conclude about Ms. Akalirai's independent legal advice?",
+      "answer": "The court concluded that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, the documents were fully explained to her by her lawyer, and she signed the documents knowing their full legal effect.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4572,
+        "completion_tokens": 46,
+        "cached_tokens": null,
+        "estimated_cost": 0.00046410000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL170",
+        "REL48",
+        "REL55",
+        "REL47",
+        "REL50",
+        "REL163",
+        "REL49",
+        "REL46",
+        "REL160",
+        "REL161"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"The court found neither Gurnam nor Gurvinder participated in making the gift or retaining the lawyer. (para. 18(f))\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar stated he encouraged careful consideration and independent legal advice. (paras. 13–14)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"The court found the donor obtained independent legal advice before execution. (para. 18(d))\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder and Gurnam provided transportation but remained outside the private legal consultation. (para. 12)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"A certificate of independent legal advice dated May 24, 2018 was signed by Ghulam Murtaza and the donor, Exhibit H. (para. 15)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Mehar was absent from execution and legal consultations. (para. 13)\")\n(\"Whether independent legal advice and understanding supported voluntary consent. (paras. 15, 18, 23, 25)\", \"ARISES_FROM\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Gurvinder stated neither she nor Gurnam participated in the donor's financial or legal affairs or retained her lawyer. (para. 12)\")\n(\"Independent advice is relevant to assessing compulsion and voluntary consent. (para. 23)\", \"APPLIED_TO\", \"Gurvinder and Gurnam provided transportation but remained outside the private legal consultation. (para. 12)\")\n\nQuestion: What did the court conclude about Ms. Akalirai's independent legal advice?",
+      "answered_at": "2026-12-15T11:27:27-05:00"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_159",
+    "condition": "baseline",
+    "run": 1,
+    "top_k": null,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_159.txt",
+    "document_sha256": "d87b3000faa9421e8fdace380f7e95c8e910bc53897a160083dbbc0ee7bff544",
+    "questions_file": "outputs/questions/2026_BCSC_159_2026-12-09_1530_questions.json",
+    "questions_sha256": "5d43ce292c1c0da50491888680c76189c8e3ff440f12feb4da8cdc82a4d82954",
+    "subgraph_file": null,
+    "subgraph_sha256": null,
+    "triple_list": null,
+    "started": "2026-12-15T11:19:24-05:00",
+    "updated": "2026-12-15T11:20:09-05:00",
+    "totals": {
+      "prompt_tokens": 104705,
+      "completion_tokens": 2582,
+      "cached_tokens": null,
+      "estimated_cost": 0.010858
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the main issue in the case of Atlas Conglomerate of Ridiculous Proportions LLC v. NFT Technologies Inc.?",
+      "answer": "The main issue in the case was whether the plaintiff could enforce a default judgment obtained in Florida against the defendant, NFT Technologies Inc., in British Columbia. The defendant opposed enforcement on the grounds that the Florida judgment was not obtained in accordance with Canadian principles of natural justice and public policy, specifically arguing that the requirement for a corporate party to be represented by counsel (and the inability to self-represent) violated fundamental justice and Canadian morality. The court ultimately rejected these defences and ordered the enforcement of the judgment.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3499,
+        "completion_tokens": 102,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003652
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the main issue in the case of Atlas Conglomerate of Ridiculous Proportions LLC v. NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:19:27-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "Who represented the plaintiff and the defendant in this case?",
+      "answer": "Counsel for the Plaintiff: C.D. Rodocker\nCounsel for the Defendant: G.A. Cuttler, K.C.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3483,
+        "completion_tokens": 29,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035265
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who represented the plaintiff and the defendant in this case?",
+      "answered_at": "2026-12-15T11:19:28-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What was the outcome of the Florida court proceedings regarding NFT Technologies Inc.?",
+      "answer": "The Florida court granted a motion to withdraw filed by NFT Technologies Inc.'s counsel due to irreconcilable differences, which appeared to be caused by non-payment of fees. The court advised NFT that it could not be self-represented and set a deadline to retain new counsel, which NFT failed to meet, resulting in a default pursuant to Federal Rule 55. Consequently, the plaintiff obtained a default judgment in part on December 12, 2024, awarding $127,500 in compensatory damages plus interest, while denying the request for declaratory and equitable relief and the claim for full indemnity costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3486,
+        "completion_tokens": 134,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003687
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the outcome of the Florida court proceedings regarding NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:19:30-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What were the reasons given for the withdrawal of NFT's counsel in Florida?",
+      "answer": "The motion to withdraw filed by NFT's counsel cited irreconcilable differences as the reason for the withdrawal. The reason for the irreconcilable differences appears to have been non-payment of fees.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3487,
+        "completion_tokens": 41,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035485000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What were the reasons given for the withdrawal of NFT's counsel in Florida?",
+      "answered_at": "2026-12-15T11:19:30-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What did the Florida court require NFT Technologies Inc. to do by July 8, 2024?",
+      "answer": "The Florida court required NFT Technologies Inc. to retain new counsel and file a notice to that effect with the court by July 8, 2024.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3495,
+        "completion_tokens": 34,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035460000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the Florida court require NFT Technologies Inc. to do by July 8, 2024?",
+      "answered_at": "2026-12-15T11:19:31-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "What was the total amount sought by the plaintiff in the British Columbia court?",
+      "answer": "The plaintiff sought judgment for the amount of Canadian currency necessary to purchase $159,193.13 USD, or in the alternative, judgment in the amount of $220,291.45 CAD, plus contractual interest at 18% per annum (or alternatively, interest pursuant to the Court Order Interest Act), and contractual special costs on a solicitor and own client costs (full indemnity) basis (or in the alternative, special costs, or in the further alternative, costs).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3487,
+        "completion_tokens": 108,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003649000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the total amount sought by the plaintiff in the British Columbia court?",
+      "answered_at": "2026-12-15T11:19:33-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "On what basis did NFT Technologies Inc. oppose the enforcement of the Florida judgment?",
+      "answer": "NFT Technologies Inc. opposed the enforcement of the Florida judgment on the basis that it was not obtained in accordance with Canadian principles of natural justice. Specifically, the defendant relied on two defences:\n1.  **Breach of Fundamental Justice:** The defendant argued that the requirement for a corporate party to be represented by counsel, rather than allowing self-representation, deprived them of an opportunity to defend the action.\n2.  **Public Policy:** The defendant submitted that the requirement to be represented by counsel was contrary to Canadian principles of natural justice and the basic view of morality in Canada.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3488,
+        "completion_tokens": 120,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003668
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: On what basis did NFT Technologies Inc. oppose the enforcement of the Florida judgment?",
+      "answered_at": "2026-12-15T11:19:35-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "answer": "According to the case document, the two primary bases for declining to recognize and enforce a foreign judgment identified in *Beals v. Saldanha* are:\n\n1.  **A breach of fundamental justice**, in that the minimum standards of fairness required by Canadian courts were not applied by the foreign court.\n2.  **Public policy**, which prevents enforcement of a foreign judgment which is contrary to the Canadian concept of justice (specifically, whether the foreign law is contrary to the Canadian view of basic morality).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3495,
+        "completion_tokens": 105,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036525
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "answered_at": "2026-12-15T11:19:37-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What does the defence of natural justice require from the defendant seeking to impugn a foreign judgment?",
+      "answer": "The defence of natural justice requires the defendant to prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice. Specifically, the defendant must demonstrate that the foreign court failed to apply minimum standards of fairness, such as granting the defendant adequate notice of the claim and an opportunity to defend. The defence is restricted to the form of the foreign procedure and due process, not the merits of the case.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3490,
+        "completion_tokens": 86,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003619
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What does the defence of natural justice require from the defendant seeking to impugn a foreign judgment?",
+      "answered_at": "2026-12-15T11:19:39-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What did the judge find regarding NFT's opportunity to defend itself in the Florida proceedings?",
+      "answer": "The judge found that NFT was not deprived of its opportunity to defend the action. The judge concluded that the sole basis for the defendant's submission was \"impecuniosity, coupled with the proscription on self-representation for corporate bodies pursuant to the Florida procedural rules.\" The judge noted that while the requirement to be represented by counsel impeded NFT's ability to self-represent, it did not completely take away the right to defend the action, as the rules required participation through counsel rather than preventing participation entirely. Furthermore, the judge was not persuaded that NFT was \"wholly unable to retain counsel,\" noting there was no evidence that further advances from shareholders were unavailable and that NFT had prioritized other expenses over retaining counsel. Therefore, the judge found there was no denial of natural justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3489,
+        "completion_tokens": 158,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003726
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the judge find regarding NFT's opportunity to defend itself in the Florida proceedings?",
+      "answered_at": "2026-12-15T11:19:41-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "How did the judge view NFT Technologies Inc.'s claim of impecuniosity as a reason for not retaining counsel?",
+      "answer": "The judge was not persuaded that NFT was so impecunious that it was wholly unable to retain counsel. The judge noted there was no evidence that further advances from shareholders were unavailable to NFT in June 2024. Based on the evidence of Mr. Lloyd, the judge found it clear that NFT viewed other expenses as having greater priority than the retention of counsel in Florida.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3496,
+        "completion_tokens": 78,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003613
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the judge view NFT Technologies Inc.'s claim of impecuniosity as a reason for not retaining counsel?",
+      "answered_at": "2026-12-15T11:19:42-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What is the significance of the case Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao in relation to natural justice?",
+      "answer": "In relation to natural justice, the case *Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao* is significant because it identifies two common indicia of natural justice: that the defendant was given adequate notice of the claim and an opportunity to defend. However, the case explicitly notes that this list is not closed. Furthermore, it clarifies that \"participation\" in the proceedings is not merely a technical requirement but has a qualitative element.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3505,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036535000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the significance of the case Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao in relation to natural justice?",
+      "answered_at": "2026-12-15T11:19:44-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What was the court's conclusion regarding the public policy defence raised by NFT Technologies Inc.?",
+      "answer": "The court declined to give effect to the public policy defence advanced by NFT Technologies Inc., concluding that the proscription against corporate self-representation in Florida did not rise to the level of being contrary to the basic view of morality in Canada. The court noted that there is no absolute right to corporate self-representation in British Columbia, especially given that NFT was a publicly traded company at the time, and therefore the requirement to be represented by counsel was not deserving of condemnation.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3489,
+        "completion_tokens": 94,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036300000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's conclusion regarding the public policy defence raised by NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:19:45-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "answer": "The amount awarded to the plaintiff in Canadian funds was **$220,291.45 CAD**.\n\nIt was calculated as the Canadian currency equivalent necessary to purchase **$159,193.13 USD**, which was the amount outstanding on the Florida judgment at the time the notice of application was filed in July 2025. The court noted that this amount had since increased due to accrued interest, but instructed that if counsel could not agree on the specific updated amount, they could settle it before the Registrar.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3490,
+        "completion_tokens": 113,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036595000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "answered_at": "2026-12-15T11:19:47-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What type of interest did the court order on the judgment amount?",
+      "answer": "The court ordered interest pursuant to the Court Order Interest Act, R.S.B.C. 1996, c. 79.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3485,
+        "completion_tokens": 30,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035300000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What type of interest did the court order on the judgment amount?",
+      "answered_at": "2026-12-15T11:19:48-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What costs did the court award to the plaintiff in this case?",
+      "answer": "The court awarded the plaintiff costs of the proceeding at Scale B.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3485,
+        "completion_tokens": 14,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035060000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What costs did the court award to the plaintiff in this case?",
+      "answered_at": "2026-12-15T11:19:48-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What is the role of the court when assessing the fairness of a foreign judgment?",
+      "answer": "The enforcing court has a heightened duty to protect the interests of defendants when the judgment to be enforced is a foreign one. The court must be satisfied that minimum standards of fairness have been applied to the defendants by the foreign court. The court must ensure that the defendant was granted a fair process, which reasonably guarantees basic procedural safeguards such as judicial independence and fair ethical rules governing the participants in the judicial system. This assessment is mandatory and the enforcing court must be satisfied that fair process was used in awarding the judgment. The defence of natural justice is restricted to the form of the foreign procedure and due process, not the merits of the case.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3488,
+        "completion_tokens": 128,
+        "cached_tokens": null,
+        "estimated_cost": 0.000368
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the role of the court when assessing the fairness of a foreign judgment?",
+      "answered_at": "2026-12-15T11:19:50-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What did NFT Technologies Inc. fail to do that contributed to its default in the Florida proceedings?",
+      "answer": "NFT Technologies Inc. failed to comply with the Florida court's direction to retain new counsel and file a notice to that effect by the deadline of July 8, 2024.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3491,
+        "completion_tokens": 40,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035510000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did NFT Technologies Inc. fail to do that contributed to its default in the Florida proceedings?",
+      "answered_at": "2026-12-15T11:19:51-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "answer": "Justice Abrioux noted that Beals identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim, and an opportunity to defend—but explicitly notes that this is not a closed list. He also noted that \"Participation\" is not a merely technical requirement; it has, as the chambers judge held, a qualitative element.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3493,
+        "completion_tokens": 72,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003601
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "answered_at": "2026-12-15T11:19:52-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "How did the court view the concept of self-representation for corporate entities?",
+      "answer": "The court viewed the concept of self-representation for corporate entities as not being an absolute right. Specifically, the court noted that:\n\n1.  In British Columbia, representation by counsel on behalf of a corporate party is the norm, while representation by a corporate representative is \"very much the exception.\"\n2.  The ability of a corporation to be represented by someone other than a member of the bar is described as \"a matter of discretion or indulgence by the court,\" which should be exercised \"rarely and with caution.\"\n3.  There is no absolute right to corporate self-representation in BC.\n4.  The court declined to give effect to a public policy defence based on the requirement that the defendant be represented by counsel, stating that the proscription against corporate self-representation does not rise to the level of being contrary to the \"basic view of morality\" in Canada.\n5.  The court observed that if the defendant (a publicly traded company) had sought to self-represent in BC, it would have had no right to be so represented.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3487,
+        "completion_tokens": 219,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003815500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court view the concept of self-representation for corporate entities?",
+      "answered_at": "2026-12-15T11:19:55-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What was the legal status of NFT Technologies Inc. during the relevant time period in 2024?",
+      "answer": "NFT Technologies Inc. was a publicly traded company trading on the NEO Exchange.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3494,
+        "completion_tokens": 17,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035195
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the legal status of NFT Technologies Inc. during the relevant time period in 2024?",
+      "answered_at": "2026-12-15T11:19:56-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What were the consequences of NFT's failure to comply with the Florida court's requirements?",
+      "answer": "NFT was deemed to be in default pursuant to Federal Rule 55, and the plaintiff filed a motion for default judgment which was ultimately granted in part on December 12, 2024. The court awarded the plaintiff $127,500 in compensatory damages plus interest, as agreed upon in the contract, and denied the plaintiff's request for declaratory and equitable relief. Part of the claim, related to full indemnity costs, was denied.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3489,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036375000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What were the consequences of NFT's failure to comply with the Florida court's requirements?",
+      "answered_at": "2026-12-15T11:19:57-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What did the court conclude about the necessity of a fair process in the enforcement of foreign judgments?",
+      "answer": "The court concluded that the enforcing court must be satisfied that fair process was used in awarding the foreign judgment. The court noted that fair process is one that reasonably guarantees basic procedural safeguards such as judicial independence and fair ethical rules governing the participants in the judicial system. The court also stated that the defence of natural justice is restricted to the form of the foreign procedure and due process, not the merits of the case, and that the defendant carries the burden of proving that the foreign proceedings were contrary to Canadian notions of fundamental justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3491,
+        "completion_tokens": 105,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036485000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the necessity of a fair process in the enforcement of foreign judgments?",
+      "answered_at": "2026-12-15T11:19:59-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What does the term 'public policy' refer to in the context of enforcing foreign judgments?",
+      "answer": "In the context of enforcing foreign judgments, the term 'public policy' refers to a defence that prevents the enforcement of a foreign judgment which is contrary to the Canadian concept of justice. Specifically, it turns on whether the foreign law that underpins the foreign judgment is itself contrary to the basic view of morality in Canada. The defence must be directed at some aspect of the underlying law itself that is \"contrary to the fundamental morality of the Canadian legal system,\" not merely the result of the application of that law to the facts. The court noted that this defence is to be applied sparingly because it connotes a condemnation of the foreign law.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3490,
+        "completion_tokens": 129,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036835
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What does the term 'public policy' refer to in the context of enforcing foreign judgments?",
+      "answered_at": "2026-12-15T11:20:01-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What did the Florida court's order stipulate regarding NFT's ability to litigate pro se?",
+      "answer": "The Florida court's order stipulated that NFT could not, as a corporate party, be self-represented in the proceedings.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3491,
+        "completion_tokens": 27,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035315000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the Florida court's order stipulate regarding NFT's ability to litigate pro se?",
+      "answered_at": "2026-12-15T11:20:02-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What is the significance of the judgement amount awarded to the plaintiff in the context of the original contract?",
+      "answer": "The judgment amount awarded to the plaintiff represents the unpaid balance of a fixed-price contract where only partial payment was made by the defendant. The underlying claim related to an alleged breach of this contract, and the plaintiff obtained a judgment in Florida in December 2024 for the unpaid balance of US $127,500. The current judgment enforces this amount (converted to Canadian currency) plus accrued interest.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3492,
+        "completion_tokens": 86,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036209999999999997
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the significance of the judgement amount awarded to the plaintiff in the context of the original contract?",
+      "answered_at": "2026-12-15T11:20:03-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "answer": "The court cited the principle that \"the burden of alleging unfairness in the foreign legal system rests with the defendant in the foreign action\" and that \"The defendant carries the burden of proof.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3490,
+        "completion_tokens": 39,
+        "cached_tokens": null,
+        "estimated_cost": 0.00035485000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "answered_at": "2026-12-15T11:20:04-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What additional relief did the plaintiff seek beyond the judgement amount?",
+      "answer": "The plaintiff sought the following additional relief beyond the judgment amount:\n\n1.  Contractual interest on the judgment amount at 18% per annum, or in the alternative, interest pursuant to the *Court Order Interest Act*, R.S.B.C. 1996 c. 79.\n2.  Contractual special costs on a solicitor and own client costs (full indemnity) basis, or in the alternative, special costs, or in the further alternative, costs.\n3.  Such further and other relief as the Honourable Court deems just and may order.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3484,
+        "completion_tokens": 123,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036685
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What additional relief did the plaintiff seek beyond the judgement amount?",
+      "answered_at": "2026-12-15T11:20:05-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "How did the judge perceive the relationship between the requirement for corporate representation and the opportunity to defend?",
+      "answer": "The judge perceived that while the requirement for corporate representation impeded NFT's ability to choose to self-represent, it did not completely take away the right to defend the action. The judge noted that the Florida procedural rules did not prevent NFT from participating in the litigation, but rather required that it do so through counsel. Furthermore, the judge concluded that the requirement did not constitute a denial of natural justice because it did not deprive the defendant of an opportunity to defend, especially given that the defendant was not wholly unable to retain counsel but had prioritized other expenses.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3491,
+        "completion_tokens": 113,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036605000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the judge perceive the relationship between the requirement for corporate representation and the opportunity to defend?",
+      "answered_at": "2026-12-15T11:20:08-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "answer": "The plaintiff filed a notice of civil claim in this court on January 28, 2025, seeking judgment for the amount due and owing on the Florida judgment plus accrued interest.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3485,
+        "completion_tokens": 40,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003545000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "answered_at": "2026-12-15T11:20:09-05:00"
+    }
+  ]
+}

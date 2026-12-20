@@ -1,0 +1,759 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2025_BCSC_1326",
+    "condition": "two_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/2025_BCSC_1326.txt",
+    "document_sha256": "c0bcf158b31eca9935ae87578e9b944fa19c03dca4098186e7ab5083bf1f34ea",
+    "questions_file": "outputs/questions/2025_BCSC_1326_2026-12-03_2159_questions.json",
+    "questions_sha256": "1a9197e5a590ee26793abda2123324b0b16e5bf1189d06c8d92d4ec11c8804bc",
+    "subgraph_file": "outputs/subgraphs/2025_BCSC_1326/2025_BCSC_1326_k10_subgraph.json",
+    "subgraph_sha256": "4404955737a3a0b4d43fc8640fc4f8d9ba0fbe4d709088725649b5b2a64f2a2f",
+    "triple_list": "two_hop",
+    "started": "2026-12-15T11:14:59-05:00",
+    "updated": "2026-12-15T11:15:35-05:00",
+    "totals": {
+      "prompt_tokens": 100909,
+      "completion_tokens": 1822,
+      "cached_tokens": null,
+      "estimated_cost": 0.010364
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the primary legal claim made by the petitioners in this case?",
+      "answer": "The primary legal claim made by the petitioners was a declaration under s. 227 of the Business Corporations Act that the affairs of the respondents Golden Spigot Pub Ltd. and Six Mile Pub Ltd. were being conducted in a manner oppressive to the petitioners, along with an order that Golden Spigot be liquidated and an order appointing a liquidator.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3967,
+        "completion_tokens": 78,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004084
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_242",
+        "REL_064",
+        "REL_250",
+        "REL_054",
+        "REL_169",
+        "REL_015",
+        "REL_063",
+        "REL_233",
+        "REL_236",
+        "REL_048"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Petitioners requested omission of express oppression dismissal.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Petitioners requested omission of express oppression dismissal.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Whether Golden Spigot should be excluded from costs.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n\nQuestion: What was the primary legal claim made by the petitioners in this case?",
+      "answered_at": "2026-12-15T11:15:00-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was the outcome regarding the oppression remedy claimed by the petitioners?",
+      "answer": "The application for relief under s. 227 of the BCA is dismissed.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4044,
+        "completion_tokens": 18,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040710000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_120",
+        "REL_163",
+        "REL_165",
+        "REL_121",
+        "REL_068",
+        "REL_069",
+        "REL_167",
+        "REL_013",
+        "REL_166",
+        "REL_164"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Petitioners sought oppression declaration against Golden Spigot and Six Mile.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n\nQuestion: What was the outcome regarding the oppression remedy claimed by the petitioners?",
+      "answered_at": "2026-12-15T11:15:00-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "answer": "The relationship found between Eddy Ng and David Wong was that their acquisition of the shares of Six Mile Pub Ltd. through their company Golden Spigot was in substance a partnership undertaking.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4237,
+        "completion_tokens": 38,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004294000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_172",
+        "REL_018",
+        "REL_234",
+        "REL_046",
+        "REL_008",
+        "REL_175",
+        "REL_123",
+        "REL_001",
+        "REL_005",
+        "REL_201"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 324 permits just and equitable liquidation.\", \"APPLIED_TO\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Respondents argued David and Eddy were equal partners.\")\n(\"Whether Golden Spigot should be excluded from costs.\", \"ARISES_FROM\", \"Respondents argued David and Eddy were equal partners.\")\n(\"Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd., 2025 BCSC 1326; July 14, 2025; A. Saunders J.; Victoria; docket 247395; settlement of order and costs.\", \"REFERENCES\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"APPLIED_TO\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd., 2025 BCSC 1326; July 14, 2025; A. Saunders J.; Victoria; docket 247395; settlement of order and costs.\", \"CITES\", \"2025 BCSC 301: Earlier judgment rejecting oppression relief and granting just and equitable liquidation.\")\n(\"Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd., 2025 BCSC 1326; July 14, 2025; A. Saunders J.; Victoria; docket 247395; settlement of order and costs.\", \"CITES\", \"Marquez v. Zapiola, 2014 BCCA 35: Endorses substantial success.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"APPLIED_TO\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n\nQuestion: What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "answered_at": "2026-12-15T11:15:01-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What remedy did the court ultimately grant to the petitioners?",
+      "answer": "The court granted the petitioners an order that Golden Spigot be liquidated and dissolved pursuant to section 324 of the Business Corporations Act, and appointed C.E. Craig & Associates as liquidators. The court also dismissed the application for relief under section 227 of the BCA.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4033,
+        "completion_tokens": 63,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004127500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_169",
+        "REL_015",
+        "REL_288",
+        "REL_145",
+        "REL_216",
+        "REL_017",
+        "REL_106",
+        "REL_156",
+        "REL_250",
+        "REL_162"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Petitioners requested omission of express oppression dismissal.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Petitioners requested omission of express oppression dismissal.\")\n(\"Alternative routes to the same substantive remedy do not necessarily defeat overall success.\", \"LEADS_TO\", \"Petitioners collectively substantially succeeded by obtaining liquidation.\")\n(\"Alternative routes to the same substantive remedy do not necessarily defeat overall success.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Alternative routes to the same substantive remedy do not necessarily defeat overall success.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Alternative routes to the same substantive remedy do not necessarily defeat overall success.\", \"ADDRESSES\", \"Whether petitioners succeeded overall.\")\n(\"Alternative routes to the same substantive remedy do not necessarily defeat overall success.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n\nQuestion: What remedy did the court ultimately grant to the petitioners?",
+      "answered_at": "2026-12-15T11:15:03-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What procedural step did the parties take following the judgment on the merits?",
+      "answer": "The parties applied to settle the terms of the order flowing from the judgment and for a ruling on costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4008,
+        "completion_tokens": 22,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004041
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_167",
+        "REL_013",
+        "REL_211",
+        "REL_141",
+        "REL_125",
+        "REL_077",
+        "REL_183",
+        "REL_030",
+        "REL_263",
+        "REL_075"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Procedural amendments expand judicial costs discretion.\", \"APPLIED_TO\", \"Respondents argued circumstances and Eddy's conduct caused impasse.\")\n(\"Procedural amendments expand judicial costs discretion.\", \"DERIVES_FROM\", \"Lee v. Jarvie, 2013 BCCA 515: Expanded judicial discretion over costs.\")\n(\"Section 325 permits interested parties to apply for additional liquidation orders.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 325 permits interested parties to apply for additional liquidation orders.\", \"ADDRESSES\", \"Whether to grant additional litigation authority immediately.\")\n(\"Section 325 permits interested parties to apply for additional liquidation orders.\", \"APPLIED_TO\", \"Necessity of additional orders for liquidation or valuation was unclear.\")\n(\"Whether to grant additional litigation authority immediately.\", \"ARISES_FROM\", \"Necessity of additional orders for liquidation or valuation was unclear.\")\n(\"Section 325 permits interested parties to apply for additional liquidation orders.\", \"LEADS_TO\", \"Interested parties may apply under s. 325 if needed.\")\n(\"Section 325 permits interested parties to apply for additional liquidation orders.\", \"ADDRESSES\", \"Whether to order immediate surrender and accounting.\")\n\nQuestion: What procedural step did the parties take following the judgment on the merits?",
+      "answered_at": "2026-12-15T11:15:03-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "How did the respondents argue against awarding costs to the petitioners?",
+      "answer": "The respondents argued against awarding costs to the petitioners on the following grounds:\n\n1.  **Lack of Substantial Success:** They submitted that the petitioners were not substantially successful relative to the number and complexity of the claims advanced. The petitioners succeeded only on the \"just and equitable\" claim under s. 324, not on the s. 227 oppression remedy claims, which consumed most of the evidence and hearing time.\n2.  **Separate Groups of Petitioners:** They argued there were effectively separate groups of petitioners with overlapping yet distinct claims.\n3.  **No Fault/Impasse Circumstances:** They argued that the impasse arose not from fault on the petitioners' part, but from the parties' circumstances as determined by the Court.\n4.  **Eddy Ng's Conduct:** They submitted that any actions causing a breakdown in mutual trust and confidence were primarily on the part of Eddy Ng.\n5.  **Interest of Justice:** Based on the above factors, they argued it was not in the interests of justice to award costs and that the Court should order the parties to bear their own costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3983,
+        "completion_tokens": 242,
+        "cached_tokens": null,
+        "estimated_cost": 0.00043460000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_301",
+        "REL_162",
+        "REL_249",
+        "REL_063",
+        "REL_250",
+        "REL_064",
+        "REL_253",
+        "REL_067",
+        "REL_248",
+        "REL_060"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"LEADS_TO\", \"Petitioners awarded Scale B costs against all respondents except Golden Spigot and Six Mile.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n\nQuestion: How did the respondents argue against awarding costs to the petitioners?",
+      "answered_at": "2026-12-15T11:15:07-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What did the court say about the complexity of the claims in relation to costs?",
+      "answer": "The court stated that while the oppression remedy claim consumed more time during the hearing, this was a consequence of the complexity of the issue, not its importance. The court noted that looking at all disputed matters globally, the petitioners substantially succeeded because obtaining a liquidation order was the sole form of substantive relief sought, regardless of whether it was obtained through the oppression remedy or the just and equitable claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4049,
+        "completion_tokens": 80,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041690000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_086",
+        "REL_133",
+        "REL_082",
+        "REL_130",
+        "REL_037",
+        "REL_223",
+        "REL_090",
+        "REL_136",
+        "REL_149",
+        "REL_225"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Fotheringham: weigh relative importance globally rather than count claims.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Fotheringham: weigh relative importance globally rather than count claims.\", \"DERIVES_FROM\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Collective success may be assessed by common substantive objective.\", \"APPLIED_TO\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"DERIVES_FROM\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"APPLIED_TO\", \"Respondents argued circumstances and Eddy's conduct caused impasse.\")\n\nQuestion: What did the court say about the complexity of the claims in relation to costs?",
+      "answered_at": "2026-12-15T11:15:09-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What rationale did the court provide for awarding costs to the petitioners despite the dismissal of the oppression remedy?",
+      "answer": "The court awarded costs to the petitioners because, looking at all disputed matters globally, the petitioners \"substantially carried the day\" by obtaining the sole form of substantive relief sought: a liquidation order. The court reasoned that the oppression remedy claim, while a distinct cause of action that consumed more time due to its complexity, was merely an alternative route to achieving liquidation and was no more important than the \"just and equitable\" claim under s. 324. Additionally, the court rejected the respondents' argument that the impasse arose from the petitioners' fault, finding instead that it resulted from the respondents' refusal to acknowledge Eddy Ng's role as a partner and their failure to provide a means for the petitioners to realize the value of the capital contributions.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4044,
+        "completion_tokens": 159,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042825000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_039",
+        "REL_170",
+        "REL_068",
+        "REL_120",
+        "REL_069",
+        "REL_121",
+        "REL_168",
+        "REL_014",
+        "REL_167",
+        "REL_013"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Oppression was a distinct cause of action but only an alternative route to liquidation.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Oppression was a distinct cause of action but only an alternative route to liquidation.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n\nQuestion: What rationale did the court provide for awarding costs to the petitioners despite the dismissal of the oppression remedy?",
+      "answered_at": "2026-12-15T11:15:12-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What was the court's stance on the relationship between the claims of different petitioners?",
+      "answer": "The court found that while there were effectively separate groups of petitioners whose claims overlapped yet were distinct, the petitioners collectively substantially carried the day because they shared a common substantive objective: obtaining a liquidation order. The court assessed their success globally rather than by counting distinct claims or issues, noting that the declaration of oppressive conduct was a distinct cause of action but would have had no import beyond providing one of two available avenues to achieving liquidation, to which the petitioners were indifferent.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4010,
+        "completion_tokens": 98,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004157
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_105",
+        "REL_144",
+        "REL_223",
+        "REL_037",
+        "REL_085",
+        "REL_132",
+        "REL_242",
+        "REL_064",
+        "REL_236",
+        "REL_054"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Fotheringham may apply to multiple distinct causes of action.\", \"ADDRESSES\", \"Whether petitioners succeeded overall.\")\n(\"Fotheringham may apply to multiple distinct causes of action.\", \"DERIVES_FROM\", \"The Owners, Strata Plan LMS 3259 v. Sze Hang Holding Inc., 2017 BCCA 346: Potential application of Fotheringham to multiple causes of action.\")\n(\"Collective success may be assessed by common substantive objective.\", \"APPLIED_TO\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Fotheringham: weigh relative importance globally rather than count claims.\", \"ADDRESSES\", \"Whether petitioners succeeded overall.\")\n(\"Fotheringham: weigh relative importance globally rather than count claims.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n\nQuestion: What was the court's stance on the relationship between the claims of different petitioners?",
+      "answered_at": "2026-12-15T11:15:13-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What was the significance of the court's interpretation of the term 'substantial success'?",
+      "answer": "The court's interpretation of \"substantial success\" served as a rough and ready guide (approximately 75% or better) to determine which party won the \"event\" for the purpose of awarding costs, rather than requiring a meticulous mathematical examination of disputed matters. This standard was applied globally to all matters in dispute to assess whether the petitioners, who obtained the liquidation order they sought, substantially carried the day, thereby entitling them to costs despite the respondents' argument that the impasse arose from the parties' circumstances.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4040,
+        "completion_tokens": 109,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042035000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_140",
+        "REL_280",
+        "REL_147",
+        "REL_292",
+        "REL_134",
+        "REL_087",
+        "REL_139",
+        "REL_097",
+        "REL_279",
+        "REL_138"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Marquez endorses substantial success.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Marquez endorses substantial success.\", \"LEADS_TO\", \"Court need not resolve success versus substantial success because either is satisfied.\")\n(\"Collective success may be assessed by common substantive objective.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Collective success may be assessed by common substantive objective.\", \"LEADS_TO\", \"Petitioners collectively substantially succeeded by obtaining liquidation.\")\n(\"Fotheringham: approximately 75 percent is a rough guide, not a mathematical test.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Fotheringham: approximately 75 percent is a rough guide, not a mathematical test.\", \"ADDRESSES\", \"Whether costs require success or substantial success.\")\n(\"Marquez endorses substantial success.\", \"DERIVES_FROM\", \"Marquez v. Zapiola, 2014 BCCA 35: Endorses substantial success.\")\n(\"Marquez endorses substantial success.\", \"ADDRESSES\", \"Whether costs require success or substantial success.\")\n(\"Current rule does not expressly require measuring degree of success.\", \"LEADS_TO\", \"Court need not resolve success versus substantial success because either is satisfied.\")\n(\"Current rule does not expressly require measuring degree of success.\", \"DERIVES_FROM\", \"Service Corporation International (Canada) Ltd. (Graham Funeral Ltd.) v. Nunes-Pottinger Funeral Services & Crematorium Ltd., 2012 BCSC 1588: Current successful-party standard.\")\n\nQuestion: What was the significance of the court's interpretation of the term 'substantial success'?",
+      "answered_at": "2026-12-15T11:15:16-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "Which companies were explicitly mentioned in the costs order made by the court?",
+      "answer": "Golden Spigot Pub Ltd. and Six Mile Pub Ltd.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4081,
+        "completion_tokens": 14,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004102000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_063",
+        "REL_249",
+        "REL_002",
+        "REL_301",
+        "REL_162",
+        "REL_253",
+        "REL_067",
+        "REL_119",
+        "REL_095",
+        "REL_137"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd., 2025 BCSC 1326; July 14, 2025; A. Saunders J.; Victoria; docket 247395; settlement of order and costs.\", \"CITES\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"LEADS_TO\", \"Petitioners awarded Scale B costs against all respondents except Golden Spigot and Six Mile.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"ADDRESSES\", \"Which respondents bear costs and at what scale.\")\n(\"Current rule 14-1(9): successful party receives costs unless otherwise ordered.\", \"ADDRESSES\", \"Which respondents bear costs and at what scale.\")\n(\"Current rule 14-1(9): successful party receives costs unless otherwise ordered.\", \"DERIVES_FROM\", \"Service Corporation International (Canada) Ltd. (Graham Funeral Ltd.) v. Nunes-Pottinger Funeral Services & Crematorium Ltd., 2012 BCSC 1588: Current successful-party standard.\")\n\nQuestion: Which companies were explicitly mentioned in the costs order made by the court?",
+      "answered_at": "2026-12-15T11:15:16-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What did the court conclude about the interests of Golden Spigot and Six Mile in the context of the costs order?",
+      "answer": "The court concluded that Golden Spigot and Six Mile lacked an independent interest in resisting liquidation or in the ownership of their shares, and that holding them liable for costs would potentially erode the value of the petitioners' equitable interests. Consequently, the petitioners were awarded costs against all respondents except Golden Spigot and Six Mile.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4000,
+        "completion_tokens": 69,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041035
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_251",
+        "REL_051",
+        "REL_117",
+        "REL_162",
+        "REL_252",
+        "REL_056",
+        "REL_278",
+        "REL_153",
+        "REL_058",
+        "REL_253"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Golden Spigot lacked independent interest in resisting liquidation.\")\n(\"Whether Golden Spigot should be excluded from costs.\", \"ARISES_FROM\", \"Golden Spigot lacked independent interest in resisting liquidation.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"ADDRESSES\", \"Whether Golden Spigot should be excluded from costs.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Six Mile lacked independent interest in ownership of its shares.\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Six Mile lacked independent interest in ownership of its shares.\")\n(\"Current rule 14-1(9): successful party receives costs unless otherwise ordered.\", \"LEADS_TO\", \"Petitioners awarded Scale B costs against all respondents except Golden Spigot and Six Mile.\")\n(\"Current rule 14-1(9): successful party receives costs unless otherwise ordered.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n\nQuestion: What did the court conclude about the interests of Golden Spigot and Six Mile in the context of the costs order?",
+      "answered_at": "2026-12-15T11:15:18-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "answer": "The court stated that while Eddy Ng and David Wong initially appeared to intend to be equal partners, David quickly became the owner of a greater share of the company's equity and then consolidated his position by purchasing shares of other minority owners.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4042,
+        "completion_tokens": 48,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004114
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_175",
+        "REL_018",
+        "REL_172",
+        "REL_122",
+        "REL_201",
+        "REL_042",
+        "REL_234",
+        "REL_046",
+        "REL_226",
+        "REL_061"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"APPLIED_TO\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Section 324 permits just and equitable liquidation.\", \"APPLIED_TO\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Section 324 permits just and equitable liquidation.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"APPLIED_TO\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n(\"Whether circumstances or conduct justify denying costs.\", \"ARISES_FROM\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Respondents argued David and Eddy were equal partners.\")\n(\"Whether Golden Spigot should be excluded from costs.\", \"ARISES_FROM\", \"Respondents argued David and Eddy were equal partners.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"APPLIED_TO\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n\nQuestion: What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "answered_at": "2026-12-15T11:15:19-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "How did the petitioners propose the order regarding the oppression remedy claim?",
+      "answer": "The petitioners proposed that there be no specific mention made in the order of the oppression remedy claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4057,
+        "completion_tokens": 21,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040885000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_167",
+        "REL_013",
+        "REL_168",
+        "REL_021",
+        "REL_163",
+        "REL_120",
+        "REL_165",
+        "REL_121",
+        "REL_069",
+        "REL_068"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Petitioners sought oppression declaration against Golden Spigot and Six Mile.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n\nQuestion: How did the petitioners propose the order regarding the oppression remedy claim?",
+      "answered_at": "2026-12-15T11:15:19-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What did the respondents submit about the nature of the dispute between the parties?",
+      "answer": "The respondents submitted that the impasse between the petitioners and the respondents arose not out of any fault on their part, but out of the parties' circumstances. They further submitted that to the extent there were actions that caused a breakdown in mutual trust and confidence, those were primarily actions on the part of Eddy Ng. Additionally, they argued that the proceeding was essentially a dispute between majority and minority shareholders, though they noted that the analogy was flawed because David and Eddy were equal partners who later became unequal.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3978,
+        "completion_tokens": 103,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041325
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_061",
+        "REL_230",
+        "REL_242",
+        "REL_064",
+        "REL_037",
+        "REL_223",
+        "REL_041",
+        "REL_211",
+        "REL_168",
+        "REL_014"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n(\"Conduct contributing to the impasse is relevant to costs discretion.\", \"APPLIED_TO\", \"Court found respondents' refusal to recognize Eddy's partnership role largely caused impasse.\")\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Collective success may be assessed by common substantive objective.\", \"APPLIED_TO\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Whether circumstances or conduct justify denying costs.\", \"ARISES_FROM\", \"Respondents argued circumstances and Eddy's conduct caused impasse.\")\n(\"Procedural amendments expand judicial costs discretion.\", \"APPLIED_TO\", \"Respondents argued circumstances and Eddy's conduct caused impasse.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n\nQuestion: What did the respondents submit about the nature of the dispute between the parties?",
+      "answered_at": "2026-12-15T11:15:21-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What was Justice Saunders' view on the costs awarded to the petitioners?",
+      "answer": "Justice Saunders awarded the petitioners their costs at Scale B against all respondents except Golden Spigot and Six Mile. He found that the petitioners substantially succeeded overall because obtaining a liquidation order was their sole substantive objective, regardless of whether it was achieved through the oppression remedy (s. 227) or the just and equitable remedy (s. 324). He rejected the respondents' argument that the petitioners should bear their own costs due to Eddy Ng's conduct, concluding that the impasse arose largely from the respondents' refusal to acknowledge Eddy's role as a partner and their refusal to provide a means to realize the value of the capital contribution. He also agreed with the petitioners that the costs order should not be made against Golden Spigot or Six Mile, as holding them liable would erode the value of the petitioners' equitable interests.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3991,
+        "completion_tokens": 178,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004258
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_301",
+        "REL_162",
+        "REL_249",
+        "REL_063",
+        "REL_084",
+        "REL_131",
+        "REL_250",
+        "REL_064",
+        "REL_248",
+        "REL_038"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"LEADS_TO\", \"Petitioners awarded Scale B costs against all respondents except Golden Spigot and Six Mile.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners requested exclusion of both companies from costs.\")\n(\"Gold: substantially successful parties ordinarily receive costs.\", \"ADDRESSES\", \"Whether petitioners succeeded overall.\")\n(\"Gold: substantially successful parties ordinarily receive costs.\", \"DERIVES_FROM\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Which respondents bear costs and at what scale.\", \"ARISES_FROM\", \"Petitioners were minority shareholders relative to respondent shareholders and David's subgroup.\")\n(\"Costs may be awarded against selected respondents to achieve a just result.\", \"APPLIED_TO\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n\nQuestion: What was Justice Saunders' view on the costs awarded to the petitioners?",
+      "answered_at": "2026-12-15T11:15:24-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "answer": "The court concluded that the additional provisions requested by the petitioners were premature. The judge determined that it was far from clear at that stage that such orders (directing the surrender of property, preparation of financial statements, investigation of affairs, and authority to commence legal proceedings) would be necessary to conduct the liquidation in an orderly manner or to value corporate assets. Consequently, the court held that there was nothing in the circumstances to justify short-circuiting the statutory process provided by BCA s. 325, which allows interested parties to apply for such orders later if needed.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3969,
+        "completion_tokens": 117,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041445
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_186",
+        "REL_126",
+        "REL_185",
+        "REL_027",
+        "REL_080",
+        "REL_184",
+        "REL_025",
+        "REL_267",
+        "REL_169",
+        "REL_015"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Additional directions are premature where necessity is unclear.\", \"APPLIED_TO\", \"Petitioners requested liquidator authority over legal proceedings.\")\n(\"Additional directions are premature where necessity is unclear.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Additional directions are premature where necessity is unclear.\", \"APPLIED_TO\", \"Petitioners requested financial statements and investigation of corporate affairs and officers.\")\n(\"Whether to order immediate statements and investigation.\", \"ARISES_FROM\", \"Petitioners requested financial statements and investigation of corporate affairs and officers.\")\n(\"Additional directions are premature where necessity is unclear.\", \"ADDRESSES\", \"Whether to grant additional litigation authority immediately.\")\n(\"Additional directions are premature where necessity is unclear.\", \"APPLIED_TO\", \"Petitioners requested David surrender property and account for funds.\")\n(\"Whether to order immediate surrender and accounting.\", \"ARISES_FROM\", \"Petitioners requested David surrender property and account for funds.\")\n(\"Additional directions are premature where necessity is unclear.\", \"LEADS_TO\", \"Interested parties may apply under s. 325 if needed.\")\n(\"A distinct adjudicated cause of action should be expressly addressed in the order.\", \"APPLIED_TO\", \"Petitioners requested omission of express oppression dismissal.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Petitioners requested omission of express oppression dismissal.\")\n\nQuestion: What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "answered_at": "2026-12-15T11:15:27-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What was the outcome of the petitioners' claim for relief under s. 227 of the BCA?",
+      "answer": "The application for relief under s. 227 of the BCA is dismissed.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4080,
+        "completion_tokens": 18,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004107
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_254",
+        "REL_120",
+        "REL_255",
+        "REL_121",
+        "REL_164",
+        "REL_013",
+        "REL_163",
+        "REL_012",
+        "REL_165",
+        "REL_017"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"LEADS_TO\", \"Section 227 application expressly dismissed.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"LEADS_TO\", \"Section 227 application expressly dismissed.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Petitioners sought oppression declaration against Golden Spigot and Six Mile.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Petitioners sought oppression declaration against Golden Spigot and Six Mile.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n\nQuestion: What was the outcome of the petitioners' claim for relief under s. 227 of the BCA?",
+      "answered_at": "2026-12-15T11:15:27-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court interpret the actions leading to the breakdown of trust between the parties?",
+      "answer": "The court interpreted the actions leading to the breakdown of trust as primarily being on the part of Eddy Ng, while also noting that the impasse arose largely from the respondents' refusal to acknowledge Eddy's role as a partner and their refusal to provide means for the petitioners to realize the value of Eddy's capital contribution and the family's servicing of the debt.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4020,
+        "completion_tokens": 75,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004132500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_176",
+        "REL_040",
+        "REL_073",
+        "REL_123",
+        "REL_127",
+        "REL_258",
+        "REL_175",
+        "REL_018",
+        "REL_173",
+        "REL_019"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"APPLIED_TO\", \"Mutual trust and confidence broke down.\")\n(\"Whether circumstances or conduct justify denying costs.\", \"ARISES_FROM\", \"Mutual trust and confidence broke down.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"ADDRESSES\", \"Whether to order liquidation under s. 324.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"DERIVES_FROM\", \"2025 BCSC 301: Earlier judgment rejecting oppression relief and granting just and equitable liquidation.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"LEADS_TO\", \"Golden Spigot liquidated and dissolved under s. 324.\")\n(\"Breakdown of trust in a substantive partnership may justify liquidation.\", \"APPLIED_TO\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Eddy Ng and David Wong acquired Six Mile shares through Golden Spigot in a substantive partnership.\")\n(\"Section 324 permits just and equitable liquidation.\", \"APPLIED_TO\", \"Mutual trust and confidence broke down.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Mutual trust and confidence broke down.\")\n\nQuestion: How did the court interpret the actions leading to the breakdown of trust between the parties?",
+      "answered_at": "2026-12-15T11:15:28-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "answer": "The court referenced the \"substantial success\" standard, as established in *Gold v. Gold* and *Fotheringham v. Fotheringham*, which involves a four-step inquiry: identifying the matters in dispute, assessing their weight or importance, making a global determination of which party substantially succeeded, and considering whether there are reasons to depart from the ordinary order of costs. The court also noted that under the current Supreme Court Civil Rules, the standard is simply \"success,\" but the principles from *Fotheringham* may still be applicable in cases with multiple causes of action.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4112,
+        "completion_tokens": 117,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042875000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_149",
+        "REL_111",
+        "REL_082",
+        "REL_130",
+        "REL_090",
+        "REL_136",
+        "REL_148",
+        "REL_225",
+        "REL_002",
+        "REL_091"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"ADDRESSES\", \"Whether circumstances or conduct justify denying costs.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"DERIVES_FROM\", \"Fotheringham v. Fotheringham, 2001 BCSC 1321: Global assessment of substantial success.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"DERIVES_FROM\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"DERIVES_FROM\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Court may deny ordinary costs where circumstances justify departure.\", \"APPLIED_TO\", \"Respondents argued circumstances and Eddy's conduct caused impasse.\")\n(\"Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd., 2025 BCSC 1326; July 14, 2025; A. Saunders J.; Victoria; docket 247395; settlement of order and costs.\", \"CITES\", \"Gold v. Gold, 1993 CanLII 1248 (BCCA): Costs ordinarily follow substantial success.\")\n(\"Fotheringham: identify matters, weigh importance, assess overall success and consider departure from ordinary costs.\", \"ADDRESSES\", \"Whether circumstances or conduct justify denying costs.\")\n\nQuestion: What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "answered_at": "2026-12-15T11:15:31-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court determine regarding the corporate interests of Six Mile in the context of the liquidation?",
+      "answer": "The court determined that Six Mile was not to be liquidated and likely to be sold as a going concern, and that it lacked an independent corporate interest in whether its shares were owned by Golden Spigot or any other entity.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3978,
+        "completion_tokens": 47,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040485
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_057",
+        "REL_246",
+        "REL_056",
+        "REL_245",
+        "REL_241",
+        "REL_160",
+        "REL_055",
+        "REL_237",
+        "REL_058",
+        "REL_247"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Six Mile was not to be liquidated and likely to be sold as a going concern.\")\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Six Mile was not to be liquidated and likely to be sold as a going concern.\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Six Mile lacked independent interest in ownership of its shares.\")\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Six Mile lacked independent interest in ownership of its shares.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Six Mile was not to be liquidated and likely to be sold as a going concern.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"DERIVES_FROM\", \"Supreme Court Civil Rules, rule 14-1(9).\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Respondents argued corporate and shareholder interests aligned.\")\n(\"Corporate interests may be distinguished from shareholder interests.\", \"APPLIED_TO\", \"Respondents argued corporate and shareholder interests aligned.\")\n(\"Whether Six Mile should be excluded from costs.\", \"ARISES_FROM\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n(\"Corporate respondents may be excluded where liability would unjustly erode successful parties' interests.\", \"APPLIED_TO\", \"Corporate costs liability could erode petitioners' equitable interests.\")\n\nQuestion: What did the court determine regarding the corporate interests of Six Mile in the context of the liquidation?",
+      "answered_at": "2026-12-15T11:15:32-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What did the court conclude about the necessity of the oppression remedy in achieving liquidation?",
+      "answer": "The court concluded that the oppression remedy claim was a distinct cause of action that should be treated as such and addressed explicitly in the order, noting that the petitioners would have been indifferent to whether the liquidation order was obtained through the oppression remedy (s. 227) or the just and equitable remedy (s. 324), as both were merely available avenues to achieving the same substantive relief.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4058,
+        "completion_tokens": 84,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041840000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_121",
+        "REL_069",
+        "REL_070",
+        "REL_165",
+        "REL_017",
+        "REL_166",
+        "REL_013",
+        "REL_128",
+        "REL_179",
+        "REL_255"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether to order liquidation under s. 324.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"DERIVES_FROM\", \"2025 BCSC 301: Earlier judgment rejecting oppression relief and granting just and equitable liquidation.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"APPLIED_TO\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"LEADS_TO\", \"Section 227 application expressly dismissed.\")\n\nQuestion: What did the court conclude about the necessity of the oppression remedy in achieving liquidation?",
+      "answered_at": "2026-12-15T11:15:34-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the date of the hearing for this case?",
+      "answer": "June 17, 2025",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4004,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040205000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_036",
+        "REL_220",
+        "REL_037",
+        "REL_223",
+        "REL_082",
+        "REL_151",
+        "REL_039",
+        "REL_215",
+        "REL_038",
+        "REL_221"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Oppression consumed more hearing time because of complexity, not importance.\")\n(\"Complexity and hearing time do not determine relative importance.\", \"APPLIED_TO\", \"Oppression consumed more hearing time because of complexity, not importance.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Collective success may be assessed by common substantive objective.\", \"APPLIED_TO\", \"Respondents argued petitioner groups had overlapping but distinct claims.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"ADDRESSES\", \"Whether hearing time, complexity or distinct petitioner groups defeat costs.\")\n(\"Former rule 57(15): costs may be allocated to particular issues.\", \"DERIVES_FROM\", \"Former Supreme Court Rules, B.C. Reg. 221/90, rules 57(9) and 57(15).\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Oppression was a distinct cause of action but only an alternative route to liquidation.\")\n(\"Fotheringham may apply to multiple distinct causes of action.\", \"APPLIED_TO\", \"Oppression was a distinct cause of action but only an alternative route to liquidation.\")\n(\"Whether hearing time, complexity or distinct petitioner groups defeat costs.\", \"ARISES_FROM\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n(\"Complexity and hearing time do not determine relative importance.\", \"APPLIED_TO\", \"Liquidation was petitioners' sole substantive objective regardless of statutory route.\")\n\nQuestion: What was the date of the hearing for this case?",
+      "answered_at": "2026-12-15T11:15:34-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "Who were the liquidators appointed by the court?",
+      "answer": "C.E. Craig & Associates",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4054,
+        "completion_tokens": 7,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004064500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_259",
+        "REL_124",
+        "REL_178",
+        "REL_128",
+        "REL_074",
+        "REL_177",
+        "REL_022",
+        "REL_179",
+        "REL_021",
+        "REL_020"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Court may appoint a liquidator under the liquidation framework.\", \"LEADS_TO\", \"C.E. Craig & Associates appointed liquidators.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"APPLIED_TO\", \"Earlier judgment granted liquidation and appointed C.E. Craig & Associates.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"DERIVES_FROM\", \"2025 BCSC 301: Earlier judgment rejecting oppression relief and granting just and equitable liquidation.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"ADDRESSES\", \"Whether to appoint C.E. Craig & Associates.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Whether to appoint C.E. Craig & Associates.\", \"ARISES_FROM\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Court may appoint a liquidator under the liquidation framework.\", \"APPLIED_TO\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Respondents requested express dismissal of oppression and formal liquidation and appointment orders.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Earlier judgment granted liquidation and appointed C.E. Craig & Associates.\")\n\nQuestion: Who were the liquidators appointed by the court?",
+      "answered_at": "2026-12-15T11:15:35-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What section of the Business Corporations Act was the oppression remedy claim based on?",
+      "answer": "Section 227",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4070,
+        "completion_tokens": 6,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004079
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL_120",
+        "REL_163",
+        "REL_121",
+        "REL_069",
+        "REL_068",
+        "REL_166",
+        "REL_013",
+        "REL_164",
+        "REL_165",
+        "REL_017"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Petitioners sought oppression declaration against Golden Spigot and Six Mile.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"DERIVES_FROM\", \"Business Corporations Act (British Columbia), sections 227, 324 and 325; citation in supplied text: S.B.C. 1996, c. 57.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"ADDRESSES\", \"Whether oppression dismissal must be express.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Whether oppression dismissal must be express.\", \"ARISES_FROM\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Section 227 provides oppression relief subject to statutory requirements.\", \"APPLIED_TO\", \"Earlier judgment found no grounds for oppression relief.\")\n(\"Section 227(3) permits liquidation as oppression relief.\", \"APPLIED_TO\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n(\"Whether to order liquidation under s. 324.\", \"ARISES_FROM\", \"Petitioners sought liquidation of Golden Spigot and appointment of liquidator through s. 227(3) or s. 324.\")\n\nQuestion: What section of the Business Corporations Act was the oppression remedy claim based on?",
+      "answered_at": "2026-12-15T11:15:35-05:00"
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_717",
+    "condition": "baseline",
+    "run": 1,
+    "top_k": null,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_717.txt",
+    "document_sha256": "054e0ecb5df6f5402ad7506e48c3ac5c996812378a959d85673e076799b71efb",
+    "questions_file": "outputs/questions/2026_BCSC_717_2026-12-09_1533_questions.json",
+    "questions_sha256": "fd681444624b6c86db52efb29669e37fdbd47fa5eba2e522680309c7b3d3f48c",
+    "subgraph_file": null,
+    "subgraph_sha256": null,
+    "triple_list": null,
+    "started": "2026-12-15T11:25:59-05:00",
+    "updated": "2026-12-15T11:26:46-05:00",
+    "totals": {
+      "prompt_tokens": 117853,
+      "completion_tokens": 2587,
+      "cached_tokens": null,
+      "estimated_cost": 0.012173
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the date on which the transfer of the property was registered?",
+      "answer": "May 24, 2018",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3926,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039425
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the date on which the transfer of the property was registered?",
+      "answered_at": "2026-12-15T11:26:00-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was Ms. Akalirai's relationship with the property after the transfer?",
+      "answer": "Ms. Akalirai continued to reside in the property and is entitled to do so until her death.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039635
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was Ms. Akalirai's relationship with the property after the transfer?",
+      "answered_at": "2026-12-15T11:26:00-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What amount was the charitable donation receipt issued to Ms. Akalirai?",
+      "answer": "$1,625,000",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3928,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039445
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What amount was the charitable donation receipt issued to Ms. Akalirai?",
+      "answered_at": "2026-12-15T11:26:01-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What prompted the petitioner to file a petition regarding the property?",
+      "answer": "Ms. Akalirai requested that the petitioner return the property to her in or about the spring of 2021. The petitioner had concerns about its ability to return the property to Ms. Akalirai, which prompted the petition.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3924,
+        "completion_tokens": 52,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004002000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What prompted the petitioner to file a petition regarding the property?",
+      "answered_at": "2026-12-15T11:26:02-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "Who are the respondents to the petition?",
+      "answer": "The respondents to the petition are Ms. Akalirai (Nasib Kaur Akalirai) and His Majesty the King in Right of the Province of British Columbia (the \"Province\").",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3920,
+        "completion_tokens": 42,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039830000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who are the respondents to the petition?",
+      "answered_at": "2026-12-15T11:26:03-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "On what basis did Ms. Akalirai argue that the gift was invalid?",
+      "answer": "Ms. Akalirai argued that the gift was invalid on the basis of duress. Although she initially pleaded that the gift was invalid on the basis of undue influence or lack of mental capacity, she relied solely on duress as invalidating the gift by the time of the hearing.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 59,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040175000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: On what basis did Ms. Akalirai argue that the gift was invalid?",
+      "answered_at": "2026-12-15T11:26:04-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What was the key issue the court had to determine in this case?",
+      "answer": "The key issue before the court was whether the gift of the property to the petitioner was legal and valid.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3926,
+        "completion_tokens": 22,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039590000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the key issue the court had to determine in this case?",
+      "answered_at": "2026-12-15T11:26:05-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What did Ms. Akalirai allege about her mental state at the time of the transfer?",
+      "answer": "Ms. Akalirai alleged that she was not in a sound mental state at the time of the transfer due to the loss of her grandson (who was murdered in January 2013). She further deposed that she was in a vulnerable mental state, unable to make well-informed decisions, and lacked the ability to comprehend the contents of the documents she signed. She also stated that between June 2016 and May 2018 she was not \"in a sound mental state\" and was in no position mentally or emotionally to be making any decisions regarding her home.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3932,
+        "completion_tokens": 122,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004115
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Ms. Akalirai allege about her mental state at the time of the transfer?",
+      "answered_at": "2026-12-15T11:26:07-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What did Gurnam Sandhu's spouse state regarding her involvement in her mother's financial affairs?",
+      "answer": "She and Gurnam Sandhu had no involvement in her mother's financial or legal affairs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3932,
+        "completion_tokens": 20,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039620000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Gurnam Sandhu's spouse state regarding her involvement in her mother's financial affairs?",
+      "answered_at": "2026-12-15T11:26:08-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What did Mehar Singh Sandhu assert in his affidavits about Ms. Akalirai's decision to donate her residence?",
+      "answer": "Mehar Singh Sandhu asserted in his affidavits that:\n\n*   Ms. Akalirai initially approached him and told him she wanted to donate her residence to the petitioner in April 2018.\n*   A week later, she called him and told him she wanted to proceed with the donation.\n*   He visited her at her daughter's house where he told her to think it over and to obtain independent legal advice before making such a gift.\n*   She told him she did not need advice.\n*   He told the daughter and son-in-law to make sure Ms. Akalirai got legal advice before making the gift.\n*   He repeatedly told her to think about it and to obtain independent legal advice.\n*   Gurnam Sandhu did not have a close affiliation with the petitioner and had no affiliation whatsoever with the petitioner.\n*   The meeting at the house was not an ambush but was prompted by Ms. Akalirai contacting him to proceed with the donation.\n*   No one else was at the home when he met with Ms. Akalirai.\n*   Ms. Akalirai never raised any concerns with him about being pressured by her son-in-law.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3939,
+        "completion_tokens": 258,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004326
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Mehar Singh Sandhu assert in his affidavits about Ms. Akalirai's decision to donate her residence?",
+      "answered_at": "2026-12-15T11:26:12-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What did the court find about the nature of the meeting at Ms. Akalirai's daughter's home?",
+      "answer": "The court found that the meeting at the daughter's home was not an ambush, but rather a meeting that was set up by Ms. Akalirai. At this meeting, Ms. Akalirai was specifically advised to take her time about making a decision regarding the gift and was told to get independent legal advice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3935,
+        "completion_tokens": 66,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004034
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court find about the nature of the meeting at Ms. Akalirai's daughter's home?",
+      "answered_at": "2026-12-15T11:26:13-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What was the conclusion of the court regarding the validity of the gift?",
+      "answer": "The court concluded that the gift is valid.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3926,
+        "completion_tokens": 10,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003941
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the conclusion of the court regarding the validity of the gift?",
+      "answered_at": "2026-12-15T11:26:13-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What does the law say about the retraction of gifts?",
+      "answer": "The law states that gifts are non-refundable and irrevocable. A person who has made a gift cannot retract it, nor dictate to the trustee how the property is to be used. A donor who has made a gift cannot qualify, retract, or alter the terms of the gift after it is complete. Unless the gift or trust is conditional, the donor has no further right to control the property or monies in question. A donor can only retain the power to change the terms of a gift or trust, or to give directions as to the further use of the funds, by reserving the right to do so at the time the gift is made.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3924,
+        "completion_tokens": 135,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041265000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What does the law say about the retraction of gifts?",
+      "answered_at": "2026-12-15T11:26:16-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What is the burden of proof concerning the defense of duress?",
+      "answer": "The burden of proving the defence of duress lies on the party asserting it.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3925,
+        "completion_tokens": 17,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039505
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the burden of proof concerning the defense of duress?",
+      "answered_at": "2026-12-15T11:26:16-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What is required for a claim of duress to be valid?",
+      "answer": "To be valid, a claim of duress requires:\n1.  A threat of an unlawful or illegal action made to compel the innocent party to enter into the contract.\n2.  The pressure must be such as to amount to compulsion.\n3.  The pressure must be illegitimate.\n\nAdditionally, the party asserting duress bears the burden of proving the gift and transfer were vitiated by it. Factors considered in determining whether there has been compulsion include:\n*   Whether the person alleged to be coerced protested.\n*   Whether the person had an alternative course open to them, such as an adequate legal remedy.\n*   Whether the person received independent advice.\n*   Whether the person took steps to cancel (\"avoid\") the contract as soon as the duress ceased.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3925,
+        "completion_tokens": 165,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041725
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is required for a claim of duress to be valid?",
+      "answered_at": "2026-12-15T11:26:19-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What factors are considered in determining whether there has been compulsion in a duress claim?",
+      "answer": "The factors considered in determining whether there has been compulsion are:\na) Whether the person alleged to be coerced protested;\nb) Whether the person had an alternative course open to them, such as an adequate legal remedy;\nc) Whether the person received independent advice;\nd) Whether the person took steps to cancel (\"avoid\") the contract as soon as the duress ceased.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3930,
+        "completion_tokens": 81,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040515
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What factors are considered in determining whether there has been compulsion in a duress claim?",
+      "answered_at": "2026-12-15T11:26:20-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What did the court say about Ms. Akalirai's need for independent legal advice?",
+      "answer": "The court found as a fact that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer. The court noted that she was specifically advised to take her time about making a decision and to get independent legal advice during a meeting at her daughter's home. Furthermore, the court stated that the legal documents were fully explained to her by her lawyer, Mr. Murtaza, and that she signed the documents knowing their full legal effect. The court concluded that she entered into the deed of gift and transfer of her own free will.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3931,
+        "completion_tokens": 113,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004100500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about Ms. Akalirai's need for independent legal advice?",
+      "answered_at": "2026-12-15T11:26:23-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What was the role of Gurnam Sandhu in relation to Ms. Akalirai's decision to donate her property?",
+      "answer": "Based on the case document provided, Gurnam Sandhu's role in relation to Ms. Akalirai's decision to donate her property is characterized as follows:\n\n*   **Ms. Akalirai's Allegations:** She claimed that Gurnam Sandhu \"strongly encouraged\" her to donate the property, \"persistently communicated\" the suggestion, and that after \"weeks of persistent persuasion,\" she \"succumbed and acquiesced.\" She alleged he facilitated the entire transaction and that he pressured her while she was in a vulnerable mental state.\n*   **Court's Findings:** The Court rejected Ms. Akalirai's evidence regarding pressure from Gurnam Sandhu. The Court found as facts that:\n    *   It was **Ms. Akalirai** who initially approached the petitioner about the donation.\n    *   Gurnam Sandhu had **no association or relationship** with the petitioner or its associated temple (he attended a different temple) and therefore had no reason to pressure her.\n    *   Gurnam Sandhu had **no involvement** with the gift or the retaining of the lawyer.\n    *   The meeting at the daughter's home was set up by Ms. Akalirai, not an ambush.\n    *   Ms. Akalirai was advised to take her time and obtain independent legal advice.\n    *   She obtained independent legal advice and signed the documents knowing their full legal effect.\n*   **Conclusion:** The Court found that Gurnam Sandhu did not pressure Ms. Akalirai and that she entered into the deed of gift of her own free will.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3938,
+        "completion_tokens": 343,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004452500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the role of Gurnam Sandhu in relation to Ms. Akalirai's decision to donate her property?",
+      "answered_at": "2026-12-15T11:26:28-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court view Ms. Akalirai's regret about the donation?",
+      "answer": "The court stated that while Ms. Akalirai may now regret having made the donation, \"that is not sufficient to invalidate the gift.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 30,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039740000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court view Ms. Akalirai's regret about the donation?",
+      "answered_at": "2026-12-15T11:26:29-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What was the significance of the certificate of independent legal advice?",
+      "answer": "The certificate of independent legal advice was significant because it served as evidence that the deed of gift and Form A transfer were thoroughly reviewed with Ms. Akalirai, that she was advised of the present and future legal effects of the documents, and that she did not appear to sign the Transfer as a result of undue stress, fear, duress, improper understanding, undue influence, or false inducement. The court found that this certificate, along with the fact that Ms. Akalirai obtained independent legal advice at the urging of the petitioner and had the documents fully explained to her by her lawyer, demonstrated that she entered into the deed of gift and transfer of her own free will, thereby failing to prove that the gift was vitiated by duress.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3924,
+        "completion_tokens": 153,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041535000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the significance of the certificate of independent legal advice?",
+      "answered_at": "2026-12-15T11:26:31-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court conclude about the acts of third parties constituting duress?",
+      "answer": "The court concluded that the respondent had not identified a single case where the acts of a third party can constitute duress, and the court was \"far from satisfied that the law recognizes that the acts of a third party can constitute duress.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3928,
+        "completion_tokens": 49,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040015
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the acts of third parties constituting duress?",
+      "answered_at": "2026-12-15T11:26:32-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What is the implication of the ruling regarding the return of gifts?",
+      "answer": "The ruling establishes that gifts are non-refundable and irrevocable. Once a gift is perfected, the donor cannot retract it, qualify, alter the terms, or seek the return of the donated funds. The directions from the donor must be those made at the time the gift is transferred, and a donor has no further right to control the property or monies in question unless they reserved the right to do so at the time the gift was made. Consequently, the petitioner is not required to return the property to Ms. Akalirai.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3925,
+        "completion_tokens": 112,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040930000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What is the implication of the ruling regarding the return of gifts?",
+      "answered_at": "2026-12-15T11:26:34-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the court's decision regarding costs in this case?",
+      "answer": "The petitioner and province are not seeking costs so there will be no order as to costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3924,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039525000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's decision regarding costs in this case?",
+      "answered_at": "2026-12-15T11:26:35-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What legal principle regarding donor directions was referenced in the judgment?",
+      "answer": "The legal principle referenced is that gifts are non-refundable or irrecoverable, and a donor who has made a gift cannot retract it, dictate to the trustee how the property is to be used, or qualify, retract, or alter the terms of the gift after it is complete. Directions from donors must be those made at the time the gift is transferred, and a donor can only retain the power to change the terms or give future directions by reserving that right at the time the gift is made.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3924,
+        "completion_tokens": 103,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040785
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What legal principle regarding donor directions was referenced in the judgment?",
+      "answered_at": "2026-12-15T11:26:36-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What aspect of Ms. Akalirai's mental health at the time of the donation was emphasized in the affidavits?",
+      "answer": "Ms. Akalirai's affidavits emphasized that she was not in a \"sound mental state\" at the time of the donation. Specifically, she attributed this lack of sound mental state to the tragic murder of her grandson in January 2013, which left her in a \"vulnerable mental state\" and unable to make well-informed decisions. She further stated that between June 2016 and May 2018 she was not in a sound mental state, and that at the time of the transfer she was 86 years of age and in no position mentally or emotionally to make decisions regarding her home.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3938,
+        "completion_tokens": 132,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004136000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What aspect of Ms. Akalirai's mental health at the time of the donation was emphasized in the affidavits?",
+      "answered_at": "2026-12-15T11:26:39-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What did the court conclude about the credibility of the affidavits presented?",
+      "answer": "The court concluded that there were obvious contradictions or inconsistencies in the evidence and preferred the evidence of Mehar Singh Sandhu and Gurvinder Sandhu over that of Ms. Akalirai. The court rejected Ms. Akalirai's evidence that she was pressured by Gurnam Sandhu, finding it made no sense because Gurnam Sandhu had no association with the petitioner or its temple, whereas Ms. Akalirai and her family had a longstanding association with the petitioner.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3927,
+        "completion_tokens": 101,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004078500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the credibility of the affidavits presented?",
+      "answered_at": "2026-12-15T11:26:40-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What did Ms. Akalirai claim about her understanding of the documents she signed?",
+      "answer": "Ms. Akalirai claimed that she was \"oblivious to the implications of the transfer\" and that she \"lacked the ability to comprehend the contents of the documents she signed.\" She also deposed that she \"did not understand the documents she signed.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3930,
+        "completion_tokens": 55,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040125
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did Ms. Akalirai claim about her understanding of the documents she signed?",
+      "answered_at": "2026-12-15T11:26:41-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What implications arise from the court's statement regarding the nature of gifts?",
+      "answer": "The court's statement regarding the nature of gifts implies that gifts are non-refundable and irrevocable. Once a gift is perfected, the donor divests themselves of the property and cannot retract it, dictate how it is used, qualify, or alter the terms of the gift. A donor can only retain the power to change terms or give future directions if they explicitly reserved that right at the time the gift was made. Consequently, donors cannot seek the return of donated funds or alter the terms of donations after the fact, even if they later regret the decision or provide new directions, as this would undermine the obligations of the charitable organization and the interests of charitable beneficiaries.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3926,
+        "completion_tokens": 136,
+        "cached_tokens": null,
+        "estimated_cost": 0.000413
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What implications arise from the court's statement regarding the nature of gifts?",
+      "answered_at": "2026-12-15T11:26:44-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "What did the court say about Ms. Akalirai's allegations of undue influence?",
+      "answer": "The court noted that while Ms. Akalirai initially pleaded that the gift was invalid on the basis of undue influence (along with lack of mental capacity), she relied solely on duress as invalidating the gift by the time of the hearing. Consequently, the court's analysis and findings focused exclusively on the issue of duress, rejecting Ms. Akalirai's evidence regarding pressure and finding that she entered into the deed of gift of her own free will.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3930,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040725000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about Ms. Akalirai's allegations of undue influence?",
+      "answered_at": "2026-12-15T11:26:45-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What did the court conclude about Ms. Akalirai's independent legal advice?",
+      "answer": "The court concluded that Ms. Akalirai obtained independent legal advice before signing the deed of gift and transfer, the documents were fully explained to her by her lawyer, Mr. Murtaza, and she signed the documents knowing their full legal effect.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 52,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004007000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about Ms. Akalirai's independent legal advice?",
+      "answered_at": "2026-12-15T11:26:46-05:00"
+    }
+  ]
+}

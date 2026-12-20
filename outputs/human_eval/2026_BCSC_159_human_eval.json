@@ -1,0 +1,101 @@
+{
+  "case": "2026_BCSC_159",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 15114669563518918661,
+    "eligible_questions": 30,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/2026_BCSC_159_2026-12-09_1530.json",
+      "sha256": "379952c7329ba3de4d0ecbdf9201c2045149b253805f20ad88ffeee7eb95587c"
+    },
+    "questions_file": {
+      "file": "outputs/questions/2026_BCSC_159_2026-12-09_1530_questions.json",
+      "sha256": "5d43ce292c1c0da50491888680c76189c8e3ff440f12feb4da8cdc82a4d82954"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_baseline_run1_answers.json",
+      "sha256": "d8e2f9334ca75503f6d35d776bfc47361d2517e0e921ffb30ac32aa464543b48"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_k10_one_hop_run1_answers.json",
+      "sha256": "0cd7bffe2bcd57265488e38e3e56cbf954fadaee4669d7510e19e1c0101966f3"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_159/2026_BCSC_159_k10_two_hop_run1_answers.json",
+      "sha256": "ac445a124cc0a5a057fc5ad4948c877df494f14c3e570cf01c1644fba9749cae"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "008",
+      "difficulty": "legal-expert",
+      "question": "What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "pgt_answer": "The two primary bases are: a breach of fundamental justice, meaning minimum standards of fairness were not applied, and public policy, which prevents enforcement if it is contrary to the Canadian concept of justice.",
+      "pgt_citations": [
+        "[6]"
+      ],
+      "baseline_answer": "According to the case document, the two primary bases for declining to recognize and enforce a foreign judgment identified in *Beals v. Saldanha* are:\n\n1.  **A breach of fundamental justice**, in that the minimum standards of fairness required by Canadian courts were not applied by the foreign court.\n2.  **Public policy**, which prevents enforcement of a foreign judgment which is contrary to the Canadian concept of justice (specifically, whether the foreign law is contrary to the Canadian view of basic morality).",
+      "one_hop_answer": "According to the case document and knowledge graph, the two primary bases for declining to enforce a foreign judgment under *Beals v. Saldanha* are:\n\n1.  **Breach of fundamental justice** (specifically, a denial of natural justice where minimum standards of fairness were not applied).\n2.  **Public policy** (where the foreign law is contrary to the Canadian concept of justice or basic morality).\n\nThe knowledge graph also notes that fraud is a basis for refusal, but the text explicitly identifies the two primary bases apart from fraud as breach of fundamental justice and public policy.",
+      "two_hop_answer": "According to the case document and knowledge graph, the two primary bases for declining to enforce a foreign judgment under *Beals v. Saldanha*, apart from a judgment obtained by fraud, are:\n\n1.  **Breach of fundamental justice** (specifically, a denial of natural justice where minimum standards of fairness were not applied).\n2.  **Public policy** (where the foreign law is contrary to the Canadian concept of justice or basic morality)."
+    },
+    {
+      "question_id": "014",
+      "difficulty": "general-audience",
+      "question": "What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "pgt_answer": "The court awarded the plaintiff the amount in Canadian funds equivalent to the outstanding Florida judgment, which was $159,193.13 at the time the notice of application was filed, with an understanding that this amount has since increased due to accrued interest.",
+      "pgt_citations": [
+        "[25]"
+      ],
+      "baseline_answer": "The amount awarded to the plaintiff in Canadian funds was **$220,291.45 CAD**.\n\nIt was calculated as the Canadian currency equivalent necessary to purchase **$159,193.13 USD**, which was the amount outstanding on the Florida judgment at the time the notice of application was filed in July 2025. The court noted that this amount had since increased due to accrued interest, but instructed that if counsel could not agree on the specific updated amount, they could settle it before the Registrar.",
+      "one_hop_answer": "The court awarded the plaintiff the amount in Canadian funds equivalent to the outstanding judgment on the Florida judgment, which was $159,193.13 USD at the time the notice of application was filed in July 2025. The court declined to award post-judgment interest at the contractual rate of 18% per annum and instead ordered interest pursuant to the Court Order Interest Act, R.S.B.C. 1996, c. 79. The precise Canadian equivalent remained to be determined by counsel agreement or settlement before the Registrar.",
+      "two_hop_answer": "The court awarded the plaintiff the amount in Canadian funds equivalent to the outstanding amount on the Florida judgment, which was $159,193.13 USD at the time the notice of application was filed in July 2025. The court declined to award post-judgment interest at the contractual rate of 18% per annum and instead ordered interest pursuant to the Court Order Interest Act, R.S.B.C. 1996, c. 79. The precise Canadian equivalent remained to be determined by counsel agreement or settlement before the Registrar."
+    },
+    {
+      "question_id": "019",
+      "difficulty": "legal-expert",
+      "question": "What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "pgt_answer": "Justice Abrioux noted that two common indicia of natural justice are the adequacy of notice of the claim and the opportunity to defend, indicating these are essential for a fair legal process.",
+      "pgt_citations": [
+        "[9]"
+      ],
+      "baseline_answer": "Justice Abrioux noted that Beals identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim, and an opportunity to defend—but explicitly notes that this is not a closed list. He also noted that \"Participation\" is not a merely technical requirement; it has, as the chambers judge held, a qualitative element.",
+      "one_hop_answer": "Justice Abrioux noted that Beals identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim and an opportunity to defend—but explicitly notes that this is not a closed list.",
+      "two_hop_answer": "Justice Abrioux noted that Beals identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim and an opportunity to defend—but explicitly notes that this is not a closed list."
+    },
+    {
+      "question_id": "027",
+      "difficulty": "legal-expert",
+      "question": "What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "pgt_answer": "The court cited that the burden of alleging unfairness in the foreign legal system rests with the defendant in the foreign action, as stated in Beals v. Saldanha.",
+      "pgt_citations": [
+        "[8]"
+      ],
+      "baseline_answer": "The court cited the principle that \"the burden of alleging unfairness in the foreign legal system rests with the defendant in the foreign action\" and that \"The defendant carries the burden of proof.\"",
+      "one_hop_answer": "The court cited the principle that the burden of alleging unfairness in the foreign legal system rests with the defendant, who must prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice.",
+      "two_hop_answer": "The court cited the principle that the burden of alleging unfairness in the foreign legal system rests with the defendant, who must prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice."
+    },
+    {
+      "question_id": "030",
+      "difficulty": "general-audience",
+      "question": "What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "pgt_answer": "After the Florida judgment, the plaintiff pursued a notice of civil claim in British Columbia to seek enforcement of the judgment and additional relief.",
+      "pgt_citations": [
+        "[5]"
+      ],
+      "baseline_answer": "The plaintiff filed a notice of civil claim in this court on January 28, 2025, seeking judgment for the amount due and owing on the Florida judgment plus accrued interest.",
+      "one_hop_answer": "The plaintiff filed a notice of civil claim in British Columbia seeking judgment for the amount due and owing on the Florida judgment plus accrued interest.",
+      "two_hop_answer": "The plaintiff pursued a summary trial application in British Columbia seeking a declaration that the Florida order is recognized and capable of enforcement in British Columbia, along with judgment for the amount due and owing on the Florida judgment plus accrued interest."
+    }
+  ]
+}

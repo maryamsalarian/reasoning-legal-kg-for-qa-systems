@@ -1,0 +1,19 @@
+scope,criterion,comparison,group,n,mean_diff,ci_low,ci_high,x_better,y_better,ties,permutation_p,ttest_p,holm_p,significant,ttest_holm_p,ttest_significant
+main,correctness,one_hop vs baseline,overall,35,-0.0762,-0.2571,0.1238,7,14,14,0.559,0.507,1.0,False,1.0,False
+main,correctness,one_hop vs baseline,general-audience,14,-0.0238,-0.3571,0.3095,3,6,5,1.0,0.913,1.0,False,1.0,False
+main,correctness,one_hop vs baseline,legal-expert,21,-0.1111,-0.2857,0.0794,4,8,9,0.474,0.398,1.0,False,1.0,False
+main,correctness,two_hop vs baseline,overall,35,-0.1143,-0.2857,0.0571,8,14,13,0.331,0.295,1.0,False,1.0,False
+main,correctness,two_hop vs baseline,general-audience,14,-0.0238,-0.2381,0.1905,2,3,9,1.0,0.888,1.0,False,1.0,False
+main,correctness,two_hop vs baseline,legal-expert,21,-0.1746,-0.381,0.0317,6,11,4,0.285,0.236,1.0,False,1.0,False
+main,correctness,two_hop vs one_hop,overall,35,-0.0381,-0.1429,0.0667,7,11,17,0.638,0.535,1.0,False,1.0,False
+main,correctness,two_hop vs one_hop,general-audience,14,0.0,-0.1429,0.1429,3,3,8,1.0,1.0,1.0,False,1.0,False
+main,correctness,two_hop vs one_hop,legal-expert,21,-0.0635,-0.1905,0.0635,4,8,9,0.593,0.463,1.0,False,1.0,False
+main,completeness,one_hop vs baseline,overall,35,-0.2571,-0.5048,-0.0095,8,18,9,0.131,0.122,1.0,False,0.994,False
+main,completeness,one_hop vs baseline,general-audience,14,-0.2143,-0.6429,0.2381,3,8,3,0.568,0.519,1.0,False,1.0,False
+main,completeness,one_hop vs baseline,legal-expert,21,-0.2857,-0.5397,-0.0476,5,10,6,0.137,0.11,1.0,False,0.994,False
+main,completeness,two_hop vs baseline,overall,35,-0.2286,-0.4762,0.0095,10,17,8,0.181,0.166,1.0,False,1.0,False
+main,completeness,two_hop vs baseline,general-audience,14,-0.1905,-0.5476,0.1667,3,5,6,0.577,0.522,1.0,False,1.0,False
+main,completeness,two_hop vs baseline,legal-expert,21,-0.254,-0.5079,0.0,7,12,2,0.245,0.205,1.0,False,1.0,False
+main,completeness,two_hop vs one_hop,overall,35,0.0286,-0.1238,0.2,8,10,17,0.834,0.75,1.0,False,1.0,False
+main,completeness,two_hop vs one_hop,general-audience,14,0.0238,-0.2143,0.2619,4,4,6,1.0,0.885,1.0,False,1.0,False
+main,completeness,two_hop vs one_hop,legal-expert,21,0.0317,-0.1429,0.2222,4,6,11,0.882,0.766,1.0,False,1.0,False

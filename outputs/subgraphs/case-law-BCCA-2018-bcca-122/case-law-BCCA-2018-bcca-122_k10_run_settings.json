@@ -1,0 +1,109 @@
+{
+  "script_version": "2.0.0",
+  "run_date": "2026-12-15T10:56:15-05:00",
+  "case": "case-law-BCCA-2018-bcca-122",
+  "top_k": 10,
+  "inputs": {
+    "kg_file": "outputs/kgs/case-law-BCCA-2018-bcca-122.json",
+    "kg_sha256": "b6c28e83b3913608cdae97f5b8f672cf6e4f5f6294803b686bc9c4c872d075d7",
+    "questions_file": "outputs/questions/case-law-BCCA-2018-bcca-122_2026-12-09_1454_questions.json",
+    "questions_sha256": "acb9b695fae172b4d329022be0b08d97a9426d8bce9763e23da2afd98e02bc54"
+  },
+  "embedding": {
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "model": "Qwen/Qwen3-Embedding-8B",
+    "dimension": 4096,
+    "query_instruction": "Given a question about a court case, retrieve knowledge graph triples from that case that answer the question",
+    "query_template": "Instruct: {instruction}\nQuery:{question}",
+    "documents_have_instruction": false,
+    "similarity": "cosine (L2-normalized vectors)",
+    "new_embeddings_this_run": 366,
+    "cached_embeddings_total": 366
+  },
+  "linking": {
+    "ngram_lengths": "1 to full question length",
+    "stopwords": "NLTK 3.10.4 English (198 words); n-grams starting or ending with one are skipped",
+    "single_word_match": "exact whole word",
+    "multi_word_match": "rapidfuzz partial_ratio >= 85, labels at least as long as the n-gram",
+    "label_cleaning": "paragraph citations [..] and '(not independently verified)' removed",
+    "disambiguation": "largest-gap cut; keep all if <= 2 candidates or largest gap < 2.0 x average gap",
+    "linked_node_cap": null,
+    "fallback": "all triples of the KG scored when no n-gram matches"
+  },
+  "conditions": {
+    "one_hop": "one-hop triples around linked nodes (both directions, stored direction kept), ranked by cosine similarity to the question; top 10; ties by relation id",
+    "two_hop": "walk the one_hop ranking; each selected triple on a Figure 2 path brings its best-scoring path partner right after it; stop at 10 triples",
+    "two_hop_paths": "P1 Source->Rule->Conclusion, P2 Source->Rule->Fact, P3 Source->Rule->Issue, P4 Rule->Fact->Issue; Source = CitedCase, Statute or Regulation; DERIVES_FROM and ARISES_FROM read in reverse for traversal only",
+    "partner_rules": {
+      "DERIVES_FROM": [
+        {
+          "shared_node": "s",
+          "partner_relation": "LEADS_TO",
+          "path": "P1 Source->Rule->Conclusion"
+        },
+        {
+          "shared_node": "s",
+          "partner_relation": "APPLIED_TO",
+          "path": "P2 Source->Rule->Fact"
+        },
+        {
+          "shared_node": "s",
+          "partner_relation": "ADDRESSES",
+          "path": "P3 Source->Rule->Issue"
+        }
+      ],
+      "LEADS_TO": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P1 Source->Rule->Conclusion"
+        }
+      ],
+      "APPLIED_TO": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P2 Source->Rule->Fact"
+        },
+        {
+          "shared_node": "o",
+          "partner_relation": "ARISES_FROM",
+          "path": "P4 Rule->Fact->Issue"
+        }
+      ],
+      "ADDRESSES": [
+        {
+          "shared_node": "s",
+          "partner_relation": "DERIVES_FROM",
+          "path": "P3 Source->Rule->Issue"
+        }
+      ],
+      "ARISES_FROM": [
+        {
+          "shared_node": "o",
+          "partner_relation": "APPLIED_TO",
+          "path": "P4 Rule->Fact->Issue"
+        }
+      ]
+    }
+  },
+  "summary": {
+    "nodes": 119,
+    "triples": 241,
+    "questions": 30,
+    "fallback_questions": [],
+    "median_linked_nodes": 16.0,
+    "median_candidates": 60.5,
+    "questions_with_fewer_than_k_candidates": [
+      "008"
+    ],
+    "two_hop_partners_by_path": {
+      "P1 Source->Rule->Conclusion": 12,
+      "P2 Source->Rule->Fact": 12,
+      "P3 Source->Rule->Issue": 16,
+      "P4 Rule->Fact->Issue": 68
+    },
+    "two_hop_triples_not_in_one_hop": 67
+  }
+}

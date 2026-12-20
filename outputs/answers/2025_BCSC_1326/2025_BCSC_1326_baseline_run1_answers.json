@@ -1,0 +1,484 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2025_BCSC_1326",
+    "condition": "baseline",
+    "run": 1,
+    "top_k": null,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nQuestion: {question}",
+    "document_file": "cases/2025_BCSC_1326.txt",
+    "document_sha256": "c0bcf158b31eca9935ae87578e9b944fa19c03dca4098186e7ab5083bf1f34ea",
+    "questions_file": "outputs/questions/2025_BCSC_1326_2026-12-03_2159_questions.json",
+    "questions_sha256": "1a9197e5a590ee26793abda2123324b0b16e5bf1189d06c8d92d4ec11c8804bc",
+    "subgraph_file": null,
+    "subgraph_sha256": null,
+    "triple_list": null,
+    "started": "2026-12-15T11:13:15-05:00",
+    "updated": "2026-12-15T11:14:23-05:00",
+    "totals": {
+      "prompt_tokens": 90383,
+      "completion_tokens": 2138,
+      "cached_tokens": null,
+      "estimated_cost": 0.009359
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the primary legal claim made by the petitioners in this case?",
+      "answer": "The primary legal claim made by the petitioners was a declaration under s. 227 of the Business Corporations Act that the affairs of the respondents Golden Spigot Pub Ltd. and Six Mile Pub Ltd. were being conducted in a manner oppressive to the petitioners. Additionally, they sought an order that Golden Spigot be liquidated and an order appointing a liquidator.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3614,
+        "completion_tokens": 80,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003734000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the primary legal claim made by the petitioners in this case?",
+      "answered_at": "2026-12-15T11:13:18-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was the outcome regarding the oppression remedy claimed by the petitioners?",
+      "answer": "The application for relief under s. 227 of the BCA (the oppression remedy) is dismissed.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036475
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the outcome regarding the oppression remedy claimed by the petitioners?",
+      "answered_at": "2026-12-15T11:13:19-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "answer": "The relationship between Eddy Ng and David Wong was found to be a partnership undertaking.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3615,
+        "completion_tokens": 18,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003642
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What relationship was found between Eddy Ng and David Wong regarding their business dealings?",
+      "answered_at": "2026-12-15T11:13:20-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What remedy did the court ultimately grant to the petitioners?",
+      "answer": "The court granted the following remedies to the petitioners:\n1.  An order that Golden Spigot Pub Ltd. be liquidated and dissolved pursuant to section 324 of the Business Corporations Act (BCA).\n2.  The appointment of C.E. Craig & Associates as liquidators.\n3.  An order directing the respondent David Wong to forthwith turn over company property and to account for all funds drawn from the Golden Spigot.\n4.  An order directing the liquidator to prepare financial statements and to investigate the affairs of Golden Spigot and the conduct of its directors and officers.\n5.  An order empowering the liquidator with authority to commence, continue, or discontinue legal proceedings necessary to the dissolution.\n6.  An award of costs to the petitioners at Scale B against all respondents, save Golden Spigot and Six Mile.\n\n(Note: The court dismissed the application for relief under section 227 of the BCA regarding the oppression remedy, finding instead that the liquidation was to be ordered under section 324 as just and equitable.)",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3611,
+        "completion_tokens": 230,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003956000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What remedy did the court ultimately grant to the petitioners?",
+      "answered_at": "2026-12-15T11:13:24-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What procedural step did the parties take following the judgment on the merits?",
+      "answer": "The parties applied to settle the terms of the order flowing from the reasons for judgment and for a ruling on costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 24,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036490000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What procedural step did the parties take following the judgment on the merits?",
+      "answered_at": "2026-12-15T11:13:25-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "How did the respondents argue against awarding costs to the petitioners?",
+      "answer": "The respondents argued against awarding costs to the petitioners on the following grounds:\n\n1.  **Lack of Substantial Success:** They submitted that the petitioners were not substantially successful relative to the number and complexity of the claims advanced. The petitioners succeeded only on the \"just and equitable\" claim under s. 324, not on the s. 227 oppression remedy claims, which were the primary focus of the evidence and hearing time.\n2.  **Separate Groups of Petitioners:** They argued that there were effectively separate groups of petitioners (Ms. Ng in her various capacities, and the beneficiaries of two different estates) whose claims overlapped but were distinct.\n3.  **No Fault/Impasse Circumstances:** They submitted that the impasse arose not from fault on the petitioners' part, but from the parties' circumstances as determined by the Court.\n4.  **Contribution to Breakdown:** They argued that to the extent there were actions causing a breakdown in mutual trust and confidence, those were primarily actions on the part of Eddy Ng.\n5.  **Discretion to Bear Own Costs:** Based on the above factors, they submitted that the Court should exercise its discretion to order the parties to bear their own costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 266,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040120000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the respondents argue against awarding costs to the petitioners?",
+      "answered_at": "2026-12-15T11:13:38-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What did the court say about the complexity of the claims in relation to costs?",
+      "answer": "The court stated that while the oppression remedy claim \"did consume more time during the hearing,\" this was \"a consequence of the complexity of the issue, not its importance.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3615,
+        "completion_tokens": 35,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036675
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about the complexity of the claims in relation to costs?",
+      "answered_at": "2026-12-15T11:13:41-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What rationale did the court provide for awarding costs to the petitioners despite the dismissal of the oppression remedy?",
+      "answer": "The court awarded costs to the petitioners because, when looking at all disputed matters globally, the petitioners \"substantially carried the day.\" The court reasoned that the declaration of oppressive conduct sought by the petitioners was a distinct cause of action but would have had no import beyond providing one of two available avenues to achieving liquidation. Since neither avenue (s. 227 oppression remedy or s. 324 just and equitable) was more important than the other, and the petitioners' sole form of substantive relief sought was obtaining a liquidation order (to which they were indifferent regarding the statutory basis), the court found that the petitioners substantially succeeded overall. Additionally, the court rejected the respondents' argument that the impasse arose from the petitioners' fault, noting instead that it arose largely from the respondents' refusal to acknowledge Eddy Ng's role as a partner and their refusal to provide means for the petitioners to realize the value of the capital contribution.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3621,
+        "completion_tokens": 198,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003918000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What rationale did the court provide for awarding costs to the petitioners despite the dismissal of the oppression remedy?",
+      "answered_at": "2026-12-15T11:13:46-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What was the court's stance on the relationship between the claims of different petitioners?",
+      "answer": "The court found that there were effectively separate groups of petitioners—Ms. Ng (both as director of Eddy Ng Management and in her own capacity), the beneficiaries of the estate of Eddy Ng, and the beneficiaries of the estate of Wei Ying Lee—whose claims against the respondents overlapped, yet were distinct.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3616,
+        "completion_tokens": 65,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037135
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's stance on the relationship between the claims of different petitioners?",
+      "answered_at": "2026-12-15T11:13:49-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What was the significance of the court's interpretation of the term 'substantial success'?",
+      "answer": "The court's interpretation of \"substantial success\" served as a \"rough and ready guide\" to determine which party won the \"event\" for the purpose of awarding costs, rather than requiring a \"meticulous mathematical examination\" of disputed matters. The court adopted a standard where \"substantial success\" is approximately 75% or better, noting that while the new Supreme Court Civil Rules use the term \"successful\" rather than \"substantial success,\" the principles from *Gold* and *Fotheringham* regarding weighing the relative importance of matters in dispute remain applicable, particularly in cases with multiple causes of action. Ultimately, the court found that the petitioners substantially succeeded because their sole form of substantive relief (liquidation) was obtained, even though they did not succeed on the specific oppression remedy claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3616,
+        "completion_tokens": 164,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003862
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the significance of the court's interpretation of the term 'substantial success'?",
+      "answered_at": "2026-12-15T11:13:53-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "Which companies were explicitly mentioned in the costs order made by the court?",
+      "answer": "Golden Spigot Pub Ltd. and Six Mile Pub Ltd.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 14,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036340000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Which companies were explicitly mentioned in the costs order made by the court?",
+      "answered_at": "2026-12-15T11:13:53-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What did the court conclude about the interests of Golden Spigot and Six Mile in the context of the costs order?",
+      "answer": "The court concluded that Golden Spigot is a holding company with no interest in resisting liquidation apart from the interests of the shareholder respondents, and that Six Mile, as a corporation, had no corporate interest in whether its shares were owned by Golden Spigot or any other entity. The court further held that holding either of those two companies liable for costs would potentially erode the value of the petitioners' equitable interests, which would not be a just result. Consequently, the petitioners were awarded costs against all respondents save Golden Spigot and Six Mile.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3623,
+        "completion_tokens": 114,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037940000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the interests of Golden Spigot and Six Mile in the context of the costs order?",
+      "answered_at": "2026-12-15T11:13:56-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "answer": "The court stated that while David and Eddy \"appear first to have intended to be equal partners,\" David \"quickly became owner of a greater share of the company's equity, and then consolidated his position through purchasing shares of other minority owners.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3619,
+        "completion_tokens": 50,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003694
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about the initial intentions of Eddy Ng and David Wong regarding their partnership?",
+      "answered_at": "2026-12-15T11:13:57-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "How did the petitioners propose the order regarding the oppression remedy claim?",
+      "answer": "The petitioners proposed that there be no specific mention made in the order of the oppression remedy claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3613,
+        "completion_tokens": 21,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036445000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the petitioners propose the order regarding the oppression remedy claim?",
+      "answered_at": "2026-12-15T11:13:58-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What did the respondents submit about the nature of the dispute between the parties?",
+      "answer": "The respondents submitted that the impasse between the petitioners and the respondents arose not out of any fault on their part, but out of the parties' circumstances. They further submitted that, to the extent there were actions that caused a breakdown in mutual trust and confidence, those were primarily actions on the part of Eddy Ng. Additionally, the respondents submitted that the interests of the shareholder respondents and the companies were aligned, as the sole remedy sought was the liquidation of Golden Spigot.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3614,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037625000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the respondents submit about the nature of the dispute between the parties?",
+      "answered_at": "2026-12-15T11:14:00-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What was Justice Saunders' view on the costs awarded to the petitioners?",
+      "answer": "Justice Saunders found that the petitioners should receive their costs. He determined that the petitioners \"substantially carried the day\" because obtaining a liquidation order was the sole form of substantive relief sought, and they would have been indifferent to whether it was obtained through the oppression remedy (s. 227) or the just and equitable remedy (s. 324). Although the oppression remedy claim consumed more time, this was due to the complexity of the issue, not its importance. Regarding the respondents' submission that the petitioners should not be awarded costs because Eddy Ng's conduct caused the breakdown of the partnership, Justice Saunders concluded that the imp arose largely from the respondents' refusal to acknowledge Eddy's role as a partner and their refusal to provide means for the petitioners to realize the value of the capital contribution. Consequently, he ordered the petitioners to be awarded their costs at Scale B against all respondents, save Golden Spigot and Six Mile.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3614,
+        "completion_tokens": 198,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003911000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was Justice Saunders' view on the costs awarded to the petitioners?",
+      "answered_at": "2026-12-15T11:14:04-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "answer": "The court concluded that the additional provisions sought by the petitioners were premature. The court noted that section 325 of the Business Corporations Act provides a mechanism for interested parties to apply for such orders and stated that it was far from clear at that point that such orders would be necessary to conduct the liquidation in an orderly manner or to value the corporate assets. The court found that there was nothing in the circumstances of the case at that stage to justify short-circuiting the statutory process.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3617,
+        "completion_tokens": 101,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037685
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's perspective on the necessity of additional provisions requested by the petitioners?",
+      "answered_at": "2026-12-15T11:14:06-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What was the outcome of the petitioners' claim for relief under s. 227 of the BCA?",
+      "answer": "The application for relief under s. 227 of the BCA is dismissed.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3622,
+        "completion_tokens": 18,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036490000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the outcome of the petitioners' claim for relief under s. 227 of the BCA?",
+      "answered_at": "2026-12-15T11:14:07-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "How did the court interpret the actions leading to the breakdown of trust between the parties?",
+      "answer": "The court found that the breakdown of mutual trust and confidence was primarily caused by actions on the part of the late Eddy Ng. However, the court also determined that the impasse leading to the petition arose largely from the respondents' refusal to acknowledge Eddy's role as a partner and their refusal to provide a means for the petitioners to fairly realize the value of the capital contribution made by Eddy and his family.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3616,
+        "completion_tokens": 85,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037435
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court interpret the actions leading to the breakdown of trust between the parties?",
+      "answered_at": "2026-12-15T11:14:16-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "answer": "The court referenced the \"substantial success\" standard, specifically citing the principles established in *Gold v. Gold* and *Fotheringham v. Fotheringham*. The court noted that under the former Supreme Court Rules, costs followed the event based on whether a party achieved \"substantial success,\" which was described as being \"about 75% or better\" when looking at all disputed matters globally. Although the new Supreme Court Civil Rules use the term \"successful\" rather than \"substantial success,\" the court applied the *Gold* principle to determine that the petitioners substantially carried the day and were entitled to costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3616,
+        "completion_tokens": 127,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038065
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What legal standard did the court reference regarding the awarding of costs in complex matters?",
+      "answered_at": "2026-12-15T11:14:19-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court determine regarding the corporate interests of Six Mile in the context of the liquidation?",
+      "answer": "The court determined that Six Mile, as a corporation, could have no corporate interest in whether its shares were owned by Golden Spigot or any other entity. Furthermore, the court noted that Six Mile is not to be liquidated and is likely to be sold as a going concern.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3619,
+        "completion_tokens": 58,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003706
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court determine regarding the corporate interests of Six Mile in the context of the liquidation?",
+      "answered_at": "2026-12-15T11:14:20-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What did the court conclude about the necessity of the oppression remedy in achieving liquidation?",
+      "answer": "The court concluded that the declaration of oppressive conduct sought by the petitioners was a distinct cause of action, but it would have had no import beyond providing one of the two available avenues to achieving liquidation. The court found that neither the oppression remedy (s. 227) nor the just and equitable remedy (s. 324) was more important than the other, and the petitioners would have been indifferent to which avenue was used to obtain the liquidation order.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3616,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037645000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the necessity of the oppression remedy in achieving liquidation?",
+      "answered_at": "2026-12-15T11:14:21-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What was the date of the hearing for this case?",
+      "answer": "June 17, 2025",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3610,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036265
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the date of the hearing for this case?",
+      "answered_at": "2026-12-15T11:14:22-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "Who were the liquidators appointed by the court?",
+      "answer": "C.E. Craig & Associates",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3609,
+        "completion_tokens": 7,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036195000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who were the liquidators appointed by the court?",
+      "answered_at": "2026-12-15T11:14:22-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What section of the Business Corporations Act was the oppression remedy claim based on?",
+      "answer": "s. 227 of the Business Corporations Act, S.B.C. 1996, c. 57 [BCA]",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3615,
+        "completion_tokens": 33,
+        "cached_tokens": null,
+        "estimated_cost": 0.00036645000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What section of the Business Corporations Act was the oppression remedy claim based on?",
+      "answered_at": "2026-12-15T11:14:23-05:00"
+    }
+  ]
+}

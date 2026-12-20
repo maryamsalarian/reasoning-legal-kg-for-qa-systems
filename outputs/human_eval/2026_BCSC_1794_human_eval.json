@@ -1,0 +1,101 @@
+{
+  "case": "2026_BCSC_1794",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 15527662668615521328,
+    "eligible_questions": 25,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/2026_BCSC_1794_2026-12-04_0941.json",
+      "sha256": "954125769f2b557a28546c315cf0c534cc2da368689f1f6b90729a9324ec129d"
+    },
+    "questions_file": {
+      "file": "outputs/questions/2026_BCSC_1794_2026-12-04_0941_questions.json",
+      "sha256": "fa8825bbf5a54451497b227492d07fee0282ce33a9bdaeb7745be2cb303080e3"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_baseline_run1_answers.json",
+      "sha256": "a67510b5b5337f2df760fef00b26380056f447fac9e502bf457a90deb911db03"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_k10_one_hop_run1_answers.json",
+      "sha256": "9327381feafb591f887c5853edf52839103053fbbc3850a0cf984980cc285ebf"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_1794/2026_BCSC_1794_k10_two_hop_run1_answers.json",
+      "sha256": "a258c0d2e54482adf7cb05fad5f25b2e870cf6632154664ab27263e70321be65"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "002",
+      "difficulty": "general-audience",
+      "question": "What was the outcome of the UBCIC's application to dismiss Ms. Morton's claim?",
+      "pgt_answer": "The UBCIC's application to dismiss Ms. Morton's defamation claim was granted, and her claim was dismissed by the court.",
+      "pgt_citations": [
+        "[3]"
+      ],
+      "baseline_answer": "The court granted the UBCIC's application and dismissed Ms. Morton's defamation claim.",
+      "one_hop_answer": "The court granted the UBCIC's application and dismissed Ms. Morton's defamation claim.",
+      "two_hop_answer": "The court granted the UBCIC's application and dismissed Ms. Morton's defamation claim."
+    },
+    {
+      "question_id": "004",
+      "difficulty": "general-audience",
+      "question": "What costs were awarded to the UBCIC following the dismissal of the claim?",
+      "pgt_answer": "Following the dismissal of the claim, the UBCIC was entitled to costs on the application and in the proceeding, assessed on a full indemnity basis as per section 7(1) of the PPPA.",
+      "pgt_citations": [
+        "[4]"
+      ],
+      "baseline_answer": "The UBCIC is entitled to costs on the application and in the proceeding, assessed as costs on a full indemnity basis.",
+      "one_hop_answer": "The UBCIC was awarded costs on the application and in the proceeding, assessed as costs on a full indemnity basis.",
+      "two_hop_answer": "The UBCIC was awarded costs on the application and in the proceeding, assessed as costs on a full indemnity basis."
+    },
+    {
+      "question_id": "005",
+      "difficulty": "legal-expert",
+      "question": "What factors does the court consider when assessing costs under the PPPA?",
+      "pgt_answer": "The court considers various factors including: (a) considerations guiding the exercise of discretion for costs in other civil proceedings, (b) determinations made under sections 4(2)(a) and (b) of the PPPA, (c) findings regarding the motivation of the parties, and (d) how the parties conducted the proceedings.",
+      "pgt_citations": [
+        "[7]"
+      ],
+      "baseline_answer": "The court considers the following factors when assessing costs under the Protection of Public Participation Act (PPPA):\n\n1.  Considerations which guide the exercise of discretion for costs in other civil proceedings.\n2.  Any determinations made under sections 4(2)(a) and (b) of the PPPA.\n3.  Any findings made as to the motivation of the parties.\n4.  The manner in which the parties have conducted the proceedings.\n\nAdditionally, the court considers whether the assessment of costs on a full indemnity basis is inappropriate in the circumstances, ensuring the exercise of discretion is fair and reasonable having regard to all relevant factors, including the legislation. The court may also consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation (SLAPP), though it is not required to do so.",
+      "one_hop_answer": "The court considers the following factors when assessing costs under the Protection of Public Participation Act (PPPA):\n\n1.  Considerations which guide the exercise of discretion for costs in other civil proceedings.\n2.  Any determinations made under sections 4(2)(a) and (b) of the PPPA.\n3.  Any findings made as to the motivation of the parties.\n4.  The manner in which the parties have conducted the proceedings.\n\nAdditionally, while the court may consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation (SLAPP), it is not required to do so. The assessment must be fair and reasonable, having regard to all relevant factors, including the legislation.",
+      "two_hop_answer": "The court considers the following factors when assessing costs under the Protection of Public Participation Act (PPPA):\n\n1.  Considerations which guide the exercise of discretion for costs in other civil proceedings.\n2.  Any determinations made under sections 4(2)(a) and (b) of the PPPA.\n3.  Any findings made as to the motivation of the parties.\n4.  The manner in which the parties have conducted the proceedings.\n\nAdditionally, the court may consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation (SLAPP), though it is not required to do so. The assessment must be fair and reasonable, having regard to all relevant factors, including the legislation."
+    },
+    {
+      "question_id": "018",
+      "difficulty": "legal-expert",
+      "question": "How did the court evaluate Ms. Morton's arguments regarding her reputational harm?",
+      "pgt_answer": "The court evaluated Ms. Morton's arguments and found them unpersuasive, concluding that there was insufficient evidence of harm to her reputation and that her assertions were previously considered and rejected during the dismissal hearing.",
+      "pgt_citations": [
+        "[12, 14]"
+      ],
+      "baseline_answer": "The court evaluated Ms. Morton's arguments regarding her reputational harm by finding that there was no causal link between the Impugned Statement and the alleged harm to her reputation. Specifically, the court found that there was \"no or little evidence\" that Ms. Morton suffered any harm in the forms alleged (reputational harm, emotional distress, and business losses) and ultimately concluded that she had incurred \"negligible (if any) harm\" as a result of the Impugned Statement.",
+      "one_hop_answer": "The court evaluated Ms. Morton's arguments regarding her reputational harm by finding that no causal link existed between the Impugned Statement and the alleged harm. The court concluded there was \"no or little evidence\" that Ms. Morton suffered any harm in the forms alleged (reputational harm, emotional distress, and business losses) and ultimately determined she had incurred \"negligible (if any) harm\" as a result of the statement. Consequently, the court rejected her assertion that the statement affected her personal and professional reputation as a basis to deviate from the presumptive full indemnity costs order.",
+      "two_hop_answer": "The court evaluated Ms. Morton's arguments regarding her reputational harm by finding that no causal link existed between the Impugned Statement and the alleged harm. The court concluded there was no or little evidence that Ms. Morton suffered any harm in the forms alleged, ultimately determining she had incurred \"negligible (if any) harm\" as a result of the statement. Consequently, the court rejected her assertion that the proceeding involved serious allegations affecting her personal and professional reputation."
+    },
+    {
+      "question_id": "021",
+      "difficulty": "legal-expert",
+      "question": "What did the court conclude about the significance of Ms. Morton's failure to respond to the settlement offer?",
+      "pgt_answer": "The court concluded that Ms. Morton's failure to respond to the settlement offer from the UBCIC, which reflected the likely success of the dismissal application, militated against deviating from the presumptive costs award.",
+      "pgt_citations": [
+        "[31, 34]"
+      ],
+      "baseline_answer": "The court concluded that the UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond \"militate against deviating from the presumptive costs award.\"",
+      "one_hop_answer": "The court concluded that the UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond \"militate against deviating from the presumptive costs award.\"",
+      "two_hop_answer": "The court concluded that the UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond \"militate against deviating from the presumptive costs award.\""
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_1794",
+    "condition": "baseline",
+    "run": 1,
+    "top_k": null,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_1794.txt",
+    "document_sha256": "140749289423271c63fc8dc71e3d660a4edfbfe77ecf4f5f4912defe1e527623",
+    "questions_file": "outputs/questions/2026_BCSC_1794_2026-12-04_0941_questions.json",
+    "questions_sha256": "fa8825bbf5a54451497b227492d07fee0282ce33a9bdaeb7745be2cb303080e3",
+    "subgraph_file": null,
+    "subgraph_sha256": null,
+    "triple_list": null,
+    "started": "2026-12-15T11:21:27-05:00",
+    "updated": "2026-12-15T11:22:09-05:00",
+    "totals": {
+      "prompt_tokens": 92366,
+      "completion_tokens": 2105,
+      "cached_tokens": null,
+      "estimated_cost": 0.009552
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the main issue in the case of Morton v Union of BC Indian Chiefs?",
+      "answer": "The main issue in the case was whether the Union of BC Indian Chiefs' (UBCIC) statement, which protested the Plaintiff's purchase and distribution of a book denouncing residential school denialism, was defamatory and caused her harm. The UBCIC applied to have the claim dismissed under the Protection of Public Participation Act (PPPA), and the court granted the application, dismissing the defamation claim. Following the dismissal, the primary issue addressed in this specific judgment was the entitlement to costs, specifically whether the UBCIC was entitled to costs on a full indemnity basis under s 7(1) of the PPPA, despite the Plaintiff's arguments regarding the nature of the proceeding, her participation in public debate, and alleged financial hardship.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3695,
+        "completion_tokens": 152,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003923
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the main issue in the case of Morton v Union of BC Indian Chiefs?",
+      "answered_at": "2026-12-15T11:21:29-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "What was the outcome of the UBCIC's application to dismiss Ms. Morton's claim?",
+      "answer": "The court granted the UBCIC's application and dismissed Ms. Morton's defamation claim.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3697,
+        "completion_tokens": 19,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037255000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the outcome of the UBCIC's application to dismiss Ms. Morton's claim?",
+      "answered_at": "2026-12-15T11:21:30-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What legal provision did the UBCIC rely on to seek dismissal of the claim?",
+      "answer": "The UBCIC relied on the Protection of Public Participation Act, SBC 2019, c 3 [PPPA].",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3695,
+        "completion_tokens": 29,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037385
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What legal provision did the UBCIC rely on to seek dismissal of the claim?",
+      "answered_at": "2026-12-15T11:21:31-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What costs were awarded to the UBCIC following the dismissal of the claim?",
+      "answer": "The UBCIC is entitled to costs on the application and in the proceeding, assessed as costs on a full indemnity basis.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3694,
+        "completion_tokens": 27,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037345000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What costs were awarded to the UBCIC following the dismissal of the claim?",
+      "answered_at": "2026-12-15T11:21:31-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What factors does the court consider when assessing costs under the PPPA?",
+      "answer": "The court considers the following factors when assessing costs under the Protection of Public Participation Act (PPPA):\n\n1.  Considerations which guide the exercise of discretion for costs in other civil proceedings.\n2.  Any determinations made under sections 4(2)(a) and (b) of the PPPA.\n3.  Any findings made as to the motivation of the parties.\n4.  The manner in which the parties have conducted the proceedings.\n\nAdditionally, the court considers whether the assessment of costs on a full indemnity basis is inappropriate in the circumstances, ensuring the exercise of discretion is fair and reasonable having regard to all relevant factors, including the legislation. The court may also consider the presence or absence of the hallmark indicia of strategic lawsuits against public participation (SLAPP), though it is not required to do so.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3692,
+        "completion_tokens": 172,
+        "cached_tokens": null,
+        "estimated_cost": 0.000395
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What factors does the court consider when assessing costs under the PPPA?",
+      "answered_at": "2026-12-15T11:21:34-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "How did Ms. Morton argue against the presumptive costs order?",
+      "answer": "Ms. Morton argued against the presumptive costs order based on the following points:\n\n1.  **Assertions of Fact:**\n    *   She asserted that the proceeding involved serious allegations affecting her personal and professional reputation.\n    *   She claimed the UBCIC did not need to identify her, her husband, or her son's business in the Impugned Statement.\n    *   She argued she raised legitimate and arguable issues regarding defamatory meaning, reputational harm, and false factual allegations.\n\n2.  **Assertions of Law:**\n    *   She believed the Protection of Public Participation Act (PPPA) was aimed at \"suppressing debate and participation.\"\n    *   She claimed she did not know the Act could apply to a claim brought by a \"private individual who was not participating in a public debate or campaign and who had no opportunity to respond to the allegations.\"\n\n3.  **Alleged Financial Hardship:**\n    *   She claimed that a full indemnity costs order would create significant financial hardship for her, noting in her reply submissions that her only pensions were from Canada Pension and Old Age Pension.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3691,
+        "completion_tokens": 235,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040435000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did Ms. Morton argue against the presumptive costs order?",
+      "answered_at": "2026-12-15T11:21:39-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "What evidence did Ms. Morton provide to support her claim of financial hardship?",
+      "answer": "Ms. Morton provided only an unsworn statement in her reply submissions stating that \"her only pensions are from Canada Pension and Old Age Pension.\" The court noted that she provided no evidence to support that statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3693,
+        "completion_tokens": 43,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037575000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What evidence did Ms. Morton provide to support her claim of financial hardship?",
+      "answered_at": "2026-12-15T11:21:40-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What did the court find regarding the causal link between the UBCIC's statement and Ms. Morton's alleged harm?",
+      "answer": "The court found that there was no causal link between the Impugned Statement and the alleged harm to Ms. Morton's reputation. Specifically, the court found that there was \"no or little evidence that Ms. Morton suffered any harm in any of the forms alleged\" and ultimately concluded that she had incurred \"negligible (if any) harm\" as a result of the Impugned Statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3702,
+        "completion_tokens": 81,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038235000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court find regarding the causal link between the UBCIC's statement and Ms. Morton's alleged harm?",
+      "answered_at": "2026-12-15T11:21:41-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "Was Ms. Morton's son found to have suffered business losses due to the Impugned Statement?",
+      "answer": "No, Ms. Morton's son was not found to have suffered any business loss as a result of the Impugned Statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3698,
+        "completion_tokens": 27,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037385000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Was Ms. Morton's son found to have suffered business losses due to the Impugned Statement?",
+      "answered_at": "2026-12-15T11:21:42-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What was the importance of the UBCIC's motivations in the court's decision?",
+      "answer": "The court found that the UBCIC's motivation weighed in favour of the appropriateness of the presumptive costs order. The court concluded that the UBCIC had a \"legal, social, or moral duty\" to communicate with the Council regarding its concerns about residential school denialism. This motivation was based on the UBCIC's long history of activism and advocacy in the public interest, its goal of responding to what it viewed as the dissemination of misinformation harmful to residential school survivors, and the fact that the individuals it intended to protect (Indigenous people and residential school survivors) are a marginalized, protected group in Canadian society.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3695,
+        "completion_tokens": 128,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003887
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the importance of the UBCIC's motivations in the court's decision?",
+      "answered_at": "2026-12-15T11:21:44-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "What was the court's conclusion regarding the appropriateness of the presumptive costs order?",
+      "answer": "The court concluded that the presumptive costs order set out in s 7(1) of the Protection of Public Participation Act is appropriate. The court found that none of the arguments offered by the Plaintiff persuaded it that it would be inappropriate to make the order, and was satisfied that the order should be made as costs on a full indemnity basis.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3696,
+        "completion_tokens": 71,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038025000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's conclusion regarding the appropriateness of the presumptive costs order?",
+      "answered_at": "2026-12-15T11:21:45-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "Did the court find any merit in Ms. Morton's assertions regarding the PPPA suppressing debate?",
+      "answer": "No. The court found that Ms. Morton's assertion that the PPPA was aimed at \"suppressing debate and participation\" was not persuasive. The court concluded that her misunderstanding of the effect or scope of the PPPA was irrelevant to the conclusion that the Act applies, and it explicitly stated that it did not accept her assertion that she was \"not participating in public debate or campaign\" as credible.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3697,
+        "completion_tokens": 81,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038185000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Did the court find any merit in Ms. Morton's assertions regarding the PPPA suppressing debate?",
+      "answered_at": "2026-12-15T11:21:47-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What was included in the UBCIC's settlement offer to Ms. Morton?",
+      "answer": "The UBCIC's settlement offer included:\n1.  An amount of $20,000 from Ms. Morton to resolve the action.\n2.  The UBCIC's rationale for the offer, which explained that the offer was generous because the Union was very likely to be successful in having the claim dismissed and that there was no basis for the Court to deviate from the presumption that Ms. Morton would pay full indemnity costs. The rationale also stated that Ms. Morton had tendered no evidence of a causal connection between any damages suffered and the Union Letter, and that her claim would almost certainly be dismissed based on the lack of harm and the value of the Union's freedom of expression.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3694,
+        "completion_tokens": 146,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039129999999999997
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was included in the UBCIC's settlement offer to Ms. Morton?",
+      "answered_at": "2026-12-15T11:21:50-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What did the court determine about the public interest in this case?",
+      "answer": "The court determined that there was a \"high public interest\" in protecting the Union of BC Indian Chiefs' (UBCIC) expression, which outweighed the \"negligible (if any) harm\" that the Plaintiff may have incurred. This conclusion was based on the finding that the UBCIC's letter and the impugned statement constituted participation in political decision-making and fell \"squarely within the s. 2(b) core values most deserving of protection.\" Additionally, the court noted that the individuals the UBCIC intended to protect (Indigenous people generally and residential school survivors and their families) are a marginalized, protected group, which further enhances the public interest in protecting the UBCIC's expression.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3691,
+        "completion_tokens": 146,
+        "cached_tokens": null,
+        "estimated_cost": 0.000391
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court determine about the public interest in this case?",
+      "answered_at": "2026-12-15T11:21:53-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "How did the court view Ms. Morton's participation in public debate regarding residential schools?",
+      "answer": "The court viewed Ms. Morton's participation in public debate regarding residential schools as credible and disingenuous to deny. The court found that there was an ongoing national dialogue regarding the history of residential schools and reconciliation, and in that context, Ms. Morton made her opinion public through Facebook posts, the distribution of a book, and public comments. Furthermore, the court noted the significant volume of online commentary and the charged atmosphere at the meetings, concluding that it was difficult to accept that Ms. Morton was unaware of the \"public debate\" surrounding the issue when she filed the defamation claim. The court ultimately rejected her assertion that she was \"not participating in public debate or campaign.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3695,
+        "completion_tokens": 135,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038975
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court view Ms. Morton's participation in public debate regarding residential schools?",
+      "answered_at": "2026-12-15T11:21:56-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What did the court conclude about the validity of the UBCIC's defenses?",
+      "answer": "The court concluded that the UBCIC had raised valid defences, specifically justification, fair comment, and qualified privilege.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3694,
+        "completion_tokens": 25,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037315
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the validity of the UBCIC's defenses?",
+      "answered_at": "2026-12-15T11:21:57-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What was the nature of the statement made by UBCIC that led to the defamation claim?",
+      "answer": "The statement was a letter sent by the Union of BC Indian Chiefs (UBCIC) to Quesnel's mayor and council on April 2, 2024, which protested Pat Morton's purchase and distribution of a book that the UBCIC denounces as promoting residential school denialism. The letter included an \"Impugned Statement\" that referenced Morton, her husband (the mayor), and her son's business.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3697,
+        "completion_tokens": 89,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038305000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the nature of the statement made by UBCIC that led to the defamation claim?",
+      "answered_at": "2026-12-15T11:21:58-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "How did the court evaluate Ms. Morton's arguments regarding her reputational harm?",
+      "answer": "The court evaluated Ms. Morton's arguments regarding her reputational harm by finding that there was no causal link between the Impugned Statement and the alleged harm to her reputation. Specifically, the court found that there was \"no or little evidence\" that Ms. Morton suffered any harm in the forms alleged (reputational harm, emotional distress, and business losses) and ultimately concluded that she had incurred \"negligible (if any) harm\" as a result of the Impugned Statement.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3694,
+        "completion_tokens": 101,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038455000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: How did the court evaluate Ms. Morton's arguments regarding her reputational harm?",
+      "answered_at": "2026-12-15T11:22:00-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "What was the role of the Dismissal Reasons in the court's judgment on costs?",
+      "answer": "The Dismissal Reasons were read in conjunction with the reasons on costs, and the court adopted the defined terms used in the Dismissal Reasons. Additionally, the legal and factual findings made in the Dismissal Reasons were used to inform the individualized assessment of costs and to support the conclusion that the presumptive order for full indemnity costs was appropriate.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3696,
+        "completion_tokens": 73,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038055
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the role of the Dismissal Reasons in the court's judgment on costs?",
+      "answered_at": "2026-12-15T11:22:02-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "What did the court say about the necessity of naming Ms. Morton in the UBCIC's statement?",
+      "answer": "The court concluded that naming Ms. Morton was necessary because the UBCIC's letter was specifically written in response to what the UBCIC perceived as the Council's promotion of a book, and the fact that Ms. Morton is the mayor's wife tied her to the Council. The court found that this relationship was \"directly relevant to the view that Council promoted the book,\" which was the issue the letter was intended to address.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3699,
+        "completion_tokens": 88,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038310000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court say about the necessity of naming Ms. Morton in the UBCIC's statement?",
+      "answered_at": "2026-12-15T11:22:03-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What did the court conclude about the significance of Ms. Morton's failure to respond to the settlement offer?",
+      "answer": "The court concluded that the UBCIC's attempt to resolve the matter and Ms. Morton's failure to respond \"militate against deviating from the presumptive costs award.\"",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3699,
+        "completion_tokens": 37,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037545000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court conclude about the significance of Ms. Morton's failure to respond to the settlement offer?",
+      "answered_at": "2026-12-15T11:22:05-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What was the date of the judgment in the case?",
+      "answer": "September 22, 2026",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3689,
+        "completion_tokens": 11,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037055000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the date of the judgment in the case?",
+      "answered_at": "2026-12-15T11:22:05-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "Who were the parties involved in the case?",
+      "answer": "The parties involved in the case were:\n\n*   **Plaintiff:** Pat Morton\n*   **Defendant:** Union of BC Indian Chiefs",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3687,
+        "completion_tokens": 31,
+        "cached_tokens": null,
+        "estimated_cost": 0.00037335
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: Who were the parties involved in the case?",
+      "answered_at": "2026-12-15T11:22:06-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What did the court state regarding the burden of proof for financial hardship?",
+      "answer": "The court stated that Ms. Morton failed to prove any \"financial hardship\" because she provided no evidence to support her unsworn statement regarding her pensions, and a land title search and BC Assessment report indicated she jointly owns property free and clear of mortgages with a 2026 assessed value of $695,000.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3692,
+        "completion_tokens": 70,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003797
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What did the court state regarding the burden of proof for financial hardship?",
+      "answered_at": "2026-12-15T11:22:07-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What was the court's view on the UBCIC's offer to settle?",
+      "answer": "The court viewed the UBCIC's offer to settle as an attempt to resolve the matter that, combined with Ms. Morton's failure to respond, \"militate[s] against deviating from the presumptive costs award.\" The court noted that the offer was roughly half of the UBCIC's legal costs and disbursements at the time and included the UBCIC's rationale, which the court found to be accurate.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3694,
+        "completion_tokens": 88,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038260000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 0,
+      "triple_ids": [],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document below. Do not use outside knowledge.\nIf it is not sufficient to answer the question, state that it is not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nQuestion: What was the court's view on the UBCIC's offer to settle?",
+      "answered_at": "2026-12-15T11:22:09-05:00"
+    }
+  ]
+}

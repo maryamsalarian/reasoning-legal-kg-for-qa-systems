@@ -1,0 +1,2047 @@
+{
+  "vertices_": [
+    {
+      "id_": "CASE_001",
+      "type_": "Case",
+      "label_": "Swiss Reinsurance Company v. Camarin Limited, 2018 BCCA 122, British Columbia Court of Appeal, April 5, 2018. Appeal from a discretionary order granting Camarin leave to amend its third party notice; appeal dismissed."
+    },
+    {
+      "id_": "CC_001",
+      "type_": "CitedCase",
+      "label_": "Swiss Reinsurance Company v. Camarin Limited, 2017 BCSC 1586 — Case management decision granting leave to amend the third party notice."
+    },
+    {
+      "id_": "CC_002",
+      "type_": "CitedCase",
+      "label_": "Swiss Reinsurance Company v. Camarin Limited, 2015 BCCA 466 — Appellate decision remitting the claims, counterclaims and third party claims for a new trial."
+    },
+    {
+      "id_": "CC_003",
+      "type_": "CitedCase",
+      "label_": "Teal Cedar Products (1977) Ltd. v. Dale Intermediaries Ltd. (1996), 19 B.C.L.R. (3d) 282 (C.A.) — Governs judicial discretion and the just and convenient test for amendments."
+    },
+    {
+      "id_": "CC_004",
+      "type_": "CitedCase",
+      "label_": "Century Services Inc. v. LeRoy, 2015 BCCA 120 — Establishes a generous, non-technical approach to pleading amendments."
+    },
+    {
+      "id_": "CC_005",
+      "type_": "CitedCase",
+      "label_": "Preferred Steel Construction Inc. v. M3 Steel (Kamloops) Ltd., 2015 BCCA 16 — Establishes flexibility in pleading amendments and appellate deference toward discretionary decisions."
+    },
+    {
+      "id_": "CC_006",
+      "type_": "CitedCase",
+      "label_": "Robak Industries Ltd. v. Gardner, 2006 BCCA 395 — Establishes heightened appellate deference toward discretionary case management orders."
+    },
+    {
+      "id_": "CC_007",
+      "type_": "CitedCase",
+      "label_": "Wells Cartage Ltd. v. Goodyear Aerospace Corp. (1987), 40 D.L.R. (4th) 169 (B.C.C.A.) — Addresses whether an amendment introduces a new cause of action and whether a failure-to-warn allegation changes the substance of existing claims."
+    },
+    {
+      "id_": "CC_008",
+      "type_": "CitedCase",
+      "label_": "Danyluk v. Ainsworth Technologies Inc., 2001 SCC 44 — Defines a cause of action by reference to the material facts necessary to establish entitlement to judgment."
+    },
+    {
+      "id_": "CC_009",
+      "type_": "CitedCase",
+      "label_": "Letang v. Cooper, [1965] 1 Q.B. 232 — Defines a cause of action as a factual situation establishing entitlement to a judicial remedy."
+    },
+    {
+      "id_": "CC_010",
+      "type_": "CitedCase",
+      "label_": "1100997 Ontario Limited v. North Elgin Centre Inc., 2016 ONCA 848 — Distinguishes fundamentally different claims from alternative remedies grounded in previously pleaded facts."
+    },
+    {
+      "id_": "CC_011",
+      "type_": "CitedCase",
+      "label_": "Letvad v. Fenwick, 2000 BCCA 630 — Relied upon by Camarin to support its submission that broadening an existing negligence claim does not necessarily introduce a new cause of action."
+    },
+    {
+      "id_": "CC_012",
+      "type_": "CitedCase",
+      "label_": "Swiss Reinsurance Company v. Camarin Limited, 2007 BCSC 1202 — Dismissed the application to rectify the reinsurance policies by inserting the follow the settlements clause."
+    },
+    {
+      "id_": "CC_013",
+      "type_": "CitedCase",
+      "label_": "Yang v. Yang, 2000 BCCA 486 — Establishes grounds for appellate intervention in discretionary interlocutory orders."
+    },
+    {
+      "id_": "MF_001",
+      "type_": "MaterialFact",
+      "label_": "The appellants are Aon Reed Stenhouse Inc., Aon Limited, Aon Global Risk Consultants Limited and Alexander Howden Limited, collectively referred to as Aon."
+    },
+    {
+      "id_": "MF_002",
+      "type_": "MaterialFact",
+      "label_": "The underlying insurance litigation commenced in 2002, proceeded to trial in 2008 and resulted in judgment in 2012."
+    },
+    {
+      "id_": "MF_003",
+      "type_": "MaterialFact",
+      "label_": "Camarin filed its original third party notice on November 5, 2004."
+    },
+    {
+      "id_": "MF_004",
+      "type_": "MaterialFact",
+      "label_": "In 2015, the British Columbia Court of Appeal ordered a new trial of the claims, counterclaims and third party claims."
+    },
+    {
+      "id_": "MF_005",
+      "type_": "MaterialFact",
+      "label_": "On September 7, 2017, Justice Kent, acting as case management judge, granted Camarin leave to amend its third party notice subject to specified revisions."
+    },
+    {
+      "id_": "MF_006",
+      "type_": "MaterialFact",
+      "label_": "The underlying dispute concerns reinsurance claims exceeding $25 million under policies issued in 1993 and 1995 through 1998."
+    },
+    {
+      "id_": "MF_007",
+      "type_": "MaterialFact",
+      "label_": "American Home Assurance Company provided primary and umbrella insurance coverage to McMillan Bloedel Ltd. and its affiliated companies."
+    },
+    {
+      "id_": "MF_008",
+      "type_": "MaterialFact",
+      "label_": "Camarin, a captive reinsurer and indirect subsidiary of McMillan Bloedel, reinsured 50 percent of American Home's coverage."
+    },
+    {
+      "id_": "MF_009",
+      "type_": "MaterialFact",
+      "label_": "Swiss Re wholly reinsured Camarin's layer of reinsurance coverage."
+    },
+    {
+      "id_": "MF_010",
+      "type_": "MaterialFact",
+      "label_": "Aon Vancouver acted as insurance broker for McMillan Bloedel, while Aon London affiliates assisted in placing Camarin's reinsurance policies with Swiss Re."
+    },
+    {
+      "id_": "MF_011",
+      "type_": "MaterialFact",
+      "label_": "The precise legal relationship between Camarin and the Aon entities remained disputed in the underlying proceedings."
+    },
+    {
+      "id_": "MF_012",
+      "type_": "MaterialFact",
+      "label_": "Defective roofing tiles manufactured by American Cemwood Corporation generated warranty claims and litigation against Cemwood and McMillan Bloedel."
+    },
+    {
+      "id_": "MF_013",
+      "type_": "MaterialFact",
+      "label_": "American Home settled liability and coverage litigation through a payment of approximately US$70 million in the Richison class action."
+    },
+    {
+      "id_": "MF_014",
+      "type_": "MaterialFact",
+      "label_": "Camarin apparently acknowledged approximately US$24.9 million in reinsurance obligations to American Home and paid approximately US$13.9 million before becoming insolvent."
+    },
+    {
+      "id_": "MF_015",
+      "type_": "MaterialFact",
+      "label_": "Swiss Re's reinsurance policies for 1991 and 1992 contained a follow the settlements clause."
+    },
+    {
+      "id_": "MF_016",
+      "type_": "MaterialFact",
+      "label_": "Swiss Re's reinsurance policies for 1993 and 1995 through 1998 omitted the follow the settlements clause."
+    },
+    {
+      "id_": "MF_017",
+      "type_": "MaterialFact",
+      "label_": "Aon admitted that omission of the follow the settlements clause resulted from an inadvertent clerical error."
+    },
+    {
+      "id_": "MF_018",
+      "type_": "MaterialFact",
+      "label_": "Aon's rectification application was dismissed in 2007, and no appeal was taken."
+    },
+    {
+      "id_": "MF_019",
+      "type_": "MaterialFact",
+      "label_": "Justice Burnyeat found that Camarin and Aon had not discussed whether the follow the settlements clause was a requirement of the Swiss Re policies."
+    },
+    {
+      "id_": "MF_020",
+      "type_": "MaterialFact",
+      "label_": "Swiss Re denied Camarin's coverage claim and sought rescission based on alleged material misrepresentation and non-disclosure concerning Cemwood's defective roofing tiles and associated litigation."
+    },
+    {
+      "id_": "MF_021",
+      "type_": "MaterialFact",
+      "label_": "Camarin sought enforcement of the Swiss Re reinsurance coverage and damages."
+    },
+    {
+      "id_": "MF_022",
+      "type_": "MaterialFact",
+      "label_": "Camarin's original third party notice alleged that Aon was responsible for any material misrepresentation or non-disclosure and for failing to obtain a follow the settlements clause."
+    },
+    {
+      "id_": "MF_023",
+      "type_": "MaterialFact",
+      "label_": "The original third party notice alleged that Camarin retained Aon to negotiate reinsurance terms requiring Swiss Re to follow settlements."
+    },
+    {
+      "id_": "MF_024",
+      "type_": "MaterialFact",
+      "label_": "The original third party notice alleged that Aon's retainer included accurately explaining the terms of Camarin's reinsurance coverage."
+    },
+    {
+      "id_": "MF_025",
+      "type_": "MaterialFact",
+      "label_": "The original third party notice alleged that Aon possessed specialized insurance expertise and owed contractual and legal duties to exercise reasonable care and skill."
+    },
+    {
+      "id_": "MF_026",
+      "type_": "MaterialFact",
+      "label_": "The original third party notice alleged that Aon breached its duties by failing to obtain reinsurance coverage containing the follow the settlements clause."
+    },
+    {
+      "id_": "MF_027",
+      "type_": "MaterialFact",
+      "label_": "The amended third party notice alleged that Aon's retainer included advising Camarin about necessary coverage terms, including the need for a follow the settlements clause."
+    },
+    {
+      "id_": "MF_028",
+      "type_": "MaterialFact",
+      "label_": "The amended third party notice alleged that Aon had a duty to warn Camarin about the availability or unavailability of necessary coverage terms."
+    },
+    {
+      "id_": "MF_029",
+      "type_": "MaterialFact",
+      "label_": "The amended third party notice alleged that Aon was obliged to inform Camarin of its failure to obtain the follow the settlements clause."
+    },
+    {
+      "id_": "MF_030",
+      "type_": "MaterialFact",
+      "label_": "The amended third party notice alleged that Aon was obliged to explain the consequences of the coverage gap and advise Camarin about alternative means of protection."
+    },
+    {
+      "id_": "MF_031",
+      "type_": "MaterialFact",
+      "label_": "Camarin alleged in its amended pleading that it would not have participated in the intended insurance structure had Aon informed it of the missing follow the settlements clause."
+    },
+    {
+      "id_": "MF_032",
+      "type_": "MaterialFact",
+      "label_": "Camarin alleged that Aon's failure to obtain the clause and advise of its absence deprived Camarin of an opportunity to protect itself against risk."
+    },
+    {
+      "id_": "MF_033",
+      "type_": "MaterialFact",
+      "label_": "Approximately 13 years elapsed between the original third party notice and the application to amend it."
+    },
+    {
+      "id_": "MF_034",
+      "type_": "MaterialFact",
+      "label_": "Aon contended that the applicable limitation periods had expired before Camarin sought the amendments."
+    },
+    {
+      "id_": "MF_035",
+      "type_": "MaterialFact",
+      "label_": "Russ Fountain, Weyerhaeuser's risk manager and a witness whom Aon considered important, had died before the amendment application."
+    },
+    {
+      "id_": "MF_036",
+      "type_": "MaterialFact",
+      "label_": "Aon asserted that witnesses' memories had deteriorated over approximately 25 years."
+    },
+    {
+      "id_": "MF_037",
+      "type_": "MaterialFact",
+      "label_": "Aon did not identify specific portions of Fountain's evidence that had not been examined during the original trial or the rectification summary trial."
+    },
+    {
+      "id_": "MF_038",
+      "type_": "MaterialFact",
+      "label_": "Justice Kent found that the proposed amendments provided greater detail concerning negligence claims already advanced in the original third party notice."
+    },
+    {
+      "id_": "MF_039",
+      "type_": "MaterialFact",
+      "label_": "Justice Kent found that the matters addressed by the amendments had been extensively examined in evidence and argument at the original trial."
+    },
+    {
+      "id_": "MF_040",
+      "type_": "MaterialFact",
+      "label_": "Aon disputed Justice Kent's finding concerning the extent to which the amended allegations had been examined in the original trial."
+    },
+    {
+      "id_": "MF_041",
+      "type_": "MaterialFact",
+      "label_": "Justice Kent did not expressly address the just and convenient test or individually enumerate the Teal Cedar factors."
+    },
+    {
+      "id_": "MF_042",
+      "type_": "MaterialFact",
+      "label_": "Justice Kent considered Aon's assertion of prejudice but was not persuaded that the amendments would cause sufficient prejudice to warrant refusal."
+    },
+    {
+      "id_": "MF_043",
+      "type_": "MaterialFact",
+      "label_": "The amendment order permitted further changes to harmonize syntax and references to previously filed pleadings."
+    },
+    {
+      "id_": "MF_044",
+      "type_": "MaterialFact",
+      "label_": "Aon did not object to syntactical harmonization but objected to Camarin allegedly expanding the amended pleading beyond the authorized changes."
+    },
+    {
+      "id_": "MF_045",
+      "type_": "MaterialFact",
+      "label_": "The order under appeal referred to the proposed pleading attached as Schedule B to Camarin's notice of application, and no other pleading was before the appellate court."
+    },
+    {
+      "id_": "MF_046",
+      "type_": "MaterialFact",
+      "label_": "Aon argued that the newly particularized failure-to-warn allegations constituted a separate breach of the standard of care based on new material facts."
+    },
+    {
+      "id_": "MF_047",
+      "type_": "MaterialFact",
+      "label_": "Camarin maintained that the original allegations concerning expert brokerage services and accurate explanations of coverage already encompassed the proposed failure-to-warn allegations."
+    },
+    {
+      "id_": "MF_048",
+      "type_": "MaterialFact",
+      "label_": "The appealed amendment order was a discretionary interlocutory order made by the judge responsible for managing and hearing the new trial."
+    },
+    {
+      "id_": "MF_049",
+      "type_": "MaterialFact",
+      "label_": "The appellate court determined that the original and amended pleadings rested on the same underlying material facts."
+    },
+    {
+      "id_": "MF_050",
+      "type_": "MaterialFact",
+      "label_": "Aon challenged the case management judge's reliance on closing submissions from the original trial when considering the amendment application."
+    },
+    {
+      "id_": "LI_001",
+      "type_": "LegalIssue",
+      "label_": "Whether the proposed amendments to Camarin's third party notice introduce a new cause of action or merely particularize an existing cause of action."
+    },
+    {
+      "id_": "LI_002",
+      "type_": "LegalIssue",
+      "label_": "Whether it is just and convenient to permit Camarin's proposed amendments in the circumstances of the litigation."
+    },
+    {
+      "id_": "LI_003",
+      "type_": "LegalIssue",
+      "label_": "Whether the alleged expiration of applicable limitation periods prevents or weighs against granting leave to amend the third party notice."
+    },
+    {
+      "id_": "LI_004",
+      "type_": "LegalIssue",
+      "label_": "Whether the lengthy delay, death of Russ Fountain and deterioration of witnesses' memories cause sufficient prejudice to justify refusing the amendments."
+    },
+    {
+      "id_": "LI_005",
+      "type_": "LegalIssue",
+      "label_": "Whether the case management judge committed a reviewable error by failing expressly to address the just and convenient test and the Teal Cedar factors."
+    },
+    {
+      "id_": "LI_006",
+      "type_": "LegalIssue",
+      "label_": "Whether the case management judge committed a palpable and overriding factual error in finding that the amended allegations had been extensively examined during earlier proceedings."
+    },
+    {
+      "id_": "LI_007",
+      "type_": "LegalIssue",
+      "label_": "Whether the case management judge erred by authorizing revisions to the Schedule B pleading without first reviewing the final amended pleading."
+    },
+    {
+      "id_": "LI_008",
+      "type_": "LegalIssue",
+      "label_": "What standard of appellate review applies to a discretionary pleading amendment order made by a case management judge."
+    },
+    {
+      "id_": "LI_009",
+      "type_": "LegalIssue",
+      "label_": "What standard of appellate review applies to the determination of whether a proposed amendment introduces a new cause of action."
+    },
+    {
+      "id_": "LI_010",
+      "type_": "LegalIssue",
+      "label_": "Whether the absence of a follow the settlements clause affects the evidentiary burden required to establish entitlement to reinsurance coverage in the underlying litigation."
+    },
+    {
+      "id_": "LI_011",
+      "type_": "LegalIssue",
+      "label_": "Whether any demonstrated error or injustice warrants appellate intervention in Justice Kent's amendment order."
+    },
+    {
+      "id_": "R_001",
+      "type_": "Rule",
+      "label_": "Rule 6-1 of the Supreme Court Civil Rules permits parties to amend pleadings with leave of the court."
+    },
+    {
+      "id_": "R_002",
+      "type_": "Rule",
+      "label_": "Courts should approach pleading amendments generously and without undue technicality to facilitate determination of the actual dispute while respecting the interests of justice."
+    },
+    {
+      "id_": "R_003",
+      "type_": "Rule",
+      "label_": "Pleadings should be sufficiently flexible to accommodate developments and changing circumstances during litigation."
+    },
+    {
+      "id_": "R_004",
+      "type_": "Rule",
+      "label_": "A decision granting leave to amend pleadings is discretionary and attracts appellate deference, provided the discretion is exercised judicially and consistently with applicable legal principles."
+    },
+    {
+      "id_": "R_005",
+      "type_": "Rule",
+      "label_": "Appellate intervention in a discretionary amendment order is justified by an error in principle, a palpable and overriding factual error, or demonstrated injustice."
+    },
+    {
+      "id_": "R_006",
+      "type_": "Rule",
+      "label_": "Discretionary interlocutory orders made by case management judges attract heightened appellate deference because unnecessary intervention may disrupt orderly pretrial management."
+    },
+    {
+      "id_": "R_007",
+      "type_": "Rule",
+      "label_": "Whether an amendment introduces a new cause of action is a question of law and attracts a less deferential standard of appellate review than the ultimate discretionary amendment decision."
+    },
+    {
+      "id_": "R_008",
+      "type_": "Rule",
+      "label_": "A cause of action consists of the material facts that must be established to support entitlement to a judicial remedy."
+    },
+    {
+      "id_": "R_009",
+      "type_": "Rule",
+      "label_": "An amendment does not introduce a new cause of action merely because it elaborates existing allegations or changes their legal characterization without altering the substance of the dispute."
+    },
+    {
+      "id_": "R_010",
+      "type_": "Rule",
+      "label_": "An amendment introducing a new or alternative remedy based on previously pleaded material facts does not necessarily constitute a new cause of action."
+    },
+    {
+      "id_": "R_011",
+      "type_": "Rule",
+      "label_": "Whether an amendment introduces a new cause of action depends on its substantive factual foundation rather than merely the legal terminology used to characterize the claim."
+    },
+    {
+      "id_": "R_012",
+      "type_": "Rule",
+      "label_": "The ultimate consideration in granting leave to amend is whether the amendment is just and convenient; whether it introduces a new cause of action is one component of that determination."
+    },
+    {
+      "id_": "R_013",
+      "type_": "Rule",
+      "label_": "Section 22(5) of the current Limitation Act, corresponding to section 4(4) of the former Limitation Act, permits judicial authorization of amendments introducing new causes of action notwithstanding expiration of a limitation period."
+    },
+    {
+      "id_": "R_014",
+      "type_": "Rule",
+      "label_": "Judicial discretion concerning pleading amendments must be exercised according to the evidence and applicable principles established by relevant authorities."
+    },
+    {
+      "id_": "R_015",
+      "type_": "Rule",
+      "label_": "The extent of delay is a relevant factor when determining whether to permit an amendment incorporating a new cause of action."
+    },
+    {
+      "id_": "R_016",
+      "type_": "Rule",
+      "label_": "The reasons for delay are relevant when assessing whether an amendment incorporating a new cause of action should be permitted."
+    },
+    {
+      "id_": "R_017",
+      "type_": "Rule",
+      "label_": "An explanation for delay may support permission to amend even when it does not completely absolve the applicant of responsibility for the delay."
+    },
+    {
+      "id_": "R_018",
+      "type_": "Rule",
+      "label_": "The degree of prejudice caused by delay is relevant to the exercise of judicial discretion concerning amendments."
+    },
+    {
+      "id_": "R_019",
+      "type_": "Rule",
+      "label_": "The connection between existing claims and a proposed new cause of action is relevant to determining whether the amendment should be permitted."
+    },
+    {
+      "id_": "R_020",
+      "type_": "Rule",
+      "label_": "In the circumstances of this appeal, an asserted loss of witness evidence did not establish sufficient prejudice where the appellant failed to identify relevant evidence unavailable from earlier proceedings."
+    },
+    {
+      "id_": "R_021",
+      "type_": "Rule",
+      "label_": "Failure expressly to enumerate the Teal Cedar factors does not necessarily warrant appellate intervention when the reasons demonstrate substantive consideration of the asserted prejudice."
+    },
+    {
+      "id_": "R_022",
+      "type_": "Rule",
+      "label_": "A follow the settlements clause generally requires a reinsurer to accept the reinsured insurer's settlement determinations concerning underlying liability, damages and coverage."
+    },
+    {
+      "id_": "R_023",
+      "type_": "Rule",
+      "label_": "Absent a follow the settlements clause or other favorable settlement wording, the reinsured must establish on a balance of probabilities that the original insured would have incurred liability in the underlying litigation and that the resulting damages would fall within the applicable insurance and reinsurance coverage."
+    },
+    {
+      "id_": "R_024",
+      "type_": "Rule",
+      "label_": "The absence of favorable settlement wording may require adjudication of underlying liability and damages within the reinsurance proceedings, together with proof of applicable insurance coverage."
+    },
+    {
+      "id_": "R_025",
+      "type_": "Rule",
+      "label_": "Particularizing the consequences of previously alleged negligent conduct does not create a new cause of action when the allegations remain within the factual scope of the original pleading."
+    },
+    {
+      "id_": "R_026",
+      "type_": "Rule",
+      "label_": "An appellate court assessing an amendment order confines its determination to the order and pleadings properly before it."
+    },
+    {
+      "id_": "CON_001",
+      "type_": "Conclusion",
+      "label_": "The original and amended third party notices assert the same cause of action because they rest on the same material facts."
+    },
+    {
+      "id_": "CON_002",
+      "type_": "Conclusion",
+      "label_": "The proposed duties to advise and warn fall within the scope of the originally pleaded duty to accurately explain Camarin's reinsurance coverage."
+    },
+    {
+      "id_": "CON_003",
+      "type_": "Conclusion",
+      "label_": "The amendments provide additional particulars concerning the consequences of Aon's alleged negligence rather than introducing a fundamentally different claim."
+    },
+    {
+      "id_": "CON_004",
+      "type_": "Conclusion",
+      "label_": "Justice Kent committed no error in principle in determining that the amended third party notice introduced no new cause of action."
+    },
+    {
+      "id_": "CON_005",
+      "type_": "Conclusion",
+      "label_": "Aon's limitation-period objection based on the introduction of a new cause of action does not succeed because the amendments introduce no new cause of action."
+    },
+    {
+      "id_": "CON_006",
+      "type_": "Conclusion",
+      "label_": "Aon failed to establish sufficient prejudice arising from the delay and Fountain's death to justify refusing leave to amend."
+    },
+    {
+      "id_": "CON_007",
+      "type_": "Conclusion",
+      "label_": "Although Justice Kent did not expressly address the just and convenient test or enumerate the Teal Cedar factors, he adequately considered Aon's assertion of prejudice."
+    },
+    {
+      "id_": "CON_008",
+      "type_": "Conclusion",
+      "label_": "The appellate court found it unnecessary to determine the disputed question concerning Justice Kent's reliance on closing submissions from the original trial."
+    },
+    {
+      "id_": "CON_009",
+      "type_": "Conclusion",
+      "label_": "The appellate court confined its consideration of the pleading's form to Schedule B referenced in the amendment order because no other pleading was before it."
+    },
+    {
+      "id_": "CON_010",
+      "type_": "Conclusion",
+      "label_": "The discretionary amendment order attracts heightened appellate deference because it was made by a case management judge."
+    },
+    {
+      "id_": "CON_011",
+      "type_": "Conclusion",
+      "label_": "The determination of whether the amendments introduce a new cause of action is a question of law subject to less deferential appellate review."
+    },
+    {
+      "id_": "CON_012",
+      "type_": "Conclusion",
+      "label_": "The case management judge's exercise of discretion in permitting Camarin's amendments does not warrant appellate intervention."
+    },
+    {
+      "id_": "CON_013",
+      "type_": "Conclusion",
+      "label_": "The appeal is dismissed, leaving Justice Kent's order granting leave to amend in effect. Justices Lowry and Fenlon concurred with Justice Garson."
+    },
+    {
+      "id_": "CON_014",
+      "type_": "Conclusion",
+      "label_": "The appellate decision resolves the permissibility of the pleading amendments, not the ultimate merits of Camarin's allegations against Aon or Swiss Re's coverage obligations."
+    },
+    {
+      "id_": "ST_001",
+      "type_": "Statute",
+      "label_": "Limitation Act, S.B.C. 2012, c. 13, section 22(5) — Current statutory provision governing judicial permission to introduce new causes of action by amendment after expiration of limitation periods."
+    },
+    {
+      "id_": "ST_002",
+      "type_": "Statute",
+      "label_": "Limitation Act, R.S.B.C. 1996, c. 266, section 4(4) — Former statutory provision concerning amendments after expiration of limitation periods."
+    },
+    {
+      "id_": "REG_001",
+      "type_": "Regulation",
+      "label_": "Supreme Court Civil Rules, Rule 6-1 — Governs amendments to pleadings, including amendments made with leave of the court."
+    },
+    {
+      "id_": "REG_002",
+      "type_": "Regulation",
+      "label_": "Former Rule 24(1) — Predecessor to Rule 6-1 of the Supreme Court Civil Rules concerning judicial permission to amend pleadings."
+    }
+  ],
+  "relations_": [
+    {
+      "id_": "REL_001",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_002",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_003",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_004",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_005",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_006",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_006"
+    },
+    {
+      "id_": "REL_007",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_008",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_008"
+    },
+    {
+      "id_": "REL_009",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_009"
+    },
+    {
+      "id_": "REL_010",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_010"
+    },
+    {
+      "id_": "REL_011",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_011"
+    },
+    {
+      "id_": "REL_012",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_012"
+    },
+    {
+      "id_": "REL_013",
+      "type_": "CITES",
+      "from_": "CASE_001",
+      "to_": "CC_013"
+    },
+    {
+      "id_": "REL_014",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_015",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "ST_002"
+    },
+    {
+      "id_": "REL_016",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "REG_001"
+    },
+    {
+      "id_": "REL_017",
+      "type_": "REFERENCES",
+      "from_": "CASE_001",
+      "to_": "REG_002"
+    },
+    {
+      "id_": "REL_018",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_003"
+    },
+    {
+      "id_": "REL_019",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_022"
+    },
+    {
+      "id_": "REL_020",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_023"
+    },
+    {
+      "id_": "REL_021",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_022",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_023",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_024",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_027"
+    },
+    {
+      "id_": "REL_025",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_026",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_027",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_028",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_029",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_030",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_046"
+    },
+    {
+      "id_": "REL_031",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_047"
+    },
+    {
+      "id_": "REL_032",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_002"
+    },
+    {
+      "id_": "REL_033",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_004"
+    },
+    {
+      "id_": "REL_034",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_035",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_036",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_037",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_038",
+      "type_": "ARISES_FROM",
+      "from_": "LI_002",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_039",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_040",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_034"
+    },
+    {
+      "id_": "REL_041",
+      "type_": "ARISES_FROM",
+      "from_": "LI_003",
+      "to_": "MF_046"
+    },
+    {
+      "id_": "REL_042",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_043",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_035"
+    },
+    {
+      "id_": "REL_044",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_036"
+    },
+    {
+      "id_": "REL_045",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_037"
+    },
+    {
+      "id_": "REL_046",
+      "type_": "ARISES_FROM",
+      "from_": "LI_004",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_047",
+      "type_": "ARISES_FROM",
+      "from_": "LI_005",
+      "to_": "MF_041"
+    },
+    {
+      "id_": "REL_048",
+      "type_": "ARISES_FROM",
+      "from_": "LI_005",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_049",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_039"
+    },
+    {
+      "id_": "REL_050",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_040"
+    },
+    {
+      "id_": "REL_051",
+      "type_": "ARISES_FROM",
+      "from_": "LI_006",
+      "to_": "MF_050"
+    },
+    {
+      "id_": "REL_052",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_043"
+    },
+    {
+      "id_": "REL_053",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_044"
+    },
+    {
+      "id_": "REL_054",
+      "type_": "ARISES_FROM",
+      "from_": "LI_007",
+      "to_": "MF_045"
+    },
+    {
+      "id_": "REL_055",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_056",
+      "type_": "ARISES_FROM",
+      "from_": "LI_008",
+      "to_": "MF_048"
+    },
+    {
+      "id_": "REL_057",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_058",
+      "type_": "ARISES_FROM",
+      "from_": "LI_009",
+      "to_": "MF_046"
+    },
+    {
+      "id_": "REL_059",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_006"
+    },
+    {
+      "id_": "REL_060",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_007"
+    },
+    {
+      "id_": "REL_061",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_008"
+    },
+    {
+      "id_": "REL_062",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_009"
+    },
+    {
+      "id_": "REL_063",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_012"
+    },
+    {
+      "id_": "REL_064",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_065",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_014"
+    },
+    {
+      "id_": "REL_066",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_067",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_068",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_020"
+    },
+    {
+      "id_": "REL_069",
+      "type_": "ARISES_FROM",
+      "from_": "LI_010",
+      "to_": "MF_021"
+    },
+    {
+      "id_": "REL_070",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_010"
+    },
+    {
+      "id_": "REL_071",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_011"
+    },
+    {
+      "id_": "REL_072",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_073",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_017"
+    },
+    {
+      "id_": "REL_074",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_018"
+    },
+    {
+      "id_": "REL_075",
+      "type_": "ARISES_FROM",
+      "from_": "LI_001",
+      "to_": "MF_019"
+    },
+    {
+      "id_": "REL_076",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_001"
+    },
+    {
+      "id_": "REL_077",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_078",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_041"
+    },
+    {
+      "id_": "REL_079",
+      "type_": "ARISES_FROM",
+      "from_": "LI_011",
+      "to_": "MF_048"
+    },
+    {
+      "id_": "REL_080",
+      "type_": "ADDRESSES",
+      "from_": "R_001",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_081",
+      "type_": "ADDRESSES",
+      "from_": "R_002",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_082",
+      "type_": "ADDRESSES",
+      "from_": "R_003",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_083",
+      "type_": "ADDRESSES",
+      "from_": "R_004",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_084",
+      "type_": "ADDRESSES",
+      "from_": "R_005",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_085",
+      "type_": "ADDRESSES",
+      "from_": "R_005",
+      "to_": "LI_006"
+    },
+    {
+      "id_": "REL_086",
+      "type_": "ADDRESSES",
+      "from_": "R_005",
+      "to_": "LI_011"
+    },
+    {
+      "id_": "REL_087",
+      "type_": "ADDRESSES",
+      "from_": "R_006",
+      "to_": "LI_008"
+    },
+    {
+      "id_": "REL_088",
+      "type_": "ADDRESSES",
+      "from_": "R_006",
+      "to_": "LI_011"
+    },
+    {
+      "id_": "REL_089",
+      "type_": "ADDRESSES",
+      "from_": "R_007",
+      "to_": "LI_009"
+    },
+    {
+      "id_": "REL_090",
+      "type_": "ADDRESSES",
+      "from_": "R_007",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_091",
+      "type_": "ADDRESSES",
+      "from_": "R_008",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_092",
+      "type_": "ADDRESSES",
+      "from_": "R_009",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_093",
+      "type_": "ADDRESSES",
+      "from_": "R_010",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_094",
+      "type_": "ADDRESSES",
+      "from_": "R_011",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_095",
+      "type_": "ADDRESSES",
+      "from_": "R_012",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_096",
+      "type_": "ADDRESSES",
+      "from_": "R_012",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_097",
+      "type_": "ADDRESSES",
+      "from_": "R_012",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_098",
+      "type_": "ADDRESSES",
+      "from_": "R_013",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_099",
+      "type_": "ADDRESSES",
+      "from_": "R_014",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_100",
+      "type_": "ADDRESSES",
+      "from_": "R_014",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_101",
+      "type_": "ADDRESSES",
+      "from_": "R_015",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_102",
+      "type_": "ADDRESSES",
+      "from_": "R_015",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_103",
+      "type_": "ADDRESSES",
+      "from_": "R_016",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_104",
+      "type_": "ADDRESSES",
+      "from_": "R_017",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_105",
+      "type_": "ADDRESSES",
+      "from_": "R_018",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_106",
+      "type_": "ADDRESSES",
+      "from_": "R_018",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_107",
+      "type_": "ADDRESSES",
+      "from_": "R_019",
+      "to_": "LI_002"
+    },
+    {
+      "id_": "REL_108",
+      "type_": "ADDRESSES",
+      "from_": "R_020",
+      "to_": "LI_004"
+    },
+    {
+      "id_": "REL_109",
+      "type_": "ADDRESSES",
+      "from_": "R_021",
+      "to_": "LI_005"
+    },
+    {
+      "id_": "REL_110",
+      "type_": "ADDRESSES",
+      "from_": "R_022",
+      "to_": "LI_010"
+    },
+    {
+      "id_": "REL_111",
+      "type_": "ADDRESSES",
+      "from_": "R_023",
+      "to_": "LI_010"
+    },
+    {
+      "id_": "REL_112",
+      "type_": "ADDRESSES",
+      "from_": "R_024",
+      "to_": "LI_010"
+    },
+    {
+      "id_": "REL_113",
+      "type_": "ADDRESSES",
+      "from_": "R_025",
+      "to_": "LI_001"
+    },
+    {
+      "id_": "REL_114",
+      "type_": "ADDRESSES",
+      "from_": "R_025",
+      "to_": "LI_003"
+    },
+    {
+      "id_": "REL_115",
+      "type_": "ADDRESSES",
+      "from_": "R_026",
+      "to_": "LI_007"
+    },
+    {
+      "id_": "REL_116",
+      "type_": "DERIVES_FROM",
+      "from_": "R_001",
+      "to_": "REG_001"
+    },
+    {
+      "id_": "REL_117",
+      "type_": "DERIVES_FROM",
+      "from_": "R_002",
+      "to_": "CC_004"
+    },
+    {
+      "id_": "REL_118",
+      "type_": "DERIVES_FROM",
+      "from_": "R_003",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_119",
+      "type_": "DERIVES_FROM",
+      "from_": "R_004",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_120",
+      "type_": "DERIVES_FROM",
+      "from_": "R_005",
+      "to_": "CC_005"
+    },
+    {
+      "id_": "REL_121",
+      "type_": "DERIVES_FROM",
+      "from_": "R_005",
+      "to_": "CC_013"
+    },
+    {
+      "id_": "REL_122",
+      "type_": "DERIVES_FROM",
+      "from_": "R_006",
+      "to_": "CC_006"
+    },
+    {
+      "id_": "REL_123",
+      "type_": "DERIVES_FROM",
+      "from_": "R_007",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_124",
+      "type_": "DERIVES_FROM",
+      "from_": "R_008",
+      "to_": "CC_008"
+    },
+    {
+      "id_": "REL_125",
+      "type_": "DERIVES_FROM",
+      "from_": "R_008",
+      "to_": "CC_009"
+    },
+    {
+      "id_": "REL_126",
+      "type_": "DERIVES_FROM",
+      "from_": "R_009",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_127",
+      "type_": "DERIVES_FROM",
+      "from_": "R_010",
+      "to_": "CC_010"
+    },
+    {
+      "id_": "REL_128",
+      "type_": "DERIVES_FROM",
+      "from_": "R_011",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_129",
+      "type_": "DERIVES_FROM",
+      "from_": "R_011",
+      "to_": "CC_008"
+    },
+    {
+      "id_": "REL_130",
+      "type_": "DERIVES_FROM",
+      "from_": "R_011",
+      "to_": "CC_009"
+    },
+    {
+      "id_": "REL_131",
+      "type_": "DERIVES_FROM",
+      "from_": "R_012",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_132",
+      "type_": "DERIVES_FROM",
+      "from_": "R_013",
+      "to_": "ST_001"
+    },
+    {
+      "id_": "REL_133",
+      "type_": "DERIVES_FROM",
+      "from_": "R_013",
+      "to_": "ST_002"
+    },
+    {
+      "id_": "REL_134",
+      "type_": "DERIVES_FROM",
+      "from_": "R_013",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_135",
+      "type_": "DERIVES_FROM",
+      "from_": "R_014",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_136",
+      "type_": "DERIVES_FROM",
+      "from_": "R_014",
+      "to_": "REG_002"
+    },
+    {
+      "id_": "REL_137",
+      "type_": "DERIVES_FROM",
+      "from_": "R_014",
+      "to_": "ST_002"
+    },
+    {
+      "id_": "REL_138",
+      "type_": "DERIVES_FROM",
+      "from_": "R_015",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_139",
+      "type_": "DERIVES_FROM",
+      "from_": "R_016",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_140",
+      "type_": "DERIVES_FROM",
+      "from_": "R_017",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_141",
+      "type_": "DERIVES_FROM",
+      "from_": "R_018",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_142",
+      "type_": "DERIVES_FROM",
+      "from_": "R_019",
+      "to_": "CC_003"
+    },
+    {
+      "id_": "REL_143",
+      "type_": "DERIVES_FROM",
+      "from_": "R_022",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_144",
+      "type_": "DERIVES_FROM",
+      "from_": "R_023",
+      "to_": "CC_002"
+    },
+    {
+      "id_": "REL_145",
+      "type_": "DERIVES_FROM",
+      "from_": "R_023",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_146",
+      "type_": "DERIVES_FROM",
+      "from_": "R_024",
+      "to_": "CC_001"
+    },
+    {
+      "id_": "REL_147",
+      "type_": "DERIVES_FROM",
+      "from_": "R_025",
+      "to_": "CC_007"
+    },
+    {
+      "id_": "REL_148",
+      "type_": "APPLIED_TO",
+      "from_": "R_001",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_149",
+      "type_": "APPLIED_TO",
+      "from_": "R_002",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_150",
+      "type_": "APPLIED_TO",
+      "from_": "R_003",
+      "to_": "MF_002"
+    },
+    {
+      "id_": "REL_151",
+      "type_": "APPLIED_TO",
+      "from_": "R_003",
+      "to_": "MF_004"
+    },
+    {
+      "id_": "REL_152",
+      "type_": "APPLIED_TO",
+      "from_": "R_003",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_153",
+      "type_": "APPLIED_TO",
+      "from_": "R_004",
+      "to_": "MF_005"
+    },
+    {
+      "id_": "REL_154",
+      "type_": "APPLIED_TO",
+      "from_": "R_005",
+      "to_": "MF_040"
+    },
+    {
+      "id_": "REL_155",
+      "type_": "APPLIED_TO",
+      "from_": "R_005",
+      "to_": "MF_041"
+    },
+    {
+      "id_": "REL_156",
+      "type_": "APPLIED_TO",
+      "from_": "R_005",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_157",
+      "type_": "APPLIED_TO",
+      "from_": "R_006",
+      "to_": "MF_048"
+    },
+    {
+      "id_": "REL_158",
+      "type_": "APPLIED_TO",
+      "from_": "R_007",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_159",
+      "type_": "APPLIED_TO",
+      "from_": "R_007",
+      "to_": "MF_046"
+    },
+    {
+      "id_": "REL_160",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_023"
+    },
+    {
+      "id_": "REL_161",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_162",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_025"
+    },
+    {
+      "id_": "REL_163",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_164",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_027"
+    },
+    {
+      "id_": "REL_165",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_166",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_167",
+      "type_": "APPLIED_TO",
+      "from_": "R_008",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_168",
+      "type_": "APPLIED_TO",
+      "from_": "R_009",
+      "to_": "MF_024"
+    },
+    {
+      "id_": "REL_169",
+      "type_": "APPLIED_TO",
+      "from_": "R_009",
+      "to_": "MF_028"
+    },
+    {
+      "id_": "REL_170",
+      "type_": "APPLIED_TO",
+      "from_": "R_009",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_171",
+      "type_": "APPLIED_TO",
+      "from_": "R_009",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_172",
+      "type_": "APPLIED_TO",
+      "from_": "R_009",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_173",
+      "type_": "APPLIED_TO",
+      "from_": "R_011",
+      "to_": "MF_046"
+    },
+    {
+      "id_": "REL_174",
+      "type_": "APPLIED_TO",
+      "from_": "R_011",
+      "to_": "MF_047"
+    },
+    {
+      "id_": "REL_175",
+      "type_": "APPLIED_TO",
+      "from_": "R_011",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_176",
+      "type_": "APPLIED_TO",
+      "from_": "R_012",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_177",
+      "type_": "APPLIED_TO",
+      "from_": "R_012",
+      "to_": "MF_035"
+    },
+    {
+      "id_": "REL_178",
+      "type_": "APPLIED_TO",
+      "from_": "R_012",
+      "to_": "MF_037"
+    },
+    {
+      "id_": "REL_179",
+      "type_": "APPLIED_TO",
+      "from_": "R_012",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_180",
+      "type_": "APPLIED_TO",
+      "from_": "R_012",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_181",
+      "type_": "APPLIED_TO",
+      "from_": "R_014",
+      "to_": "MF_041"
+    },
+    {
+      "id_": "REL_182",
+      "type_": "APPLIED_TO",
+      "from_": "R_014",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_183",
+      "type_": "APPLIED_TO",
+      "from_": "R_015",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_184",
+      "type_": "APPLIED_TO",
+      "from_": "R_018",
+      "to_": "MF_033"
+    },
+    {
+      "id_": "REL_185",
+      "type_": "APPLIED_TO",
+      "from_": "R_018",
+      "to_": "MF_035"
+    },
+    {
+      "id_": "REL_186",
+      "type_": "APPLIED_TO",
+      "from_": "R_018",
+      "to_": "MF_036"
+    },
+    {
+      "id_": "REL_187",
+      "type_": "APPLIED_TO",
+      "from_": "R_018",
+      "to_": "MF_037"
+    },
+    {
+      "id_": "REL_188",
+      "type_": "APPLIED_TO",
+      "from_": "R_019",
+      "to_": "MF_038"
+    },
+    {
+      "id_": "REL_189",
+      "type_": "APPLIED_TO",
+      "from_": "R_019",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_190",
+      "type_": "APPLIED_TO",
+      "from_": "R_020",
+      "to_": "MF_035"
+    },
+    {
+      "id_": "REL_191",
+      "type_": "APPLIED_TO",
+      "from_": "R_020",
+      "to_": "MF_037"
+    },
+    {
+      "id_": "REL_192",
+      "type_": "APPLIED_TO",
+      "from_": "R_021",
+      "to_": "MF_041"
+    },
+    {
+      "id_": "REL_193",
+      "type_": "APPLIED_TO",
+      "from_": "R_021",
+      "to_": "MF_042"
+    },
+    {
+      "id_": "REL_194",
+      "type_": "APPLIED_TO",
+      "from_": "R_022",
+      "to_": "MF_015"
+    },
+    {
+      "id_": "REL_195",
+      "type_": "APPLIED_TO",
+      "from_": "R_023",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_196",
+      "type_": "APPLIED_TO",
+      "from_": "R_024",
+      "to_": "MF_012"
+    },
+    {
+      "id_": "REL_197",
+      "type_": "APPLIED_TO",
+      "from_": "R_024",
+      "to_": "MF_013"
+    },
+    {
+      "id_": "REL_198",
+      "type_": "APPLIED_TO",
+      "from_": "R_024",
+      "to_": "MF_016"
+    },
+    {
+      "id_": "REL_199",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_026"
+    },
+    {
+      "id_": "REL_200",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_029"
+    },
+    {
+      "id_": "REL_201",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_030"
+    },
+    {
+      "id_": "REL_202",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_031"
+    },
+    {
+      "id_": "REL_203",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_032"
+    },
+    {
+      "id_": "REL_204",
+      "type_": "APPLIED_TO",
+      "from_": "R_025",
+      "to_": "MF_049"
+    },
+    {
+      "id_": "REL_205",
+      "type_": "APPLIED_TO",
+      "from_": "R_026",
+      "to_": "MF_043"
+    },
+    {
+      "id_": "REL_206",
+      "type_": "APPLIED_TO",
+      "from_": "R_026",
+      "to_": "MF_044"
+    },
+    {
+      "id_": "REL_207",
+      "type_": "APPLIED_TO",
+      "from_": "R_026",
+      "to_": "MF_045"
+    },
+    {
+      "id_": "REL_208",
+      "type_": "LEADS_TO",
+      "from_": "R_008",
+      "to_": "CON_001"
+    },
+    {
+      "id_": "REL_209",
+      "type_": "LEADS_TO",
+      "from_": "R_009",
+      "to_": "CON_001"
+    },
+    {
+      "id_": "REL_210",
+      "type_": "LEADS_TO",
+      "from_": "R_011",
+      "to_": "CON_001"
+    },
+    {
+      "id_": "REL_211",
+      "type_": "LEADS_TO",
+      "from_": "R_009",
+      "to_": "CON_002"
+    },
+    {
+      "id_": "REL_212",
+      "type_": "LEADS_TO",
+      "from_": "R_011",
+      "to_": "CON_002"
+    },
+    {
+      "id_": "REL_213",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_002"
+    },
+    {
+      "id_": "REL_214",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_003"
+    },
+    {
+      "id_": "REL_215",
+      "type_": "LEADS_TO",
+      "from_": "R_009",
+      "to_": "CON_003"
+    },
+    {
+      "id_": "REL_216",
+      "type_": "LEADS_TO",
+      "from_": "R_007",
+      "to_": "CON_004"
+    },
+    {
+      "id_": "REL_217",
+      "type_": "LEADS_TO",
+      "from_": "R_008",
+      "to_": "CON_004"
+    },
+    {
+      "id_": "REL_218",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_004"
+    },
+    {
+      "id_": "REL_219",
+      "type_": "LEADS_TO",
+      "from_": "R_009",
+      "to_": "CON_005"
+    },
+    {
+      "id_": "REL_220",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_005"
+    },
+    {
+      "id_": "REL_221",
+      "type_": "LEADS_TO",
+      "from_": "R_018",
+      "to_": "CON_006"
+    },
+    {
+      "id_": "REL_222",
+      "type_": "LEADS_TO",
+      "from_": "R_020",
+      "to_": "CON_006"
+    },
+    {
+      "id_": "REL_223",
+      "type_": "LEADS_TO",
+      "from_": "R_012",
+      "to_": "CON_007"
+    },
+    {
+      "id_": "REL_224",
+      "type_": "LEADS_TO",
+      "from_": "R_021",
+      "to_": "CON_007"
+    },
+    {
+      "id_": "REL_225",
+      "type_": "LEADS_TO",
+      "from_": "R_026",
+      "to_": "CON_009"
+    },
+    {
+      "id_": "REL_226",
+      "type_": "LEADS_TO",
+      "from_": "R_004",
+      "to_": "CON_010"
+    },
+    {
+      "id_": "REL_227",
+      "type_": "LEADS_TO",
+      "from_": "R_006",
+      "to_": "CON_010"
+    },
+    {
+      "id_": "REL_228",
+      "type_": "LEADS_TO",
+      "from_": "R_007",
+      "to_": "CON_011"
+    },
+    {
+      "id_": "REL_229",
+      "type_": "LEADS_TO",
+      "from_": "R_004",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_230",
+      "type_": "LEADS_TO",
+      "from_": "R_005",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_231",
+      "type_": "LEADS_TO",
+      "from_": "R_006",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_232",
+      "type_": "LEADS_TO",
+      "from_": "R_012",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_233",
+      "type_": "LEADS_TO",
+      "from_": "R_020",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_234",
+      "type_": "LEADS_TO",
+      "from_": "R_021",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_235",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_012"
+    },
+    {
+      "id_": "REL_236",
+      "type_": "LEADS_TO",
+      "from_": "R_005",
+      "to_": "CON_013"
+    },
+    {
+      "id_": "REL_237",
+      "type_": "LEADS_TO",
+      "from_": "R_006",
+      "to_": "CON_013"
+    },
+    {
+      "id_": "REL_238",
+      "type_": "LEADS_TO",
+      "from_": "R_012",
+      "to_": "CON_013"
+    },
+    {
+      "id_": "REL_239",
+      "type_": "LEADS_TO",
+      "from_": "R_020",
+      "to_": "CON_013"
+    },
+    {
+      "id_": "REL_240",
+      "type_": "LEADS_TO",
+      "from_": "R_025",
+      "to_": "CON_013"
+    },
+    {
+      "id_": "REL_241",
+      "type_": "LEADS_TO",
+      "from_": "R_001",
+      "to_": "CON_014"
+    }
+  ]
+}

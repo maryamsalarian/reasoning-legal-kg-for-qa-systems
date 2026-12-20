@@ -1,0 +1,101 @@
+{
+  "case": "case-law-BCCA-2010-bcca-457",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 11657817439657040825,
+    "eligible_questions": 50,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/case-law-BCCA-2010-bcca-457_2026-12-09_1511.json",
+      "sha256": "474ff0ae65faec536e1fe7efe7e65126375b78a5eaf5ef807f9696f9a86515b7"
+    },
+    "questions_file": {
+      "file": "outputs/questions/case-law-BCCA-2010-bcca-457_2026-12-09_1511_questions.json",
+      "sha256": "d673726f3424584ed8023fee55b7a0ee67d37cba37dd4f5eeb7e000b3d53d0f9"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_baseline_run1_answers.json",
+      "sha256": "c53d146af5339eb5939c681c6242204c8bf23c560676879937998310717c845b"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_k10_one_hop_run1_answers.json",
+      "sha256": "14eb8efb0fb879f78df32ac645dfb7e962444989201804ac9a74baf6ae10cc18"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/case-law-BCCA-2010-bcca-457/case-law-BCCA-2010-bcca-457_k10_two_hop_run1_answers.json",
+      "sha256": "5e5699237ad93f5b393faaf2117e536e8bfd7b0969d001d7e08af5af85920e91"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "009",
+      "difficulty": "general-audience",
+      "question": "What did the judge order regarding the repayment to Mr. Conner?",
+      "pgt_answer": "The judge ordered that Mr. Bulla repay Mr. Conner the sum of $125,000, finding that the contract did not entitle Mr. Bulla to retain the deposit and monthly payments if Mr. Conner did not complete the contract.",
+      "pgt_citations": [
+        "[8]"
+      ],
+      "baseline_answer": "The judge ordered that the sum of $125,000 be repaid by Mr. Bulla to Mr. Conner.",
+      "one_hop_answer": "The judge ordered that the sum of $125,000 be repaid by Mr. Bulla to Mr. Conner.",
+      "two_hop_answer": "The judge ordered that the sum of $125,000 be repaid by Mr. Bulla to Mr. Conner."
+    },
+    {
+      "question_id": "012",
+      "difficulty": "legal-expert",
+      "question": "What legal principle was discussed regarding relief from forfeiture?",
+      "pgt_answer": "The legal principle discussed was that a court has jurisdiction to relieve against forfeiture under the Law and Equity Act, which allows for relief in cases where the sum forfeited is disproportionate to the loss suffered and it would be unconscionable to retain the money.",
+      "pgt_citations": [
+        "[12]"
+      ],
+      "baseline_answer": "The legal principle discussed regarding relief from forfeiture is that a court of equity may grant relief against forfeiture under section 24 of the Law and Equity Act, R.S.B.C. 1996, c. 253. This relief is granted where the sum forfeited is out of all proportion to the loss suffered by the vendor and it is unconscionable to retain the money. The court's discretion is exercised to determine whether it is just and equitable to grant relief, considering losses reasonably attributable to the breach of contract, rather than requiring a strict causal link between the repudiation and the loss as if determining common law damages.",
+      "one_hop_answer": "The legal principle discussed is that a court may relieve against all penalties and forfeitures under section 24 of the Law and Equity Act, which restates the equitable principle that relief may be granted where the sum forfeited is out of all proportion to the loss suffered and it is unconscionable to retain the money. Additionally, the principle was discussed that when a payment is made as part payment of the purchase price (rather than a deposit), the purchaser is entitled to the money back upon repudiation of the contract by the vendor unless the contract contains a forfeiture clause, though the purchaser loses this right at common law if they repudiate the contract themselves.",
+      "two_hop_answer": "The legal principle discussed is that relief from forfeiture may be granted under section 24 of the Law and Equity Act (which restates equitable principles) where the sum forfeited is out of all proportion to the loss suffered and it is unconscionable to retain the money. Additionally, the court noted that when a payment is made as part payment of the purchase price (rather than a deposit), a purchaser is entitled to the money back upon repudiation of the contract by the vendor unless the contract contains a forfeiture clause, though the purchaser loses this right at common law if they repudiate the contract themselves."
+    },
+    {
+      "question_id": "014",
+      "difficulty": "legal-expert",
+      "question": "What instructions did the appellate court provide for the new hearing?",
+      "pgt_answer": "The appellate court instructed that the new hearing should be limited to questions of the vendor's losses attributable to the breach of contract and the possible relief from forfeiture, while maintaining the trial judge's findings concerning the nature of the transaction and sums paid.",
+      "pgt_citations": [
+        "[21]"
+      ],
+      "baseline_answer": "The appellate court provided the following instructions for the new hearing:\n\n1.  **Scope of the Hearing:** The new hearing should not be at large to decide all issues originally extant in the litigation. It ought to be limited to:\n    *   The questions of losses of the vendor attributable to the breach of contract.\n    *   What should be done concerning possible relief from forfeiture on the basis of the evidence that has already been adduced at the original hearing.\n2.  **Standings of Previous Findings:** The findings of the trial judge (Truscott J.) concerning the nature of the transaction of purchase and sale and the sums paid on account thereof (or not paid, specifically regarding the $75,000) should stand.\n3.  **Assignment of Judge:** It may be appropriate to refer the matter for a new hearing before the original hearing judge, but the decision on this matter is left to the trial court (the Supreme Court of British Columbia).\n4.  **Costs:** The appellant (Mr. Bulla) is entitled to his costs of the appeal. However, the judge conducting the new hearing is to decide on the appropriate disposition of costs of the original trial and any new proceedings.",
+      "one_hop_answer": "The appellate court provided the following instructions for the new hearing:\n\n1.  **Scope of the Hearing:** The new hearing should be limited to determining the losses of the vendor attributable to the breach of contract and deciding what should be done concerning possible relief from forfeiture based on the evidence already adduced at the original hearing.\n2.  **Preservation of Findings:** The findings of the trial judge (Justice Truscott) concerning the nature of the transaction, the sums paid on account, and the rejection of the alleged repayment of $75,000 should stand.\n3.  **Assignment of Judge:** The decision on whether the original judge (Justice Truscott) or another judge conducts the new hearing should be left to the trial court (the Supreme Court of British Columbia).\n4.  **Costs:** The appellant (Bulla) is entitled to his costs of the appeal, but the disposition of costs for the original trial and any new proceedings should be decided by the judge conducting the new hearing.",
+      "two_hop_answer": "The appellate court provided the following instructions for the new hearing:\n\n1.  **Scope of Issues:** The new hearing should be limited to the questions of losses of the vendor attributable to the breach of contract and what should be done concerning possible relief from forfeiture on the basis of the evidence already adduced at the original hearing.\n2.  **Unaffected Findings:** The findings of the trial judge (Truscott J.) concerning the nature of the transaction of purchase and sale and the sums paid on account thereof (including the finding regarding the $75,000) should stand.\n3.  **Judge Assignment:** It may be appropriate to refer the matter for a new hearing before the original hearing judge, but the decision on this matter is left to the trial court (the Supreme Court of British Columbia).\n4.  **Costs:** The appellant (Bulla) is entitled to his costs of the appeal. The judge conducting the new hearing is to decide on the appropriate disposition of costs of the original trial and any new proceedings."
+    },
+    {
+      "question_id": "036",
+      "difficulty": "general-audience",
+      "question": "What was the amount Mr. Conner was to pay monthly according to the agreement?",
+      "pgt_answer": "Mr. Conner was to pay $1,250 per month until the total purchase price was paid in full.",
+      "pgt_citations": [
+        "[3]"
+      ],
+      "baseline_answer": "$1,250",
+      "one_hop_answer": "$1,250",
+      "two_hop_answer": "$1,250"
+    },
+    {
+      "question_id": "046",
+      "difficulty": "legal-expert",
+      "question": "What did the appellate court identify as a key consideration in the exercise of discretion regarding relief from forfeiture?",
+      "pgt_answer": "The appellate court identified that when considering relief from forfeiture, a trial judge should consider the losses reasonably attributable to the breach of contract by the defaulting party.",
+      "pgt_citations": [
+        "[19]"
+      ],
+      "baseline_answer": "The appellate court identified that in considering the exercise of a discretion to relieve from forfeiture under s. 24 of the statute, a trial judge should have regard to losses reasonably attributable to the breach of contract of the defaulting party. The court noted that the circumstances under which relief should be granted are where, first, the sum forfeited is out of all proportion to the loss suffered, and second, it is unconscionable to retain the money. Additionally, the court highlighted that losses claimed by a party prima facie entitled to forfeiture can be greater in quantum than sums recoverable as damages at common law, and the trial judge should not restrict factors by requiring proof of a causal link between the repudiation and the loss suffered.",
+      "one_hop_answer": "The appellate court identified that the key consideration in the exercise of discretion regarding relief from forfeiture is whether the sum forfeited is out of all proportion to the loss suffered and whether it is unconscionable to retain the money. The court also noted that the trial judge should have regard to losses reasonably attributable to the breach of contract by the defaulting party, rather than requiring proof of a causal link between the repudiation and the loss as if considering a common law cross-claim for damages.",
+      "two_hop_answer": "The appellate court identified that the key consideration in the exercise of discretion regarding relief from forfeiture is whether the sum forfeited is out of all proportion to the loss suffered and whether it is unconscionable to retain the money. The court also noted that the trial judge should have regard to losses reasonably attributable to the breach of contract by the defaulting party, rather than requiring proof of a causal link between the repudiation and the loss as if considering a cross-claim for damages at common law."
+    }
+  ]
+}

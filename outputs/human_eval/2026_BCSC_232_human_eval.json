@@ -1,0 +1,101 @@
+{
+  "case": "2026_BCSC_232",
+  "script_version": "1.0.0",
+  "created": "2026-12-15T17:53:36-05:00",
+  "selection": {
+    "per_difficulty": {
+      "general-audience": 2,
+      "legal-expert": 3
+    },
+    "seed": 0,
+    "case_seed": 4262615586528253727,
+    "eligible_questions": 30,
+    "rule": "random draw per difficulty among questions that match a QA-file question and have answers in all three conditions"
+  },
+  "run": 1,
+  "top_k": 10,
+  "sources": {
+    "qa_file": {
+      "file": "qas/2026_BCSC_232_2026-12-09_1525.json",
+      "sha256": "93dd91efdcc52967111c12c7b9bdf23fac2be148a2d606e838279232af834722"
+    },
+    "questions_file": {
+      "file": "outputs/questions/2026_BCSC_232_2026-12-09_1525_questions.json",
+      "sha256": "b783ae2f2ac300e7de4ff98c51976129c4b8bc9731677b560ab565934f692164"
+    },
+    "baseline_answers": {
+      "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_baseline_run1_answers.json",
+      "sha256": "7e8ec4868b23b9ca4b718901dc3685db43eec7f3c628a7416190c0f12870ca88"
+    },
+    "one_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_k10_one_hop_run1_answers.json",
+      "sha256": "4784357d4c185689c94bb4bbebe0d46a616b70973e7b463730b1d3e2dfa4dd8d"
+    },
+    "two_hop_answers": {
+      "file": "outputs/answers/2026_BCSC_232/2026_BCSC_232_k10_two_hop_run1_answers.json",
+      "sha256": "078f064c1421718527ec16aecd10cbd38fda5d945e8b4d731fdc0de23b1dba7d"
+    }
+  },
+  "questions": [
+    {
+      "question_id": "001",
+      "difficulty": "general-audience",
+      "question": "What is the citation for the case Eyles v. Eyles?",
+      "pgt_answer": "The citation for the case is Eyles v. Eyles, 2026 BCSC 232.",
+      "pgt_citations": [
+        "[1]"
+      ],
+      "baseline_answer": "2026 BCSC 232",
+      "one_hop_answer": "2026 BCSC 232",
+      "two_hop_answer": "2026 BCSC 232"
+    },
+    {
+      "question_id": "009",
+      "difficulty": "legal-expert",
+      "question": "What criteria must be met for the appointment of a litigation guardian?",
+      "pgt_answer": "The criteria include establishing that the incompetent is unable to act for themselves, verifying their mental condition under oath, and demonstrating that the proposed guardian is qualified, prepared to act, and indifferent to the outcome.",
+      "pgt_citations": [
+        "[17]"
+      ],
+      "baseline_answer": "Based on the case document, the appointment of a litigation guardian must meet the following criteria established in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38:\n\n1.  **Incapacity:** The evidence must establish that the incompetent person is unable to act for himself or herself.\n2.  **Verified Mental Condition:** Evidence should be verified under oath as to the incompetent's mental condition and their inability to act as plaintiff.\n3.  **Qualification, Preparation, and Indifference:** The evidence must demonstrate that the litigation guardian is both qualified and prepared to act, and is indifferent as to the outcome of the proceeding. This includes:\n    *   Not possessing a conflict of interest vis-à-vis the interest of the disabled person.\n    *   Being capable of providing a neutral, unbiased assessment of the legal situation.\n    *   Being in a position to offer an unclouded opinion as to the appropriate course of action.\n    *   Having no interest in the outcome of the proceedings.\n4.  **Support for Claims:** The applicant should provide evidence to support the claims being made.\n5.  **Consents:** The applicant should obtain the consents of next of kin or explain their absence.\n6.  **Challenge to Representative Status:** The court must consider whether a personal representative, or a power of attorney, is having their status challenged in the proceeding.",
+      "one_hop_answer": "Based on the case document and knowledge graph, the appointment of a litigation guardian must meet the following criteria established in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38:\n\n1.  **Incapacity:** The evidence must establish that the incompetent person is unable to act for themselves.\n2.  **Verified Mental Condition:** Evidence must be verified under oath regarding the incompetent person's mental condition and their inability to act as a plaintiff.\n3.  **Qualification, Preparation, and Indifference:** The litigation guardian must be qualified and prepared to act, and must be indifferent to the outcome of the proceeding. This includes:\n    *   Having no conflict of interest vis-à-vis the interest of the disabled person.\n    *   Being capable of providing a neutral, unbiased assessment of the legal situation.\n    *   Being in a position to offer an unclouded opinion on the appropriate course of action.\n    *   Having no interest in the outcome of the proceedings.\n4.  **Support for Claims:** The applicant must provide evidence to support the claims being made.\n5.  **Consents:** The applicant should obtain the consents of next of kin or explain their absence.\n6.  **Challenge to Representative Status:** The court must consider whether a personal representative or power of attorney is having their status challenged in the proceeding.\n\nAdditionally, the litigation guardian must act by a lawyer unless they are the Public Guardian and Trustee.",
+      "two_hop_answer": "Based on the case document and knowledge graph, the appointment of a litigation guardian must meet the following criteria established in *Gronnerud (Litigation Guardians of) v. Gronnerud Estate*, 2002 SCC 38:\n\n1.  **Incapacity:** Evidence must establish that the incompetent person is unable to act for themselves.\n2.  **Verified Mental Condition:** Evidence must be verified under oath regarding the incompetent person's mental condition and their inability to act as a plaintiff.\n3.  **Qualification, Preparation, and Indifference:** The litigation guardian must be qualified and prepared to act, and must be indifferent to the outcome of the proceeding (meaning they have no conflict of interest vis-à-vis the disabled person and can provide a neutral, unbiased assessment).\n4.  **Support for Claims:** The applicant must provide evidence to support the claims being made.\n5.  **Consents:** The applicant should obtain the consents of next of kin or explain their absence.\n6.  **Challenge to Representative Status:** The court must consider whether a personal representative or power of attorney is having their status challenged in the proceeding.\n\nAdditionally, the litigation guardian must act by a lawyer unless they are the Public Guardian and Trustee."
+    },
+    {
+      "question_id": "015",
+      "difficulty": "legal-expert",
+      "question": "What does the term 'indifference' mean in the context of appointing a litigation guardian?",
+      "pgt_answer": "'Indifference' means that the litigation guardian must not possess a conflict of interest with the disabled person and must be capable of providing a neutral assessment of the legal situation.",
+      "pgt_citations": [
+        "[31]"
+      ],
+      "baseline_answer": "In the context of appointing a litigation guardian, the term \"indifference\" means that the litigation guardian:\n\n1.  Cannot possess a conflict of interest vis-à-vis the interest of the disabled person.\n2.  Must be capable of providing a neutral, unbiased assessment of the legal situation of the dependent adult.\n3.  Must be in a position to offer an unclouded opinion as to the appropriate course of action.\n4.  Must have no interest in the outcome of the proceedings.\n5.  Must not be adverse to the person under disability where there is a \"high level of conflict between the proposed litigation guardian and a party to the proceeding.\"\n\nThis requirement is a pre-requisite for ensuring the protection of the best interests of the dependent adult.",
+      "one_hop_answer": "In the context of appointing a litigation guardian, the term \"indifference\" means that the litigation guardian must have no personal stake in the outcome of the proceedings and must not possess any interests that conflict with those of the person under disability. It requires the guardian to be capable of providing a neutral, unbiased assessment of the legal situation and to offer an unclouded opinion as to the appropriate course of action, ensuring that the best interests of the dependent adult remain front and centre.",
+      "two_hop_answer": "In the context of appointing a litigation guardian, the term \"indifference\" means that the litigation guardian must have no personal stake in the outcome of the proceedings and must not possess a conflict of interest vis-à-vis the interests of the disabled person. It requires the guardian to be capable of providing a neutral, unbiased assessment of the legal situation of the dependent adult and to be in a position to offer an unclouded opinion as to the appropriate course of action."
+    },
+    {
+      "question_id": "019",
+      "difficulty": "legal-expert",
+      "question": "How did the court respond to the respondent's concerns about Mr. Millar?",
+      "pgt_answer": "The court noted that there was no substantial evidence to suggest Mr. Millar would align with the interests of the respondent and found his qualifications favorable.",
+      "pgt_citations": [
+        "[29]"
+      ],
+      "baseline_answer": "The court responded to the respondent's concerns by noting that the respondent's objections were based on two main points: the allegation that Mr. Millar was involved in the claimant's move from Prince George to the Lower Mainland, and the fact that he is married to the respondent's sister.\n\nRegarding the move, the court observed that this allegation was denied by both Mr. Millar and the respondent's son, Brennan, in their respective affidavits.\n\nRegarding the relationship with the respondent's sister, the court noted that the deterioration of the relationship between the sister and the respondent was not explained in any substantive way in the affidavit material.\n\nUltimately, the court determined that the key criteria for appointing a litigation guardian (whether the proposed guardian is qualified, prepared to act, and indifferent to the outcome) was met by Mr. Millar. The court found that he possesses the necessary skills, knowledge, and experience, and that his personal relationship with the claimant would not prevent him from keeping the claimant's best interests at the forefront. Consequently, the court approved Mr. Millar's appointment as the litigation guardian.",
+      "one_hop_answer": "The court responded to the respondent's concerns by approving Mr. Millar's appointment as the litigation guardian. The court found that Mr. Millar met the necessary qualifications, was prepared to act, and satisfied the requirement of indifference. Specifically, the court noted that:\n\n*   Mr. Millar and the respondent's son, Brennan, denied under oath that Millar participated in the claimant's relocation, and the court accepted this denial.\n*   Mr. Millar attested that his personal relationship with the claimant would not create a conflict or prevent him from prioritizing the claimant's best interests.\n*   Mr. Millar asserted that he has no financial interest in the outcome and no interest adverse to the claimant.\n*   Mr. Millar's professional experience as a retired family lawyer with 44 years of practice enables him to evaluate the claimant's legal circumstances impartially.\n*   The court observed that the respondent's objection regarding the deterioration of her relationship with Millar's wife (the claimant's sister) was not adequately explained in the affidavit evidence.\n\nConsequently, the court concluded that Mr. Millar is indifferent to the outcome of the proceedings and approved his appointment.",
+      "two_hop_answer": "The court responded to the respondent's concerns by approving Mr. Millar's appointment as the litigation guardian. The court found that Mr. Millar met the necessary qualifications, including being qualified, prepared to act, and indifferent to the outcome of the proceedings. Specifically, the court noted that Mr. Millar attested to having no financial interest in the outcome, no interest adverse to the claimant, and that his personal relationship would not create a conflict or prevent him from prioritizing the claimant's best interests. The court also observed that the respondent's objections regarding Millar's alleged involvement in the claimant's relocation were denied by both Millar and the claimant's son, Brennan, and that the evidence regarding the deterioration of the relationship between Millar's wife and the respondent was unclear. Ultimately, the court concluded that Mr. Millar's qualifications were superior to those of the alternative proposed by the respondent, Ms. McIntosh."
+    },
+    {
+      "question_id": "023",
+      "difficulty": "general-audience",
+      "question": "What was the outcome of the hearing regarding the appointment of a litigation guardian?",
+      "pgt_answer": "The outcome was that the court appointed Mr. Colin Millar as the litigation guardian for the claimant, finding him suitable for the role.",
+      "pgt_citations": [
+        "[36]"
+      ],
+      "baseline_answer": "The court appointed Mr. Colin Millar as the litigation guardian for the claimant.",
+      "one_hop_answer": "The court approved the appointment of Mr. Colin Allan Millar as the litigation guardian for the claimant.",
+      "two_hop_answer": "The court appointed Mr. Colin Millar as the litigation guardian for the claimant."
+    }
+  ]
+}

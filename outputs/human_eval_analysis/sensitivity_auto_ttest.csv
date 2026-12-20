@@ -1,0 +1,10 @@
+comparison,group,n,mean_diff,ci_low,ci_high,permutation_p,ttest_p,holm_p,significant,ttest_holm_p,ttest_significant
+one_hop vs baseline,overall,220,0.0194,0.0049,0.0336,0.0092,0.0113,0.0644,False,0.0676,False
+one_hop vs baseline,general-audience,114,0.0123,-0.0082,0.0327,0.28,0.273,0.996,False,0.973,False
+one_hop vs baseline,legal-expert,106,0.027,0.0087,0.0453,0.0092,0.0094,0.0644,False,0.0655,False
+two_hop vs baseline,overall,220,0.0245,0.0109,0.0376,0.0011,0.0006,0.0099,True,0.0056,True
+two_hop vs baseline,general-audience,114,0.0196,0.0,0.0399,0.0721,0.0716,0.36,False,0.358,False
+two_hop vs baseline,legal-expert,106,0.0298,0.0137,0.0458,0.0012,0.0013,0.0099,True,0.0101,True
+two_hop vs one_hop,overall,220,0.0051,-0.0031,0.0138,0.249,0.243,0.996,False,0.973,False
+two_hop vs one_hop,general-audience,114,0.0073,-0.0035,0.0206,0.299,0.249,0.996,False,0.973,False
+two_hop vs one_hop,legal-expert,106,0.0028,-0.009,0.0143,0.652,0.65,0.996,False,0.973,False

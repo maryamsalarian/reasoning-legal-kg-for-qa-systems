@@ -1,0 +1,45 @@
+{
+  "script_version": "1.0.0",
+  "plan": "Human evaluation and soundness: analysis plan (17 December 2026)",
+  "run_date": "2026-12-17T09:18:34-05:00",
+  "ratings_file": "outputs/human_eval_results/evaluation-sessions_20261216_225041.xlsx",
+  "ratings_sha256": "a4f796a0e43a263e17fa9d645f4da64358f78257e25b7e24199f8a8d8ee0ab7b",
+  "raters": "3, anonymized R1-R3 in order of first submission",
+  "questions": 35,
+  "top_k": 10,
+  "run": 1,
+  "answers_matched_to_automatic_scores": 105,
+  "answers_without_automatic_scores": [],
+  "answers_with_different_text": [],
+  "kg_mentioning_questions": [
+    [
+      "2025_BCSC_1326",
+      "003"
+    ],
+    [
+      "2026_BCSC_159",
+      "008"
+    ],
+    [
+      "2026_BCSC_232",
+      "009"
+    ]
+  ],
+  "thresholds": {
+    "alpha": 0.05,
+    "alpha_minimum": 0.667,
+    "credible": "median correctness >= 4, completeness >= 4",
+    "lenient": "completeness >= 3",
+    "credible_share": 0.8,
+    "non_inferiority_margin": 0.5,
+    "cutoff_split": "3/4"
+  },
+  "statistics": {
+    "permutation_test": "two-sided sign-flip, 10,000 permutations, seed 0",
+    "bootstrap_differences": "stratified by case (evaluate_answers.bootstrap_ci)",
+    "bootstrap_alpha_and_correlations": "2,000 resamples of questions within cases",
+    "holm_families": "correctness (9), completeness (9); automatic (9)",
+    "ordinal_model": "cumulative logit, fixed effects for condition, rater, question; questions with all-equal ratings left out"
+  },
+  "kg_mention_pattern": "knowledge graph|\\btriples?\\b"
+}

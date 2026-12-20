@@ -1,0 +1,185 @@
+{
+  "count": 30,
+  "qa_pairs": [
+    {
+      "question": "What was the main action taken by the Union of BC Indian Chiefs (UBCIC) on April 2, 2024?",
+      "answer": "On April 2, 2024, the Union of BC Indian Chiefs sent a letter to Quesnel's mayor and council protesting Pat Morton's purchase and distribution of a book that the UBCIC denounces as promoting residential school denialism. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What claims did Pat Morton make against the UBCIC?",
+      "answer": "Pat Morton alleged that the UBCIC's statement, referred to as the Impugned Statement, was defamatory and caused her harm, including reputational harm, emotional distress, and business losses. [2]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What legal basis did the UBCIC use to seek dismissal of Morton's claim?",
+      "answer": "The UBCIC relied on the Protection of Public Participation Act, SBC 2019, c 3, to apply for the dismissal of Morton's defamation claim. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the outcome of the UBCIC's application to dismiss the claim?",
+      "answer": "The UBCIC's application to dismiss the claim was granted, and Ms. Morton's defamation claim was dismissed. [3]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What does section 7(1) of the PPPA entail regarding cost awards?",
+      "answer": "Section 7(1) of the PPPA states that a successful applicant (defendant) on an application to dismiss a claim is presumptively entitled to costs on the application and in the proceeding, assessed as costs on a full indemnity basis, unless the court finds that such an assessment is inappropriate in the circumstances. [6]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What discretion does the court have under section 7(1) of the PPPA?",
+      "answer": "The court has the discretion under section 7(1) to assess costs based on an individualized assessment informed by the unique circumstances of the case and the court's legal and factual findings. [7]",
+      "type": "definition",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What factors are relevant in determining the appropriateness of cost assessments under the PPPA?",
+      "answer": "Relevant factors include considerations guiding the exercise of discretion for costs in other civil proceedings, determinations made under sections 4(2)(a) and (b) of the PPPA, findings regarding the motivation of the parties, and how the parties conducted the proceedings. [7]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What arguments did Ms. Morton present against the award of full indemnity costs?",
+      "answer": "Ms. Morton argued that it would be inappropriate to award full indemnity costs against her due to her claims of significant harm to her reputation and emotional distress, her belief that the UBCIC did not need to identify her in the Impugned Statement, and her assertion of legitimate issues regarding defamatory meaning. [10]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court respond to Ms. Morton's claims of harm from the Impugned Statement?",
+      "answer": "The court found no causal link between the Impugned Statement and the alleged harm to Ms. Morton's reputation, concluding that she incurred 'negligible (if any) harm' as a result. [14]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's conclusion regarding the necessity of naming Ms. Morton and her husband in the UBCIC's letter?",
+      "answer": "The court concluded that naming Ms. Morton and her husband was necessary because her relationship to the Council was directly relevant to the UBCIC's concerns about the promotion of the book. [15]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "Did the court find that Ms. Morton's son suffered business losses due to the Impugned Statement?",
+      "answer": "No, the court found that Ms. Morton's son did not suffer any business loss as a result of the Impugned Statement. [16]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the court's finding regarding the potentially defamatory nature of the Impugned Statement?",
+      "answer": "The court did not make findings regarding the potentially defamatory nature of the Impugned Statement because the UBCIC had valid defenses that made it unnecessary to do so, leading to the dismissal of Ms. Morton's claim. [17]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did Ms. Morton assert about the PPPA's purpose?",
+      "answer": "Ms. Morton asserted that she believed the PPPA was aimed at 'suppressing debate and participation' and that she was not participating in public debate or campaign. [20]",
+      "type": "factual",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court view Ms. Morton's assertion about public debate?",
+      "answer": "The court found Ms. Morton's assertion disingenuous, noting that there had been ongoing national dialogue regarding residential schools, and she had publicly expressed her opinion on the matter. [22]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court find regarding Ms. Morton's opportunity to respond to allegations?",
+      "answer": "The court found that Ms. Morton had the opportunity to dispute the allegations as she commenced the defamation action and responded to the dismissal application, undermining her claim of lacking an opportunity to respond. [25]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What evidence did Ms. Morton provide to support her claim of financial hardship?",
+      "answer": "Ms. Morton provided only an unsworn statement regarding her pensions, without any substantial evidence to support her claim of financial hardship. [27]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the UBCIC offer to settle the case?",
+      "answer": "The UBCIC offered to accept $20,000 from Ms. Morton to resolve the action, which was about half of their legal costs at that time. [30]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "How did Ms. Morton respond to the UBCIC's settlement offer?",
+      "answer": "Ms. Morton did not respond to the settlement offer made by the UBCIC. [31]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What rationale did the UBCIC provide for their settlement offer?",
+      "answer": "The UBCIC's rationale stated that they were likely to succeed in having Ms. Morton's claim dismissed and that there was no evidence of harm caused by the Union Letter, justifying the presumption of full indemnity costs. [32]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's conclusion regarding the high public interest related to the UBCIC's expression?",
+      "answer": "The court concluded that there was a 'high public interest' in protecting the UBCIC's expression, which outweighed any negligible harm Ms. Morton may have incurred. [36]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What was the court's view on the UBCIC's motivation for writing the UBCIC Letter?",
+      "answer": "The court recognized the UBCIC's motivation as being rooted in public interest activism and advocacy, especially in response to misinformation regarding residential schools, which further justified the presumptive costs award. [40]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court ultimately decide regarding the costs awarded to the UBCIC?",
+      "answer": "The court decided that the UBCIC is entitled to costs on the application and in the proceeding, assessed as costs on a full indemnity basis. [43]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the date when the judgment was delivered?",
+      "answer": "The judgment was delivered on September 22, 2026. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "Who represented the UBCIC in court?",
+      "answer": "The UBCIC was represented by counsel A.L. Doolittle and N.E. John. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the relationship between Pat Morton and the mayor of Quesnel?",
+      "answer": "Pat Morton is married to the mayor of Quesnel. [1]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What was the purpose of the UBCIC Letter sent to the council?",
+      "answer": "The purpose of the UBCIC Letter was to protest what they perceived as the council's promotion of a book they believed was promoting residential school denialism. [15]",
+      "type": "factual",
+      "difficulty": "general-audience"
+    },
+    {
+      "question": "What did the court conclude about the harm claimed by Ms. Morton?",
+      "answer": "The court concluded that Ms. Morton had not demonstrated a causal link between the Impugned Statement and any harm she claimed, ultimately finding her harm to be negligible. [14]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court view the evidence of financial hardship presented by Ms. Morton?",
+      "answer": "The court found that Ms. Morton failed to provide adequate evidence to support her claim of financial hardship, noting her joint ownership of property valued at $695,000. [27]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "What did the court determine about the UBCIC's valid defenses?",
+      "answer": "The court determined that the UBCIC had valid defenses of justification, fair comment, and qualified privilege, which contributed to the dismissal of Ms. Morton's claim. [17]",
+      "type": "precedent",
+      "difficulty": "legal-expert"
+    },
+    {
+      "question": "How did the court assess Ms. Morton's arguments regarding the PPPA?",
+      "answer": "The court found Ms. Morton's arguments regarding the PPPA unpersuasive, as her misunderstanding of the statute's application did not affect the court's conclusions. [21]",
+      "type": "reasoning",
+      "difficulty": "legal-expert"
+    }
+  ]
+}

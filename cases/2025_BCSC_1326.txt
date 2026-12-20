@@ -1,0 +1,77 @@
+
+2025 BCSC 1326 Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd.
+IN THE SUPREME COURT OF BRITISH COLUMBIA
+Citation:
+Eddy Ng Management Services Ltd. v. Golden Spigot Pub Ltd.,
+2025 BCSC 1326
+Date: 20250714
+Docket: 247395
+Registry: Victoria
+Between:
+Eddy Ng Management Services Ltd., Ling Zhu Ng on her own behalf,
+in her capacity as the administrator of the estate of Eddy Ng, and in her capacity as the executor of the estate of Wei Ying Lee, Betty Ng,
+Vincent Ng and Maria Tapp
+Petitioners
+And:
+Golden Spigot Pub Ltd., Six Mile Pub Ltd., David Wong, Fancy Ching,
+Prime Concepts Management Inc., Raffles '78 Enterprises Ltd., Marisa Manzini, Gundyco in trust for Bonnie Jay, Gundyco in trust for Alfred Wong,
+Gundyco in trust for Daphne Law, Bonnie Jay and Gillian Graeme
+Respondents
+Before: The Honourable Justice A. Saunders
+Reasons for Judgment on Settlement of Order and Costs
+Counsel for the Petitioners:
+J.G. Dives, K.C.
+Counsel for the Respondents:
+M. Brown
+Place and Date of Hearing:
+Victoria, B.C.
+June 17, 2025
+Place and Date of Judgment:
+Victoria, B.C.
+July 14, 2025
+Introduction
+[1] The petitioners sought a declaration, under s. 227 of the Business Corporations Act, S.B.C. 1996, c. 57 [BCA], that the affairs of the respondents Golden Spigot Pub Ltd. ("Golden Spigot") and Six Mile Pub Ltd. ("Six Mile") were being conducted in a manner oppressive to the petitioners; an order that Golden Spigot be liquidated; and an order appointing a liquidator. The liquidation of Golden Spigot was sought on the basis of the alleged oppressive conduct, through BCA, s. 227(3); or alternatively, by way of this Court finding liquidation to be just and equitable, by way of BCA, s. 324.
+[2] By way of reasons for judgment pronounced February 25, 2025, indexed at 2025 BCSC 301, I held there to be no grounds for applying the oppression remedy. However, I found that the business relationship between the late Eddy Ng ("Eddy") and the respondent David Wong ("David") - their acquisition of the shares of Six Mile, through their company Golden Spigot - was in substance a partnership undertaking; that there had been a breakdown of the mutual trust and confidence on which that venture had been founded; and that it is just and equitable that Golden Spigot be liquidated and dissolved. I ordered the petitioners' proposed liquidator, C.E. Craig & Associates, be appointed for that purpose.
+[3] The parties now apply to settle the terms of the order flowing from those reasons, and for a ruling on costs.
+Terms of the Order
+[4] The respondents submit that the order should specify that the s. 227 oppression remedy claim is dismissed, that Golden Spigot be liquidated and dissolved pursuant to s. 324, and that the liquidators be appointed.
+[5] The petitioners propose that there be no specific mention made in the order of the oppression remedy claim. In addition, they submit the order should:
+a) direct the respondent David Wong to forthwith turn over company property, and to account for all funds drawn from the Golden Spigot;
+b) direct the liquidator to prepare financial statements and to investigate the affairs of Golden Spigot and the conduct of its directors and officers;
+c) empower the liquidator with authority to commence, continue, or discontinue legal proceedings necessary to the dissolution.
+[6] My conclusion that the oppression remedy was not available to the petitioners was not simply a finding of fact or law. The oppression remedy claim was a distinct cause of action and should be treated as such and addressed explicitly in the order.
+[7] I agree with the respondents that the additional provisions sought by the petitioners are premature. BCA s. 325 provides a mechanism for interested parties to apply for such orders. It is far from clear at this point that such orders will be necessary to conduct the liquidation in an orderly manner or to value the corporate assets. There is nothing in the circumstances of the present case, at this stage, to justify that statutory process being short-circuited.
+[8] The order will provide for the following:
+a) The application for relief under s. 227 of the BCA is dismissed;
+b) Golden Spigot is to be liquidated and dissolved pursuant to s. 324 of the BCA;
+c) C.E. Craig & Associates is appointed as liquidators.
+Costs
+Substantial Success
+[9] The respondents submit that the petitioners should receive no award of costs, by reason of not having been substantially successful relative to the number and complexity of the claims advanced. The petitioners, it is submitted, succeeded only on the "just and equitable" claim against Golden Spigot under s. 324, not on the s. 227 oppression remedy claims made against either Golden Spigot or Six Mile; and it was the oppression remedy claims to which most of the evidence was directed and that consumed most of the hearing time. Further, the respondents submit that there were, effectively, separate groups of petitioners - Ms. Ng, both as director of Eddy Ng Management and in her own capacity; the beneficiaries of the estate of Eddy Ng; and the beneficiaries of the estate of Wei Ying Lee - whose claims against the respondents overlapped, yet were distinct.
+[10] Furthermore, the respondents submit that even if the petitioners are determined to have met the threshold of obtaining substantial success, it is not in the interests of justice that costs be awarded, for two reasons. First, they say that the impasse between the petitioners and the respondents has arisen not out of any fault on their part, but, as I determined in my decision, out of the parties' circumstances. Second, they say that to the extent there were actions that caused a breakdown in mutual trust and confidence, those were primarily actions on the part of Eddy Ng. Given those factors, the respondents submit the Court should exercise its discretion to order the parties to bear their own costs.
+[11] The leading decisions on the awarding of costs in actions involving multiple issues are Gold v. Gold, 82 B.C.L.R. (2d) 180,1993 CanLII 1248 (C.A.), a unanimous decision of a five-member panel, authored by Chief Justice McEachern; and Fotheringham v. Fotheringham, 2001 BCSC 1321, leave to appeal ref'd, 2002 BCCA 454.
+[12] In Gold, the Court of Appeal had dismissed an appeal against a trial judgment that had varied a marriage agreement and reapportioned family assets in the plaintiff's favour, but had failed to award her costs. In the subsequent costs decision in the Court of Appeal, McEachern C.J.B.C. held that the trial judge had erred in failing to award costs; that the usual rule in family law cases, as in civil cases, should be that costs would follow the event unless otherwise ordered; and that there were no grounds for ordering otherwise, as the plaintiff had been substantially successful.
+[13] In Fotheringham, Mr. Justice Bouck considered the interplay between R. 57(9) of the Supreme Court Rules, B.C. Reg. 221/90, which provided that costs shall "follow the event"; R. 57(15), that allowed for the award of costs relating to some particular issue or part of the proceeding; and McEachern C.J.B.C.'s reference to "substantial success". Noting the ambiguities in the case law around the meaning of "event", and that the case law on the distinctions between an "event" and an "issue" seemed to have created irreconcilable differences, Bouck J. considered that Gold provided a "fresh approach" (para. 25). He wrote:
+[44] Some circumstances may arise where the application of Rule 57(15) could be applied to achieve a just result. However, it appears that in almost every other instance, justice will be better served by fixing the party's entitlement to costs under Rule 57(9) and deciding which party substantially succeeded at trial.
+[45] Gold now seems to say that substantial success in an action should be decided by the trial judge looking at the various matters in dispute and weighing their relative importance. The words "substantial success" are not defined. For want of a better measure, since success, a passing grade, is around 50% or better, substantial success is about 75% or better. That does not mean a court must descend into a meticulous mathematical examination of the matters in dispute and assign a percentage to each matter. Rather, it is meant to serve as a rough and ready guide when looked at all the disputed matters globally.
+Application of the Gold Principle
+and Rule 57(9) to this Action
+[46] Based on the above interpretation of Rules 57(9), 57(15) and Gold, a decision to award or not award costs after a trial might follow a four step inquiry.
+1. First, by focusing on the "matters in dispute" at the trial. These may or may not include "issues" explicitly mentioned in the pleadings.
+2. Second, by assessing the weight or importance of those "matters" to the parties.
+3. Third, by doing a global determination with respect to all the matters in dispute and determining which party "substantially succeeded," overall and therefore won the event.
+4. Fourth, where one party "substantially succeeded," a consideration of whether there are reasons to "otherwise order" that the winning party be deprived of his or her costs and each side then bear their own costs.
+[14] It bears mention that both Gold and Fotheringham were decided under the former R. 57(9), under which costs followed the event. Under the new cost provisions of the Supreme Court Civil Rules and the Supreme Court Family Rules that came into effect in 2010 [the Rules], however, awards of costs are simply based on whether a party was successful. The Rules Committee, apparently, did not see fit to adopt the "substantial success" formulation. Mr. Justice N. Smith noted this distinction in Service Corporation International (Canada) Ltd. (Graham Funeral Ltd.) v. Nunes-Pottinger Funeral Services & Crematorium Ltd., 2012 BCSC 1588:
+[6] In the Supreme Court Civil Rules, R. 14-1(9) says that "costs of a proceeding must be awarded to the successful party unless the court otherwise orders." This wording differs somewhat from its predecessor under the former rules, R. 57(9) which said that costs "shall follow the event".
+[10] The new wording of R. 14-1(9) is, if anything, clearer and more emphatic. It does not leave room for argument about what might constitute "the event", nor does it suggest any measurement of the degree of success. The rule simply states that costs are awarded to the successful party.
+[Emphasis added.]
+The Fotheringham "substantial success" standard was endorsed by the Court of Appeal in Marquez v. Zapiola, 2014 BCCA 35, without acknowledging this change in the Rules.
+[15] As noted by Justice Groberman in Lee v. Jarvie, 2013 BCCA 515 at para. 31, the general trend in amendments to the Rules has been to increase the discretion available to trial judges in costs matters. It may be that the Rules' adoption of success, rather than substantial success, as the operative standard was meant to signal that the Fotheringham factors need not be rigidly applied. Indeed, in The Owners, Strata Plan LMS 3259 v. Sze Hang Holding Inc., 2017 BCCA 346, Justice Goepel, at para. 92, described the "substantial success" standard as "particularly well suited to family cases when the court has to wrestle with several separate and distinct causes of action", and said, "the principles in Fotheringham may be applicable in any case in which there are multiple causes of action" [emphasis added].
+[16] Whether the present case is assessed on the standard of "substantial success", or mere "success", I find the petitioners should receive their costs. This was not a situation of separate pleaded causes of action potentially leading to different forms of relief. The declaration of oppressive conduct sought, but not obtained, by the petitioners was a distinct cause of action, but would have had no import beyond providing one of the two available avenues to achieving liquidation. Neither of those avenues was more important than the other. The oppression remedy claim did consume more time during the hearing, but that was a consequence of the complexity of the issue, not its importance. Looking at all the disputed matters globally, what was important to the petitioners was obtaining a liquidation order. That was the sole form of substantive relief sought, and they would have been indifferent to whether it was obtained through s. 227, or s. 324. The petitioners, collectively, substantially carried the day.
+[17] As respects the respondents' submission that there are reasons to "otherwise order" that the successful petitioners not be awarded costs, i.e. Eddy's conduct being responsible for the breakdown of the partnership, I consider the impasse between the parties that led to the filing of this petition to have arisen largely from the respondents' refusal to acknowledge Eddy's role as, in substance, a partner of David, and their refusal to provide any means by which the petitioners could fairly realize the value of the substantial capital contribution made by and through Eddy, and through his family's continuous servicing of the debt. The circumstances of this matter are not such that the petitioners should be deprived of the usual order of costs.
+Parties Against Whom the Costs Order is Made
+[18] The petitioners ask that the costs order not be made against either Golden Spigot or Six Mile, arguing that this proceeding was essentially a dispute between majority and minority shareholders. In part, the respondents say that the analogy to majority vs. minority shareholder disputes is flawed, in that David and Eddy were equal partners. The evidence, however, is that while David and Eddy appear first to have intended to be equal partners, David quickly became owner of a greater share of the company's equity, and then consolidated his position through purchasing shares of other minority owners. Relative both to the shareholder respondents as a whole, and to the subgroup composed of David, David's wife Fanny Ching, and their companies, Prime and Raffles, the petitioners are very much in the minority.
+[19] Further, the respondents submit that the interests of the shareholder respondents and the companies were aligned, as the sole remedy sought was the liquidation of Golden Spigot. But Golden Spigot is simply a holding company through which the shareholders held their ownership interests in Six Mile; it had no interest in resisting liquidation, apart from the interests of the shareholder respondents. Six Mile, as a corporation, could have had no corporate interest in whether its shares were owned by Golden Spigot or any other entity. Six Mile is not to be liquidated. I agree with the petitioners that it is likely to be sold as a going concern.
+[20] Holding either of those two companies liable for costs would potentially erode the value of the petitioners' equitable interests. That would not be a just result.
+[21] The petitioners are awarded their costs at Scale B, as against all the respondents, save Golden Spigot and Six Mile.
+"A. Saunders J."

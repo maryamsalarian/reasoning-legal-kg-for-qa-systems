@@ -1,0 +1,904 @@
+{
+  "run": {
+    "script_version": "2.0.0",
+    "case": "2026_BCSC_159",
+    "condition": "two_hop",
+    "run": 1,
+    "top_k": 10,
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "DeepInfra",
+    "base_url": "https://api.deepinfra.com/v1/openai",
+    "temperature": 0,
+    "max_tokens": 2048,
+    "enable_thinking": false,
+    "message_format": "single user message",
+    "prompt_template": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n{document}\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n{triples}\n\nQuestion: {question}",
+    "document_file": "cases/2026_BCSC_159.txt",
+    "document_sha256": "d87b3000faa9421e8fdace380f7e95c8e910bc53897a160083dbbc0ee7bff544",
+    "questions_file": "outputs/questions/2026_BCSC_159_2026-12-09_1530_questions.json",
+    "questions_sha256": "5d43ce292c1c0da50491888680c76189c8e3ff440f12feb4da8cdc82a4d82954",
+    "subgraph_file": "outputs/subgraphs/2026_BCSC_159/2026_BCSC_159_k10_subgraph.json",
+    "subgraph_sha256": "4f0a6e9bba4b113d902856085e9188a58f6416f9f2110030139f773bc924a5e9",
+    "triple_list": "two_hop",
+    "started": "2026-12-15T11:20:48-05:00",
+    "updated": "2026-12-15T11:21:27-05:00",
+    "totals": {
+      "prompt_tokens": 116543,
+      "completion_tokens": 2007,
+      "cached_tokens": null,
+      "estimated_cost": 0.011955
+    }
+  },
+  "answers": [
+    {
+      "question_id": "001",
+      "question": "What was the main issue in the case of Atlas Conglomerate of Ridiculous Proportions LLC v. NFT Technologies Inc.?",
+      "answer": "The main issue in the case was whether the plaintiff could enforce a foreign judgment obtained in Florida against the defendant, NFT Technologies Inc., in British Columbia, specifically addressing the defendant's arguments that the judgment should not be enforced because it was obtained in breach of fundamental justice (due to the requirement for corporate representation by counsel rather than self-representation) and contrary to public policy.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 4157,
+        "completion_tokens": 75,
+        "cached_tokens": null,
+        "estimated_cost": 0.00042695000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL004",
+        "REL006",
+        "REL005",
+        "REL003",
+        "REL007",
+        "REL057",
+        "REL247",
+        "REL058",
+        "REL233",
+        "REL001"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"CITES\", \"2538520 Ontario Limited v. Eastern Platinum Limited, 2025 BCSC 1096 — closely held corporate representation.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Federal Rule 55 — default and default judgment; classified as Regulation under the supplied taxonomy.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Court Order Interest Act, R.S.B.C. 1996, c. 79\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"CITES\", \"Atlantic Chemicals Trading of North America Inc. v. Morizon Holdings Ltd., 2005 BCCA 456 — discretionary corporate representation.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Florida procedural prohibition on corporate self-representation; specific rule number not identified.\")\n(\"Whether closely held corporation precedent applies to publicly traded NFT.\", \"ARISES_FROM\", \"Lloyd stated he would have defended NFT if permitted.\")\n(\"Closely held exception does not establish entitlement for public corporations.\", \"APPLIED_TO\", \"Lloyd stated he would have defended NFT if permitted.\")\n(\"Whether closely held corporation precedent applies to publicly traded NFT.\", \"ARISES_FROM\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"CITES\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n\nQuestion: What was the main issue in the case of Atlas Conglomerate of Ridiculous Proportions LLC v. NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:20:50-05:00"
+    },
+    {
+      "question_id": "002",
+      "question": "Who represented the plaintiff and the defendant in this case?",
+      "answer": "C.D. Rodocker represented the plaintiff and G.A. Cuttler, K.C. represented the defendant.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3878,
+        "completion_tokens": 24,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003914
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL252",
+        "REL028",
+        "REL083",
+        "REL125",
+        "REL071",
+        "REL275",
+        "REL283",
+        "REL082",
+        "REL264",
+        "REL064"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Florida prohibition does not meet public policy threshold in this case.\", \"APPLIED_TO\", \"Florida rule impeded preferred representation but permitted participation through counsel.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Florida rule impeded preferred representation but permitted participation through counsel.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"ADDRESSES\", \"Whether NFT proved inability to retain counsel.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Entitlement to full indemnity, special or ordinary costs.\", \"ARISES_FROM\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Award ordinary Scale B costs in this proceeding.\", \"APPLIED_TO\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"LEADS_TO\", \"NFT did not prove complete inability to retain counsel.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n\nQuestion: Who represented the plaintiff and the defendant in this case?",
+      "answered_at": "2026-12-15T11:20:51-05:00"
+    },
+    {
+      "question_id": "003",
+      "question": "What was the outcome of the Florida court proceedings regarding NFT Technologies Inc.?",
+      "answer": "The Florida court granted a motion to withdraw filed by NFT's counsel, deemed NFT in default pursuant to Federal Rule 55 for failing to retain new counsel and file a notice, and ultimately granted a default judgment in part on December 12, 2024. The judgment awarded the plaintiff $127,500 in compensatory damages plus interest, but denied the plaintiff's request for declaratory and equitable relief and denied the claim for full indemnity costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3807,
+        "completion_tokens": 99,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039555
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL018",
+        "REL261",
+        "REL192",
+        "REL023",
+        "REL044",
+        "REL163",
+        "REL015",
+        "REL193"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT raised natural justice and public policy defences.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"NFT raised natural justice and public policy defences.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida court denied declaratory and equitable relief.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"Lloyd stated he would have defended NFT if permitted.\")\n\nQuestion: What was the outcome of the Florida court proceedings regarding NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:20:52-05:00"
+    },
+    {
+      "question_id": "004",
+      "question": "What were the reasons given for the withdrawal of NFT's counsel in Florida?",
+      "answer": "The reasons given for the withdrawal of NFT's counsel in Florida were irreconcilable differences, which appeared to be due to non-payment of fees.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3850,
+        "completion_tokens": 31,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038965000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL044",
+        "REL230",
+        "REL192",
+        "REL023",
+        "REL043",
+        "REL214",
+        "REL034",
+        "REL150"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"APPLIED_TO\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"APPLIED_TO\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n\nQuestion: What were the reasons given for the withdrawal of NFT's counsel in Florida?",
+      "answered_at": "2026-12-15T11:20:53-05:00"
+    },
+    {
+      "question_id": "005",
+      "question": "What did the Florida court require NFT Technologies Inc. to do by July 8, 2024?",
+      "answer": "The Florida court required NFT Technologies Inc. to retain new counsel and file a notice to that effect with the court by July 8, 2024.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3834,
+        "completion_tokens": 34,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003885000000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL192",
+        "REL023",
+        "REL165",
+        "REL124",
+        "REL255",
+        "REL050",
+        "REL018",
+        "REL261"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Florida prohibition does not meet public policy threshold in this case.\", \"APPLIED_TO\", \"NFT traded publicly on NEO Exchange in 2024.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"NFT traded publicly on NEO Exchange in 2024.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT raised natural justice and public policy defences.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"NFT raised natural justice and public policy defences.\")\n\nQuestion: What did the Florida court require NFT Technologies Inc. to do by July 8, 2024?",
+      "answered_at": "2026-12-15T11:20:54-05:00"
+    },
+    {
+      "question_id": "006",
+      "question": "What was the total amount sought by the plaintiff in the British Columbia court?",
+      "answer": "The plaintiff sought judgment for the amount of Canadian currency necessary to purchase $159,193.13 USD, or in the alternative, judgment in the amount of $220,291.45 CAD.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3938,
+        "completion_tokens": 50,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040130000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL264",
+        "REL064",
+        "REL005",
+        "REL117",
+        "REL116",
+        "REL065",
+        "REL265",
+        "REL063",
+        "REL263",
+        "REL062"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Court Order Interest Act, R.S.B.C. 1996, c. 79\")\n(\"Counsel should agree amount or settle before Registrar.\", \"ADDRESSES\", \"Amount of Canadian currency award including accrued interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"ADDRESSES\", \"Amount of Canadian currency award including accrued interest.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida judgment for USD 127,500 in December 2024.\")\n\nQuestion: What was the total amount sought by the plaintiff in the British Columbia court?",
+      "answered_at": "2026-12-15T11:20:55-05:00"
+    },
+    {
+      "question_id": "007",
+      "question": "On what basis did NFT Technologies Inc. oppose the enforcement of the Florida judgment?",
+      "answer": "NFT Technologies Inc. opposed the enforcement of the Florida judgment on the basis that it was not obtained in accordance with Canadian principles of natural justice and public policy.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3819,
+        "completion_tokens": 33,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038685000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL018",
+        "REL148",
+        "REL017",
+        "REL260",
+        "REL015",
+        "REL073",
+        "REL121",
+        "REL076"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT raised natural justice and public policy defences.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"NFT raised natural justice and public policy defences.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Plaintiff sought recognition and enforcement.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"Plaintiff sought recognition and enforcement.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida court denied declaratory and equitable relief.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n\nQuestion: On what basis did NFT Technologies Inc. oppose the enforcement of the Florida judgment?",
+      "answered_at": "2026-12-15T11:20:56-05:00"
+    },
+    {
+      "question_id": "008",
+      "question": "What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "answer": "According to the case document and knowledge graph, the two primary bases for declining to enforce a foreign judgment under *Beals v. Saldanha*, apart from a judgment obtained by fraud, are:\n\n1.  **Breach of fundamental justice** (specifically, a denial of natural justice where minimum standards of fairness were not applied).\n2.  **Public policy** (where the foreign law is contrary to the Canadian concept of justice or basic morality).",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3885,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040275000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL122",
+        "REL076",
+        "REL125",
+        "REL284",
+        "REL124",
+        "REL080",
+        "REL121",
+        "REL147",
+        "REL128",
+        "REL286"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"BC enforcement action commenced January 28, 2025.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n\nQuestion: What are the two primary bases for declining to enforce a foreign judgment according to Beals v. Saldanha?",
+      "answered_at": "2026-12-15T11:20:57-05:00"
+    },
+    {
+      "question_id": "009",
+      "question": "What does the defence of natural justice require from the defendant seeking to impugn a foreign judgment?",
+      "answer": "The defendant must prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice. This defence is restricted to the form of the foreign procedure and due process, not the merits of the case, and requires showing that minimum standards of fairness (such as adequate notice and an opportunity to defend) were not applied by the foreign court.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3871,
+        "completion_tokens": 73,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039805
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL284",
+        "REL125",
+        "REL128",
+        "REL286",
+        "REL122",
+        "REL278",
+        "REL127",
+        "REL285",
+        "REL074",
+        "REL121"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Plaintiff need not prove general fairness of foreign system.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Natural justice concerns procedure, not merits.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Natural justice concerns procedure, not merits.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n\nQuestion: What does the defence of natural justice require from the defendant seeking to impugn a foreign judgment?",
+      "answered_at": "2026-12-15T11:20:58-05:00"
+    },
+    {
+      "question_id": "010",
+      "question": "What did the judge find regarding NFT's opportunity to defend itself in the Florida proceedings?",
+      "answer": "The judge found that NFT was not deprived of its opportunity to defend the action. The judge concluded that the sole basis for the defendant's submission was impecuniosity (lack of funds) coupled with the Florida procedural rule prohibiting corporate self-representation. The judge determined that while the rule impeded NFT's ability to self-represent, it did not completely take away the right to defend the action, as the rules required participation through counsel rather than preventing participation entirely. Furthermore, the judge was not persuaded that NFT was wholly unable to retain counsel, noting that there was no evidence that further advances from shareholders were unavailable and that NFT had prioritized other expenses over retaining counsel.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3822,
+        "completion_tokens": 135,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040245000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL254",
+        "REL049",
+        "REL018",
+        "REL261",
+        "REL044",
+        "REL175",
+        "REL193",
+        "REL027"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Florida prohibition does not meet public policy threshold in this case.\", \"APPLIED_TO\", \"NFT was not closely held.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"NFT was not closely held.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT raised natural justice and public policy defences.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"NFT raised natural justice and public policy defences.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"Lloyd stated he would have defended NFT if permitted.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Lloyd stated he would have defended NFT if permitted.\")\n\nQuestion: What did the judge find regarding NFT's opportunity to defend itself in the Florida proceedings?",
+      "answered_at": "2026-12-15T11:21:00-05:00"
+    },
+    {
+      "question_id": "011",
+      "question": "How did the judge view NFT Technologies Inc.'s claim of impecuniosity as a reason for not retaining counsel?",
+      "answer": "The judge viewed the claim of impecuniosity as insufficient to prove that NFT was wholly unable to retain counsel. The judge found that there was no evidence that further advances from shareholders were unavailable to NFT in June 2024. Instead, the judge inferred that NFT viewed other expenses as having greater priority than the retention of counsel, noting that the company had received a shareholder loan of $100,000 which was used for director and officer insurance and other essential expenses rather than legal fees. Consequently, the judge concluded that the sole basis for the submission was impecuniosity coupled with the proscription on self-representation, which did not amount to a denial of natural justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3893,
+        "completion_tokens": 142,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041060000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL293",
+        "REL095",
+        "REL034",
+        "REL205",
+        "REL033",
+        "REL214",
+        "REL043",
+        "REL160",
+        "REL026",
+        "REL150"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"LEADS_TO\", \"NFT did not prove complete inability to retain counsel.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"ADDRESSES\", \"Whether NFT proved inability to retain counsel.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"APPLIED_TO\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"APPLIED_TO\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Challenger bears civil burden of proving procedural unfairness.\", \"APPLIED_TO\", \"Court inferred NFT prioritized other expenses over counsel.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"APPLIED_TO\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n\nQuestion: How did the judge view NFT Technologies Inc.'s claim of impecuniosity as a reason for not retaining counsel?",
+      "answered_at": "2026-12-15T11:21:03-05:00"
+    },
+    {
+      "question_id": "012",
+      "question": "What is the significance of the case Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao in relation to natural justice?",
+      "answer": "The case *Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao* is significant because it identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim and an opportunity to defend—but explicitly notes that this is not a closed list. It further clarifies that \"participation\" is not a merely technical requirement but has a qualitative element.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3973,
+        "completion_tokens": 85,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL130",
+        "REL087",
+        "REL135",
+        "REL230",
+        "REL085",
+        "REL127",
+        "REL139",
+        "REL239",
+        "REL077",
+        "REL122"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"DERIVES_FROM\", \"Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao, 2025 BCCA 141 — meaningful participation and public policy.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"DERIVES_FROM\", \"Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao, 2025 BCCA 141 — meaningful participation and public policy.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Natural justice concerns procedure, not merits.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Natural justice concerns procedure, not merits.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Public policy defence is narrow to balance comity and fairness.\", \"DERIVES_FROM\", \"Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao, 2025 BCCA 141 — meaningful participation and public policy.\")\n(\"Public policy defence is narrow to balance comity and fairness.\", \"APPLIED_TO\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n\nQuestion: What is the significance of the case Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao in relation to natural justice?",
+      "answered_at": "2026-12-15T11:21:04-05:00"
+    },
+    {
+      "question_id": "013",
+      "question": "What was the court's conclusion regarding the public policy defence raised by NFT Technologies Inc.?",
+      "answer": "The court declined to give effect to the public policy defence advanced by NFT, concluding that the requirement for corporate representation by counsel in Florida did not rise to the level of violating Canadian principles of natural justice or fundamental morality.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3853,
+        "completion_tokens": 44,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039190000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL239",
+        "REL048",
+        "REL233",
+        "REL058",
+        "REL238",
+        "REL047",
+        "REL232",
+        "REL134",
+        "REL253",
+        "REL052"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Public policy defence is narrow to balance comity and fairness.\", \"APPLIED_TO\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Whether closely held corporation precedent applies to publicly traded NFT.\", \"ARISES_FROM\", \"NFT relied on 2538520 Ontario Limited precedent.\")\n(\"Public policy defence is narrow to balance comity and fairness.\", \"APPLIED_TO\", \"NFT argued Florida prohibition violated Canadian fundamental morality.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"NFT argued Florida prohibition violated Canadian fundamental morality.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"NFT argued Florida prohibition violated Canadian fundamental morality.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Florida prohibition does not meet public policy threshold in this case.\", \"APPLIED_TO\", \"NFT argued Florida prohibition violated Canadian fundamental morality.\")\n(\"Whether corporations have an absolute right to non-lawyer representation in BC.\", \"ARISES_FROM\", \"NFT argued Florida prohibition violated Canadian fundamental morality.\")\n\nQuestion: What was the court's conclusion regarding the public policy defence raised by NFT Technologies Inc.?",
+      "answered_at": "2026-12-15T11:21:05-05:00"
+    },
+    {
+      "question_id": "014",
+      "question": "What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "answer": "The court awarded the plaintiff the amount in Canadian funds equivalent to the outstanding amount on the Florida judgment, which was $159,193.13 USD at the time the notice of application was filed in July 2025. The court declined to award post-judgment interest at the contractual rate of 18% per annum and instead ordered interest pursuant to the Court Order Interest Act, R.S.B.C. 1996, c. 79. The precise Canadian equivalent remained to be determined by counsel agreement or settlement before the Registrar.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3888,
+        "completion_tokens": 119,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040665000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL264",
+        "REL064",
+        "REL116",
+        "REL063",
+        "REL263",
+        "REL065",
+        "REL265",
+        "REL067",
+        "REL267",
+        "REL062"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"ADDRESSES\", \"Amount of Canadian currency award including accrued interest.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Precise Canadian equivalent remained to be determined.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Precise Canadian equivalent remained to be determined.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida judgment for USD 127,500 in December 2024.\")\n\nQuestion: What was the amount awarded to the plaintiff in Canadian funds, and how was it calculated?",
+      "answered_at": "2026-12-15T11:21:07-05:00"
+    },
+    {
+      "question_id": "015",
+      "question": "What type of interest did the court order on the judgment amount?",
+      "answer": "Statutory post-judgment interest pursuant to the Court Order Interest Act, R.S.B.C. 1996, c. 79.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3921,
+        "completion_tokens": 33,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039705000000000003
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL144",
+        "REL271",
+        "REL325",
+        "REL118",
+        "REL069",
+        "REL068",
+        "REL263",
+        "REL265",
+        "REL065",
+        "REL005"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"DERIVES_FROM\", \"Court Order Interest Act, R.S.B.C. 1996, c. 79\")\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"APPLIED_TO\", \"Plaintiff sought 18% contractual interest or statutory interest.\")\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"LEADS_TO\", \"Statutory post-judgment interest awarded.\")\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"ADDRESSES\", \"Contractual versus statutory post-judgment interest.\")\n(\"Contractual versus statutory post-judgment interest.\", \"ARISES_FROM\", \"Plaintiff sought 18% contractual interest or statutory interest.\")\n(\"Contractual versus statutory post-judgment interest.\", \"ARISES_FROM\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Court Order Interest Act, R.S.B.C. 1996, c. 79\")\n\nQuestion: What type of interest did the court order on the judgment amount?",
+      "answered_at": "2026-12-15T11:21:08-05:00"
+    },
+    {
+      "question_id": "016",
+      "question": "What costs did the court award to the plaintiff in this case?",
+      "answer": "The court awarded the plaintiff costs of the proceeding at Scale B.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3840,
+        "completion_tokens": 14,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038610000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL275",
+        "REL071",
+        "REL264",
+        "REL064",
+        "REL120",
+        "REL274",
+        "REL070",
+        "REL273",
+        "REL272",
+        "REL327"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Award ordinary Scale B costs in this proceeding.\", \"APPLIED_TO\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Entitlement to full indemnity, special or ordinary costs.\", \"ARISES_FROM\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Award ordinary Scale B costs in this proceeding.\", \"ADDRESSES\", \"Entitlement to full indemnity, special or ordinary costs.\")\n(\"Award ordinary Scale B costs in this proceeding.\", \"APPLIED_TO\", \"Florida court denied full indemnity costs.\")\n(\"Entitlement to full indemnity, special or ordinary costs.\", \"ARISES_FROM\", \"Florida court denied full indemnity costs.\")\n(\"Consider foreign refusal of indemnity costs and compelling justification.\", \"APPLIED_TO\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Consider foreign refusal of indemnity costs and compelling justification.\", \"APPLIED_TO\", \"Florida court denied full indemnity costs.\")\n(\"Award ordinary Scale B costs in this proceeding.\", \"LEADS_TO\", \"Scale B costs awarded.\")\n\nQuestion: What costs did the court award to the plaintiff in this case?",
+      "answered_at": "2026-12-15T11:21:09-05:00"
+    },
+    {
+      "question_id": "017",
+      "question": "What is the role of the court when assessing the fairness of a foreign judgment?",
+      "answer": "The enforcing court has a heightened duty to independently ensure that minimum standards of fairness have been applied by the foreign court. It must be satisfied that fair process was used in awarding the judgment, which includes ensuring the defendant was granted a fair process with adequate notice and an opportunity to defend. This assessment is mandatory even if the foreign legal system is unfamiliar to Canadian courts.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3883,
+        "completion_tokens": 74,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039940000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL125",
+        "REL082",
+        "REL124",
+        "REL080",
+        "REL121",
+        "REL277",
+        "REL128",
+        "REL286",
+        "REL146",
+        "REL013"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"LEADS_TO\", \"Florida judgment recognized and enforceable in BC.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"Default judgment granted in part December 12, 2024.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Default judgment granted in part December 12, 2024.\")\n\nQuestion: What is the role of the court when assessing the fairness of a foreign judgment?",
+      "answered_at": "2026-12-15T11:21:10-05:00"
+    },
+    {
+      "question_id": "018",
+      "question": "What did NFT Technologies Inc. fail to do that contributed to its default in the Florida proceedings?",
+      "answer": "NFT Technologies Inc. failed to retain new counsel and file a notice to that effect with the Florida court by the deadline of July 8, 2024, after its previous counsel withdrew.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3833,
+        "completion_tokens": 42,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038960000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL192",
+        "REL023",
+        "REL196",
+        "REL143",
+        "REL024",
+        "REL234",
+        "REL091",
+        "REL018"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"DERIVES_FROM\", \"Federal Rule 55 — default and default judgment; classified as Regulation under the supplied taxonomy.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Public policy targets law rather than merely its outcome.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT raised natural justice and public policy defences.\")\n\nQuestion: What did NFT Technologies Inc. fail to do that contributed to its default in the Florida proceedings?",
+      "answered_at": "2026-12-15T11:21:11-05:00"
+    },
+    {
+      "question_id": "019",
+      "question": "What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "answer": "Justice Abrioux noted that Beals identifies two common indicia of natural justice—that the defendant was given adequate notice of the claim and an opportunity to defend—but explicitly notes that this is not a closed list.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3920,
+        "completion_tokens": 43,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039845000000000006
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL127",
+        "REL085",
+        "REL171",
+        "REL026",
+        "REL122",
+        "REL077",
+        "REL288",
+        "REL129",
+        "REL128",
+        "REL086"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Natural justice concerns procedure, not merits.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Natural justice concerns procedure, not merits.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Natural justice concerns procedure, not merits.\", \"APPLIED_TO\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"LEADS_TO\", \"Natural justice defence rejected.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n\nQuestion: What did Justice Abrioux note regarding the indicia of natural justice in his discussion of Beals?",
+      "answered_at": "2026-12-15T11:21:13-05:00"
+    },
+    {
+      "question_id": "020",
+      "question": "How did the court view the concept of self-representation for corporate entities?",
+      "answer": "The court viewed the concept of self-representation for corporate entities as not being an absolute right. The court noted that in British Columbia, representation by counsel is the norm for corporations, while representation by a corporate representative is the exception, described as a \"matter of discretion or indulgence by the court\" that should be exercised rarely and with caution. Furthermore, the court observed that there is no absolute right to corporate self-representation in BC, particularly for publicly traded companies, and that the Florida requirement prohibiting corporate self-representation did not rise to the level of violating Canadian public policy or denying natural justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3929,
+        "completion_tokens": 121,
+        "cached_tokens": null,
+        "estimated_cost": 0.00041105000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL021",
+        "REL200",
+        "REL190",
+        "REL142",
+        "REL007",
+        "REL163",
+        "REL044",
+        "REL175",
+        "REL130",
+        "REL172"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Counsel requirement alone does not establish denial of opportunity to defend.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Florida corporations must participate through counsel.\", \"DERIVES_FROM\", \"Florida procedural prohibition on corporate self-representation; specific rule number not identified.\")\n(\"Atlas Conglomerate of Ridiculous Proportions LLC. v. NFT Technologies Inc., 2026 BCSC 159; Justice M. Tammen; January 19, 2026; foreign judgment enforcement.\", \"REFERENCES\", \"Florida procedural prohibition on corporate self-representation; specific rule number not identified.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"DERIVES_FROM\", \"Jiashan County Agri-Commerce Joint Small-Sum Loan Co. Ltd. v. Cao, 2025 BCCA 141 — meaningful participation and public policy.\")\n(\"Compliance with foreign procedure does not excuse violation of Canadian natural justice.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n\nQuestion: How did the court view the concept of self-representation for corporate entities?",
+      "answered_at": "2026-12-15T11:21:15-05:00"
+    },
+    {
+      "question_id": "021",
+      "question": "What was the legal status of NFT Technologies Inc. during the relevant time period in 2024?",
+      "answer": "NFT Technologies Inc. was a publicly traded company trading on the NEO Exchange in 2024.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3856,
+        "completion_tokens": 23,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038905
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL035",
+        "REL152",
+        "REL039",
+        "REL210",
+        "REL023",
+        "REL192",
+        "REL206",
+        "REL229",
+        "REL061",
+        "REL224"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"NFT relied on shareholder loans in June 2024.\")\n(\"Challenger bears civil burden of proving procedural unfairness.\", \"APPLIED_TO\", \"NFT relied on shareholder loans in June 2024.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"NFT owed counsel slightly more than $20,000 in May 2024.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"APPLIED_TO\", \"NFT owed counsel slightly more than $20,000 in May 2024.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Assess alleged impecuniosity using resources and spending priorities.\", \"APPLIED_TO\", \"NFT relied on shareholder loans in June 2024.\")\n(\"Non-lawyer corporate representation is exceptional and discretionary.\", \"APPLIED_TO\", \"NFT traded publicly on NEO Exchange in 2024.\")\n(\"Whether closely held corporation precedent applies to publicly traded NFT.\", \"ARISES_FROM\", \"NFT traded publicly on NEO Exchange in 2024.\")\n(\"Counsel is the norm for BC corporations.\", \"APPLIED_TO\", \"NFT traded publicly on NEO Exchange in 2024.\")\n\nQuestion: What was the legal status of NFT Technologies Inc. during the relevant time period in 2024?",
+      "answered_at": "2026-12-15T11:21:15-05:00"
+    },
+    {
+      "question_id": "022",
+      "question": "What were the consequences of NFT's failure to comply with the Florida court's requirements?",
+      "answer": "NFT was deemed to be in default pursuant to Federal Rule 55, and the plaintiff obtained a default judgment in part on December 12, 2024, which awarded $127,500 in compensatory damages plus interest.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3829,
+        "completion_tokens": 55,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039115000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL012",
+        "REL197",
+        "REL192",
+        "REL023",
+        "REL254",
+        "REL049",
+        "REL165",
+        "REL124",
+        "REL196",
+        "REL143"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT was deemed in default under Federal Rule 55.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"NFT failed to comply with the deadline.\")\n(\"Florida prohibition does not meet public policy threshold in this case.\", \"APPLIED_TO\", \"NFT was not closely held.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"NFT was not closely held.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"APPLIED_TO\", \"NFT failed to comply with the deadline.\")\n(\"Failure to defend may lead to default under Federal Rule 55.\", \"DERIVES_FROM\", \"Federal Rule 55 — default and default judgment; classified as Regulation under the supplied taxonomy.\")\n\nQuestion: What were the consequences of NFT's failure to comply with the Florida court's requirements?",
+      "answered_at": "2026-12-15T11:21:17-05:00"
+    },
+    {
+      "question_id": "023",
+      "question": "What did the court conclude about the necessity of a fair process in the enforcement of foreign judgments?",
+      "answer": "The court concluded that the enforcing court must independently ensure that minimum standards of fairness have been applied by the foreign court and that the defendant was granted a fair process. This includes ensuring basic procedural safeguards such as judicial independence and fair ethical rules governing participants. The court also noted that the plaintiff does not have the duty to establish that the foreign legal system is fair; rather, the burden rests with the defendant to prove that the foreign proceedings were contrary to Canadian notions of fundamental justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3894,
+        "completion_tokens": 95,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040365
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL124",
+        "REL080",
+        "REL126",
+        "REL084",
+        "REL125",
+        "REL082",
+        "REL122",
+        "REL076",
+        "REL074",
+        "REL121"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Fair process requires basic safeguards including judicial independence and ethical standards.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Fair process requires basic safeguards including judicial independence and ethical standards.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n\nQuestion: What did the court conclude about the necessity of a fair process in the enforcement of foreign judgments?",
+      "answered_at": "2026-12-15T11:21:18-05:00"
+    },
+    {
+      "question_id": "024",
+      "question": "What does the term 'public policy' refer to in the context of enforcing foreign judgments?",
+      "answer": "In the context of enforcing foreign judgments, the term 'public policy' refers to a defence that prevents the enforcement of a foreign judgment which is contrary to the Canadian concept of justice or the basic view of morality in Canada. It turns on whether the foreign law that underpins the foreign judgment is itself contrary to the fundamental morality of the Canadian legal system, rather than merely the result of the application of that law to the facts. This defence is applied sparingly to maintain the balance between comity and fairness.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3874,
+        "completion_tokens": 102,
+        "cached_tokens": null,
+        "estimated_cost": 0.0004027
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL075",
+        "REL121",
+        "REL138",
+        "REL309",
+        "REL134",
+        "REL305",
+        "REL146",
+        "REL013",
+        "REL147",
+        "REL016"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"ADDRESSES\", \"Whether Florida counsel requirement violates Canadian public policy.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Public policy defence is narrow to balance comity and fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Public policy defence is narrow to balance comity and fairness.\", \"LEADS_TO\", \"Public policy defence rejected.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"LEADS_TO\", \"Public policy defence rejected.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"Default judgment granted in part December 12, 2024.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Default judgment granted in part December 12, 2024.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"BC enforcement action commenced January 28, 2025.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"BC enforcement action commenced January 28, 2025.\")\n\nQuestion: What does the term 'public policy' refer to in the context of enforcing foreign judgments?",
+      "answered_at": "2026-12-15T11:21:20-05:00"
+    },
+    {
+      "question_id": "025",
+      "question": "What did the Florida court's order stipulate regarding NFT's ability to litigate pro se?",
+      "answer": "The Florida court's order stipulated that NFT could not litigate pro se (on its own behalf) because, as a corporate party, it was prohibited from self-representation and was required to be represented by counsel.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3900,
+        "completion_tokens": 45,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039675
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL163",
+        "REL044",
+        "REL021",
+        "REL190",
+        "REL175",
+        "REL129",
+        "REL200",
+        "REL230",
+        "REL134",
+        "REL034"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Florida corporations must participate through counsel.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Counsel requirement alone does not establish denial of opportunity to defend.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Public policy requires underlying foreign law to violate fundamental Canadian morality.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Whether NFT proved inability to retain counsel.\", \"ARISES_FROM\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n\nQuestion: What did the Florida court's order stipulate regarding NFT's ability to litigate pro se?",
+      "answered_at": "2026-12-15T11:21:21-05:00"
+    },
+    {
+      "question_id": "026",
+      "question": "What is the significance of the judgement amount awarded to the plaintiff in the context of the original contract?",
+      "answer": "The judgment amount awarded to the plaintiff is significant because it represents the unpaid balance of a fixed-price contract where the defendant made only partial payment, specifically an award of US $127,500 in compensatory damages plus interest.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3906,
+        "completion_tokens": 49,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039795000000000005
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL264",
+        "REL064",
+        "REL010",
+        "REL268",
+        "REL065",
+        "REL063",
+        "REL263",
+        "REL271",
+        "REL069",
+        "REL062"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Alleged breach of fixed-price contract involving partial payment.\")\n(\"Counsel should agree amount or settle before Registrar.\", \"APPLIED_TO\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"APPLIED_TO\", \"Plaintiff sought 18% contractual interest or statutory interest.\")\n(\"Contractual versus statutory post-judgment interest.\", \"ARISES_FROM\", \"Plaintiff sought 18% contractual interest or statutory interest.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Florida judgment for USD 127,500 in December 2024.\")\n\nQuestion: What is the significance of the judgement amount awarded to the plaintiff in the context of the original contract?",
+      "answered_at": "2026-12-15T11:21:22-05:00"
+    },
+    {
+      "question_id": "027",
+      "question": "What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "answer": "The court cited the principle that the burden of alleging unfairness in the foreign legal system rests with the defendant, who must prove, to the civil standard, that the foreign proceedings were contrary to Canadian notions of fundamental justice.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3899,
+        "completion_tokens": 45,
+        "cached_tokens": null,
+        "estimated_cost": 0.0003966500000000001
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL125",
+        "REL168",
+        "REL121",
+        "REL073",
+        "REL123",
+        "REL078",
+        "REL124",
+        "REL080",
+        "REL122",
+        "REL076"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Plaintiff need not prove general fairness of foreign system.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Plaintiff need not prove general fairness of foreign system.\", \"APPLIED_TO\", \"NFT alleged inability to afford counsel; paragraph 10 has an apparent inconsistency clarified by paragraphs 13 and 17.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Challenger bears civil burden of proving procedural unfairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Challenger bears civil burden of proving procedural unfairness.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Enforcing court must independently ensure minimum procedural fairness.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Proven denial of natural justice permits refusal of enforcement.\", \"ADDRESSES\", \"Recognition and enforcement of Florida judgment.\")\n\nQuestion: What legal principle did the court cite regarding the burden of proof in cases challenging foreign judgments?",
+      "answered_at": "2026-12-15T11:21:23-05:00"
+    },
+    {
+      "question_id": "028",
+      "question": "What additional relief did the plaintiff seek beyond the judgement amount?",
+      "answer": "Contractual interest on the judgment amount at 18% per annum, or in the alternative, interest pursuant to the Court Order Interest Act; and contractual special costs on a solicitor and own client costs (full indemnity) basis, or in the alternative, special costs, or in the further alternative, costs.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3873,
+        "completion_tokens": 65,
+        "cached_tokens": null,
+        "estimated_cost": 0.00039705
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL264",
+        "REL064",
+        "REL260",
+        "REL017",
+        "REL015",
+        "REL071",
+        "REL273",
+        "REL268",
+        "REL065",
+        "REL271"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Award Canadian equivalent of outstanding judgment including accrued interest.\", \"APPLIED_TO\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Plaintiff sought equivalent of USD 159,193.13 or CAD 220,291.45.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"Plaintiff sought recognition and enforcement.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Plaintiff sought recognition and enforcement.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida court denied declaratory and equitable relief.\")\n(\"Entitlement to full indemnity, special or ordinary costs.\", \"ARISES_FROM\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Consider foreign refusal of indemnity costs and compelling justification.\", \"APPLIED_TO\", \"Plaintiff sought full indemnity, special or ordinary costs.\")\n(\"Counsel should agree amount or settle before Registrar.\", \"APPLIED_TO\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Amount of Canadian currency award including accrued interest.\", \"ARISES_FROM\", \"Outstanding judgment was USD 159,193.13 in July 2025.\")\n(\"Apply statutory rather than contractual post-judgment interest in this case.\", \"APPLIED_TO\", \"Plaintiff sought 18% contractual interest or statutory interest.\")\n\nQuestion: What additional relief did the plaintiff seek beyond the judgement amount?",
+      "answered_at": "2026-12-15T11:21:24-05:00"
+    },
+    {
+      "question_id": "029",
+      "question": "How did the judge perceive the relationship between the requirement for corporate representation and the opportunity to defend?",
+      "answer": "The judge perceived that the requirement for corporate representation did not completely take away the right to defend the action. While the judge acknowledged that the absolute proscription against self-representation impeded NFT's ability to choose to self-represent, the judge concluded that the Florida procedural rules did not prevent NFT from participating in the litigation, as they required participation through counsel rather than barring participation entirely. The judge further noted that the defendant failed to demonstrate that it was wholly unable to retain counsel due to impecuniosity, viewing the failure to retain counsel as a result of prioritizing other expenses.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3887,
+        "completion_tokens": 117,
+        "cached_tokens": null,
+        "estimated_cost": 0.00040625000000000004
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL093",
+        "REL200",
+        "REL021",
+        "REL028",
+        "REL204",
+        "REL096",
+        "REL087",
+        "REL129",
+        "REL175",
+        "REL044"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Counsel requirement alone does not establish denial of opportunity to defend.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Counsel requirement alone does not establish denial of opportunity to defend.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\", \"ARISES_FROM\", \"Florida rule impeded preferred representation but permitted participation through counsel.\")\n(\"Counsel requirement alone does not establish denial of opportunity to defend.\", \"APPLIED_TO\", \"Florida rule impeded preferred representation but permitted participation through counsel.\")\n(\"Consider efforts to obtain extensions or alternative representation.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"ADDRESSES\", \"Whether corporate counsel requirement and alleged impecuniosity denied natural justice.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"DERIVES_FROM\", \"Beals v. Saldanha, 2003 SCC 72 — foreign judgment enforcement defences.\")\n(\"Adequate notice and meaningful opportunity to defend are non-exhaustive fairness requirements.\", \"APPLIED_TO\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n(\"Whether Florida counsel requirement violates Canadian public policy.\", \"ARISES_FROM\", \"Florida court notified NFT through Wayne Lloyd of prohibition on corporate self-representation.\")\n\nQuestion: How did the judge perceive the relationship between the requirement for corporate representation and the opportunity to defend?",
+      "answered_at": "2026-12-15T11:21:26-05:00"
+    },
+    {
+      "question_id": "030",
+      "question": "What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "answer": "The plaintiff pursued a summary trial application in British Columbia seeking a declaration that the Florida order is recognized and capable of enforcement in British Columbia, along with judgment for the amount due and owing on the Florida judgment plus accrued interest.",
+      "finish_reason": "stop",
+      "thinking_detected": false,
+      "usage": {
+        "prompt_tokens": 3831,
+        "completion_tokens": 45,
+        "cached_tokens": null,
+        "estimated_cost": 0.00038985000000000007
+      },
+      "model_returned": "Qwen/Qwen3.5-9B",
+      "n_triples": 10,
+      "triple_ids": [
+        "REL017",
+        "REL260",
+        "REL014",
+        "REL258",
+        "REL015",
+        "REL011",
+        "REL256",
+        "REL016",
+        "REL147",
+        "REL013"
+      ],
+      "prompt_without_document": "You are a legal analyst answering a question about a court case.\nAnswer the question using only the case document and the knowledge graph triples below. Do not use outside knowledge.\nIf they are not sufficient to answer the question, state that they are not sufficient.\nGive only the answer to the question.\n\nCase document:\n<case document: see run.document_file>\n\nKnowledge graph triples from the case, each written as (subject, relation, object), most relevant first:\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Plaintiff sought recognition and enforcement.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"Plaintiff sought recognition and enforcement.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"Florida award included USD 127,500 and contractual interest.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida court denied declaratory and equitable relief.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Florida judgment for USD 127,500 in December 2024.\")\n(\"Failure of asserted defences permits otherwise eligible judgment enforcement.\", \"APPLIED_TO\", \"Florida judgment for USD 127,500 in December 2024.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"BC enforcement action commenced January 28, 2025.\")\n(\"Foreign judgment enforcement may be refused for fraud, natural justice or public policy.\", \"APPLIED_TO\", \"BC enforcement action commenced January 28, 2025.\")\n(\"Recognition and enforcement of Florida judgment.\", \"ARISES_FROM\", \"Default judgment granted in part December 12, 2024.\")\n\nQuestion: What specific legal avenue did the plaintiff pursue after the Florida judgment?",
+      "answered_at": "2026-12-15T11:21:27-05:00"
+    }
+  ]
+}

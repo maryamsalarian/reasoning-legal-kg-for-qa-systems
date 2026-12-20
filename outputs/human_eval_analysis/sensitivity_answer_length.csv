@@ -1,0 +1,24 @@
+analysis,condition,n,value,ci_low,ci_high
+mean words,baseline,220,74.7091,66.7406,82.6594
+mean words,one_hop,220,60.4955,54.0176,67.1364
+mean words,two_hop,220,57.9409,51.7091,64.2001
+difference in words,one_hop vs baseline,220,-14.2136,-18.6182,-9.8727
+difference in words,two_hop vs baseline,220,-16.7682,-21.1686,-12.5864
+difference in words,two_hop vs one_hop,220,-2.5545,-4.9638,-0.3136
+"spearman(words, bertscore_precision)",all generated,660,-0.8125,,
+"spearman(words, bertscore_recall)",all generated,660,0.1586,,
+"spearman(words, bertscore_f1)",all generated,660,-0.5114,,
+"spearman(words, human correctness)",rated generated,105,0.4298,,
+"spearman(words, human completeness)",rated generated,105,0.6148,,
+"bertscore_precision effect, unadjusted",one_hop vs baseline,220,0.0469,,
+bertscore_precision effect at equal length (intercept),one_hop vs baseline,220,0.0052,-0.0122,0.022
+bertscore_precision change per extra word (slope),one_hop vs baseline,220,-0.0029,-0.0038,-0.0023
+"bertscore_f1 effect, unadjusted",one_hop vs baseline,220,0.0194,,
+bertscore_f1 effect at equal length (intercept),one_hop vs baseline,220,-0.0,-0.0126,0.0126
+bertscore_f1 change per extra word (slope),one_hop vs baseline,220,-0.0014,-0.002,-0.0007
+"bertscore_precision effect, unadjusted",two_hop vs baseline,220,0.0553,,
+bertscore_precision effect at equal length (intercept),two_hop vs baseline,220,0.0101,-0.0074,0.0271
+bertscore_precision change per extra word (slope),two_hop vs baseline,220,-0.0027,-0.0034,-0.0022
+"bertscore_f1 effect, unadjusted",two_hop vs baseline,220,0.0245,,
+bertscore_f1 effect at equal length (intercept),two_hop vs baseline,220,0.004,-0.0089,0.0168
+bertscore_f1 change per extra word (slope),two_hop vs baseline,220,-0.0012,-0.0018,-0.0006
